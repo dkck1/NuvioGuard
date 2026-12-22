@@ -1,0 +1,2537 @@
+{
+  "date": "2026-12-22",
+  "fixtureTmdbId": "962",
+  "fixtureMovie": "The Gold Rush (1925)",
+  "network": "denied by Node permissions",
+  "liveStreamTesting": "not run",
+  "summary": {
+    "manifest.json": {
+      "synthetic requests observed": 21
+    },
+    "manifest-coverage.json": {
+      "synthetic requests observed": 21
+    },
+    "manifest-individual.json": {
+      "synthetic requests observed": 90
+    },
+    "manifest-experimental.json": {
+      "synthetic requests observed": 2,
+      "no synthetic requests observed": 10,
+      "fixture timeout": 8
+    }
+  },
+  "tests": [
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-core",
+      "sha256": "8e1109f5200a5d15a21b855f47531f527deaa219917aada737ba9075fc22396c",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-yoru-1",
+      "sha256": "84a725e60433041049eb69de29c8a587bea451377eac486baf852fcdb077b5ed",
+      "requests": 41,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-yoru-2",
+      "sha256": "408dc98ef0242efb80063210b80f3b3ab176c87e9d220f8fe00921452a047497",
+      "requests": 49,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-yoru-3",
+      "sha256": "8b995423bb769f094b4343fa5d849dd64c8e8a163f9a34af829390d7345c37b3",
+      "requests": 20,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-yoru-4",
+      "sha256": "1fbb0bfa088b24193585e517172363139e21c3a0db5c558d25681e6900b9c049",
+      "requests": 22,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-streamline-1",
+      "sha256": "daade0f3e1cc0032b6455bc9b8432dfdd122759ec7c8f45b4ccceff52b0c9b0e",
+      "requests": 34,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-streamline-2",
+      "sha256": "5aa0ef3714d997691ab670b0506996080ac8ed585dc6b2f285330966df4a93cd",
+      "requests": 36,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-streamline-3",
+      "sha256": "5d2cc22916ae4b3768c214e12f02d657a56b3904081ae4c1de02e7fb1c16e149",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-1",
+      "sha256": "f95b150e763cdb3aad2fadd2c4a96ef2a1bda91ee43795c65b3a7acf3c114f71",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-2",
+      "sha256": "af749aa9af9aa53afd622df9a9c334eaaa0e6e64554df99c59535b6b2e9a0b9e",
+      "requests": 40,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-3",
+      "sha256": "af3a7b41be534d716aa45090e85c2776426e3fed6c05e674e859b36c9cf76462",
+      "requests": 37,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-4",
+      "sha256": "8729d5770602d7f5ebe7350ecdeafd9fcae973eb9fff9d5ae411a96874f0723f",
+      "requests": 37,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-5",
+      "sha256": "a75d965d70c15fe131eb0bcfbf37c7383e50bcd2aa22f359682997833c89996f",
+      "requests": 43,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-6",
+      "sha256": "32e0efd09c15ddb839a53efcd58660ee41feca9d41124b97f8c3ee6aa8772b54",
+      "requests": 37,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-7",
+      "sha256": "8a580b61d90048d72b47a6fc99b6048c746ab4fc920fb661ef5c2d6deac42e31",
+      "requests": 33,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-gowaru-8",
+      "sha256": "72a8383d85cdef531154c71021789b715ffec8b7a44da7cd0d6fedc36626d285",
+      "requests": 43,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-cb-1",
+      "sha256": "b8e85f341f66fbdfb8df17cbc60d28791df3b74f6feebfdadf6a71e6a1b7c434",
+      "requests": 40,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-cb-2",
+      "sha256": "7b9b0279760649f6a3910e961c9402717827093f6413a16db435f390ef1fc281",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-phisherfork-1",
+      "sha256": "257b1a41436c76fe6ceb57e6ca23cd8422bb1517dfc953c8c50e7b379389863e",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-onrc-1",
+      "sha256": "d4b55db2ab96e3c7528b376c961b841d7132be64b0e8f55676bd5a82d430d886",
+      "requests": 20,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest.json",
+      "id": "ng-strict-ray-1",
+      "sha256": "72aed72d40200dcdcc19613ff9b29b8d215784e351612484b6a0bc7b6b2afce9",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-core",
+      "sha256": "c3ad7f7eddf2fd182abf0e348b7be1585f06e7e386234c26fc459d33fcc700ca",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-yoru-1",
+      "sha256": "ae2ed7fce233f3f1f168acc87c0c5a27f1ab338e53d223b7a942201b5495a59c",
+      "requests": 41,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-yoru-2",
+      "sha256": "6e674dc0c940702aea8eb315f76dd079e6bbca880a044e2a15a5493f2cde286a",
+      "requests": 49,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-yoru-3",
+      "sha256": "7f6ea834e1bf1fed975b7c6b0bf05ae959e9fb31ade4b123c269957d226c6101",
+      "requests": 20,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-yoru-4",
+      "sha256": "7c862ba346682de24847d8ab1101d829f530aaff8e426c0dd1f1cdb128cdcb08",
+      "requests": 22,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-streamline-1",
+      "sha256": "f8c67e6816ff1c4de9494de6a248ec309ca250e3c6b5f9b4a0545c3952d14ff8",
+      "requests": 34,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-streamline-2",
+      "sha256": "902f722861ad6a01c0f73b61808d830497c30d3094de4beb785f894f2ae98ea8",
+      "requests": 36,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-streamline-3",
+      "sha256": "b6465e202472d4106ef8c7af0d05dfb0ce5a410d3e14346e1d78713e49833f9d",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-1",
+      "sha256": "d69c573de7b61a65e68af07462a9a7f5acd8ae181cb7dc29d67f2db53f02854c",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-2",
+      "sha256": "9b60c994b2b03c176482bc3c5a3a0ebda67842d2676990440e2025ab8dd96682",
+      "requests": 40,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-3",
+      "sha256": "fdad98f8e42213a70774a0252b9f43c1e7a2590e1db1f288cc9b5dc48866e091",
+      "requests": 37,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-4",
+      "sha256": "3dc520dc013ab7eeaa1e3db53db1bd119fa5d403e5d9c03361d1923ca97fdf7f",
+      "requests": 37,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-5",
+      "sha256": "b3db0c50802593602a22e10dadd05db2f5ecbebb0cf1a5aaab321d6023c6736b",
+      "requests": 43,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-6",
+      "sha256": "10f57d1d0313344ac325b60288fb24a1c11a3617d34ce62a3e0059e85186c710",
+      "requests": 37,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-7",
+      "sha256": "dfc0bfe69f18a1e330573c74bb7f85249df9ce225c7adcc6c2bb17c1bd594eb1",
+      "requests": 33,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-gowaru-8",
+      "sha256": "e70112a1df6fe5720e4edbacb277d543f21955bab83108c7d42a985ea99ff329",
+      "requests": 43,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-cb-1",
+      "sha256": "40676224c844f39bea9e53e2cdb55745827520a20a63cc0209808e4007b939d4",
+      "requests": 40,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-cb-2",
+      "sha256": "be6d004c0f8a4bb17d5400a8b7e9ec602204e43a798cf05b188b46cbc1d242d2",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-phisherfork-1",
+      "sha256": "606bcf542d62ff8b56cb372ccaec2288b14ef4ca5eb14740dd399619f2e57ba4",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-onrc-1",
+      "sha256": "7d9d21c7552e27d8032eac961cde7c703df255935ea8b3b77bc26acf73e786ac",
+      "requests": 20,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-coverage.json",
+      "id": "ng-public-https-ray-1",
+      "sha256": "2517a12bd4899f0b1e89e406f3975948db633f925a0e5a94df9893652bbb4c74",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-4khdhub",
+      "sha256": "ab48445b9cb4d68131132214e96679600e191ccfb544ea695739f1ed6eb5f841",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animepahe",
+      "sha256": "d37201df6e2940a0c9fcb2e4ab25c77a9512856bb51bd00a321f41aa14ccf062",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-uhdmovies",
+      "sha256": "71cedb2f1b6204664b20922ff234f0ed49ffc1c43b78172521263ac9c90306f4",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-moviesmod",
+      "sha256": "7ce43726b81d7def7236bee4e5938674bb6438138726282e2803362330a5dc1b",
+      "requests": 5,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-dahmermovies",
+      "sha256": "ac086e2730aa0211b743d0588e259d205472c9850c27a4452ec14b1b5362603b",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-netmirror",
+      "sha256": "1d5a7f541346661ec3bb55d27550a1ef65c2809a75acf1a6d1ab79232b5fadc0",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-moviebox",
+      "sha256": "357519628f23f1300362cb1d8d2e5f9c349e58a0f647ac221e05bca7bb1943c8",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vixsrc",
+      "sha256": "ede2cdfdceab78e63a97e7b2f6638ead023de31e77df43cbf47f1a3dfb19dce2",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-dvdplay",
+      "sha256": "4c397ff07805ae12b1c7e59ee5a1106a2b63d22f450aea8f1baa2f2a74f9a058",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-yflix",
+      "sha256": "e8ed27faf671dcad248f0b43586e0b71850eed20206081ee43cf174e671e4013",
+      "requests": 2,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-videasy",
+      "sha256": "9d0a958039032c711b7749d35b6b1499b978c4d7e70f950913a20a0232abcef9",
+      "requests": 24,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-mallumv",
+      "sha256": "895f93f1e0fa86ea0248b0f4a5c9d7400c452773373f120d5ba562d1acab75ea",
+      "requests": 1,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vidlink",
+      "sha256": "212c7834d4c141b96ec3dc52ad13027e37be6b0dd88487e917c65d01b5b581df",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vidnest",
+      "sha256": "3875d674ff9b7f0bc1bbe4db105aa464c034773f7bd7b3a03f1d57caca897077",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vidnest-anime",
+      "sha256": "f458390b7c029dce1595cf07331a6293b04a0c1b77d579d2bafcd0188ddc1ea6",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-cinemacity",
+      "sha256": "5853f585ee53f25ed9cf2ca160ccc8336106ebe4670fe2063c5d83f2459414f8",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-castle",
+      "sha256": "8a68d13877f79be4a00e706d709b2c1dbd1b40bb0d52a9cf77a682a57f2ede1a",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-hdhub4u",
+      "sha256": "1e768d258ca0ff04011dd5d6f54d7d2a9026921992f31f557ea88b54dd473ff1",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-allmovieland",
+      "sha256": "bc751795d59858ea4072c69bfd6a8e7b1f1e2e0fbe8b6ba35bb7bb9b04294d66",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-dooflix",
+      "sha256": "afb10a7e2fc729025b45f7458bf710f90ae90bba91c15b23cdc6d0d8afffb5e7",
+      "requests": 2,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-movieblast",
+      "sha256": "764f1041667ca0f1b39441efda077bf93dbd2d34c67a75d2bd958d580db9adf0",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-mycima",
+      "sha256": "323d5e870c33acf736fd77aa9da2405f2c812cd3df6d7f08a68b9d7daffc5447",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-moviesdrive",
+      "sha256": "3d996943cfb5028d1eaf47a967c4a10591b98355e563680b575b77d153def6e1",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-hianime",
+      "sha256": "e02e6eede41fe953ba5b0aaf327d6ec62b82610ab1e25d36d0c67ec4c282fb96",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-kurage",
+      "sha256": "d42561618945c756e35261158ab0f96f3d08b538ccb9dc9f9028ef9a07606758",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-anizone",
+      "sha256": "630a64f56601aa2f0305be1bea733abb6dcef4e3eb9709dc99166cc50877a9d0",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-hexa",
+      "sha256": "ee408e059c0793666ef0a49828e3f6259fc2ea5c873a15565cdb8fc72796649f",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vidzee",
+      "sha256": "c8a5d57925b33b90159f16fc5bd39de4ca897602d33b8af630399931c05473dc",
+      "requests": 16,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vidrock",
+      "sha256": "bae25089d12bbc8a00a07df44e9bc11e4b0a63b46889a7ed6f9716eb8656143b",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vidfast",
+      "sha256": "1ca700461c97662f986e888633e1cd5b5ba69c9fd5dbd989e726827093b85192",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vidcore",
+      "sha256": "7211eea84317cfc2c2dacfec2b8e5751cac25666331feadb1940430d0360463c",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vaplayer",
+      "sha256": "8e3d777f71ff28034fc2aa77369ecfb99181c59ef1b9eb457a3b728e26f4da39",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-primesrc",
+      "sha256": "0d565dff059063482f736a9af274edec83d3361ff3461f22474b641f48c612b1",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-cinejoy",
+      "sha256": "11d9b09a41e3fc3bbe5c643cb1417a342a60df9ccb3cde88c1760aebfce26954",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-hdhub",
+      "sha256": "f1917ea13ab3d4bb63619d76e10790d856a44678c366149487ae080add82058d",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vegamovies",
+      "sha256": "921e56e4ea0d1bce6f119eba0137f4d97f54817169d28de451b60d254af6e161",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-rogmovies",
+      "sha256": "d435c932f6cc6a2bc34f19dd73b491f21a59cf7cb4b084fb9f2e9a1a5c2a7194",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-bollyflix",
+      "sha256": "84f596631a944d81e3e84db771a553544c52704d41ecde22abe0dcaf60a9d856",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-anidb",
+      "sha256": "a8b24fe44dc210aa04442ccb6c9f30d5e96ea44899ee6da800e6e2dab41d80dc",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-just4anime",
+      "sha256": "9e04ac3b99a492869f3a35fe8911ddd85d80baa74d5a0aa2edf7d04bd0858adb",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-1jour1film",
+      "sha256": "c1f04d64e08c9b88336ad0ab0c30a8612cbae2f91c47e36bece368a77d472ab9",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-anime-ultime",
+      "sha256": "fedcaac232a5025fd716e50d584cb5ca7abe2373d28a61eddd0314cf2c193514",
+      "requests": 11,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-anime-sama",
+      "sha256": "1da7c92fd3ad67e0aed88b46bdf159ae2b3adb7555dce23c8d22617e1815b167",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animesultra",
+      "sha256": "6189c24af9dc3d6ce4c6e9adbc72336ac850a64cc703666c9119e676412a2cd5",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animevostfr",
+      "sha256": "e27e7318eeeddfcc3096c05cad390ab6a6278e7fedce2374fd40efc75275c6fd",
+      "requests": 9,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-coflix",
+      "sha256": "f4561eb470274f74bb36b20e8b6dc6111abc17ee15a8a0e4d9535b0b2dd4fa33",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-dulourd",
+      "sha256": "66ed4dcea62d85fe7d07340a79c708251c6e6a76dab127acd5e3f68eeabb878f",
+      "requests": 12,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-flemmix",
+      "sha256": "507099e2679b6261860fdfbb60a713ba6deb770f717060f5c78b30afe22422ad",
+      "requests": 13,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-fluneo",
+      "sha256": "d6e71b9d64eb8e85d991b5b4510e334c767404a549420f3bcf146e7a25de8067",
+      "requests": 9,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-voiranime-homes",
+      "sha256": "18c9154e7515b700d52e7751b0d1d30ee913915369be966adf26aa0e1b9a5998",
+      "requests": 9,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-frenchstream",
+      "sha256": "f03dc4dcf07c8b52738b9bbf0768d57a208f0baa2ea0797830ac6010624a4f8e",
+      "requests": 15,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-movix",
+      "sha256": "83db844499c39eb4441af6c0396e49d208e314f68f272b6573517880b1cb04fe",
+      "requests": 16,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-sekai",
+      "sha256": "1f65f1c6cbd85f776775b783f1a7fb8af7e4088e4e5050edc13c94a88a784fc0",
+      "requests": 9,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-voiranime-be",
+      "sha256": "e89d3dc09a5a62e950f6d40e115537f948ef3905d42c82c722fba57b614ee18c",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-jetanimes",
+      "sha256": "5add39f36396f753250d2a73b9ec9a3cbc760fd5e0a51e8f2b90688cef56fcc4",
+      "requests": 18,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-senanimes",
+      "sha256": "1eecb7816630b29f07f93b1fd19963bae728d7eff44088f3d1e11a86f41863a9",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animesite",
+      "sha256": "b164792f698087ebdc0987e9661e0fc5ffc230eb53ce3c238aa2fb71c9d9509d",
+      "requests": 24,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-vostfree",
+      "sha256": "7889a066ed646f728f78f09032a3d8e840a5e0f2a3ff17aabd5d7418765259fd",
+      "requests": 9,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-nakios",
+      "sha256": "d40e8ea6cc49a5e4b718d39156082eb8ee1e5ff873c889d3dcd92b4f92e93cc6",
+      "requests": 13,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-wookafr",
+      "sha256": "4147aa04a2c228a284c03efc0d343d873d3e139769dc33ccd7176637b6bb4630",
+      "requests": 15,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-streamzo",
+      "sha256": "0c4168fb4287316a4e19563de3f93aaf74007b71e34422e29fc86de23d9e02e1",
+      "requests": 16,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-waveanime",
+      "sha256": "8d64d05f0222f69b1db0e6f70542f0fb7af35a66f8b3e4570a5bcf4cc0316c8c",
+      "requests": 12,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-neko-sama",
+      "sha256": "d6bec84ad535a74a0221d45755926c0ca708b5027d8f18e636ec84c39a44fa5a",
+      "requests": 16,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-franime",
+      "sha256": "0c65cc6202d4d4b54cce208ea52182527743f20702a0bcfff10a51dd14affcfc",
+      "requests": 11,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-voirdrama",
+      "sha256": "4cdff84549deec8c7b5014c3d873b614a53eca282beda74888af9bfbe08ce311",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-fullanime",
+      "sha256": "7f413791767b65f884a9e90fc2d322d306391fa33814a4fa858dedfe54a30a71",
+      "requests": 19,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-aniverse",
+      "sha256": "c3ee12c1d6952669f609cf8c980f61f3dec45cf682f2d0f2f1fc1f16c63c2655",
+      "requests": 10,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animevost-fr",
+      "sha256": "ea458673f85c1c8f8ac567945ff1aab7c21af1fce325fe702d0c91d05bd54c90",
+      "requests": 12,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-webflix",
+      "sha256": "76a0935391aeca6f5aece5937a608d5d508937c4cb0c9d1a3a6d93e72b96c8cc",
+      "requests": 22,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-flixvision",
+      "sha256": "ff0d629c4b20c84a98e7e04852540d51b40f3f25cf33a12037217b6179657f65",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-dessinanime",
+      "sha256": "63384bfc91982d342783274fc9ea74c59e3909fc29f8d34c8fb1d6e784293836",
+      "requests": 10,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-toonanime",
+      "sha256": "3d849b101b3859ce6a7e8c4640e1a1731c443f1813dd980db5ca46da6ad21ea8",
+      "requests": 9,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-dahmermovies-tv",
+      "sha256": "4f7332c089fec47f7d9a0469b245da0addd5ab803adca77b5b962be5120a2f21",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-reanime",
+      "sha256": "0d6ab4e088e9212b460242d7995d05eca6e706b537d9470f2eab97748a0ff67b",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animeworld",
+      "sha256": "0e7119de19ce44dae8f3db601dbd98fe1299ff2218242fda20e12a434b83da72",
+      "requests": 2,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animesalt",
+      "sha256": "ae77e6225dbe1a7efe9a004efb80ad1c4a2df084f83ef2474b5961c16a8ffcad",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-anizen",
+      "sha256": "d107d22ec64d65ce2a51e4ac76500876f4840b4c1a4923b817d531c28138dcd8",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-anikage",
+      "sha256": "26a31ee02a2982b9cc1f1e8ebe671ea1623e6e01c78762b89e13813a4c1e1692",
+      "requests": 16,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-toonstream",
+      "sha256": "b4edc67fd8c3b0484ccd56e136c2c943653a314d2c21e9de01441793751b0cc0",
+      "requests": 8,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-gokuhd",
+      "sha256": "c7c036894fa71ee7961d539b70c9a4974702c0b897db1de8cc0d7f1f95137663",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-animesky",
+      "sha256": "5ab5f281cf188550a1b3b87520035b86281a7c9c1bd395baa17fa0631c05b349",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-xdmovies",
+      "sha256": "257b1a41436c76fe6ceb57e6ca23cd8422bb1517dfc953c8c50e7b379389863e",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-asyaanimeleri",
+      "sha256": "f15db1c263dd0d6d0c0d8c9203a27d41bd1a2e363d4cb30fca45a5dba40072a4",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-hdfilmcehennemi",
+      "sha256": "a86cd6925284a6483bc4c5a6bf31f6689596a94e150e626ba031f053fe5c41a2",
+      "requests": 14,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-webdramaturkey",
+      "sha256": "64b8d6e454bd27a835a8007f57bf1735e97f93141daedcce78cc856e6ea3d115",
+      "requests": 16,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-airflix",
+      "sha256": "bf07232524b1595bcad91cef7d378134e31d2e80aa2a6eaaff3a7e40083be963",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-anineko",
+      "sha256": "078a68a35c1b53a2c2a43b66ab2af0960872e883481e88856f10aaf931d7642c",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-embed69",
+      "sha256": "09ba9c9f4087db0362f3bc6333fed5a362e7449837e7a31f27e790248397f55d",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-filmmodu",
+      "sha256": "17e91e627e6ede8df934de24a31d2f404abfd3878432c0dc5499a57a534dff98",
+      "requests": 2,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-individual.json",
+      "id": "ng-individual-tokyoinsider",
+      "sha256": "6f57b2dc9437ce8c477df935b10e08034d149b69905190802697da2f71256c53",
+      "requests": 6,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-streamflix",
+      "sha256": "8075faafc9b732b68d82943c028c854cc0c4bc48fe1e4e8e75cffe7a95966817",
+      "requests": 4,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-cinevibe",
+      "sha256": "b92b7de34b989ab61236214ca9665825658f2b2782084113953c2e133d071ced",
+      "requests": 2,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-showbox",
+      "sha256": "8eb10dfaeb4c05a01cd1b0ac41a60fbd756c5bbcc84030b85b94da88325d998e",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-animesama-co",
+      "sha256": "bf3ba9aedcf4a10334030b94ce22f4211f1dab6f6910133d09f1d05a7f6d9782",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-animoflix",
+      "sha256": "d0fed7d4bdc083f0ef462510673d8dea79fb1f9446336dfab399cd9fcc9147dc",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-french-anime",
+      "sha256": "90f9ecba3f4f6cfac7101c41448bce53a6b883f3469621977e7e2bcbf54729a1",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-french-manga",
+      "sha256": "373d2c74565ade8942a64926c354d7327982642f1dfe2dbbf7ee0ae888aadb3e",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-mugiwarastream",
+      "sha256": "4c2c1aa164c2f46a1afe2e7dfdd326fc2a2ea8d1dec18faaeeec2a9e9be522a3",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-voiranime",
+      "sha256": "05ace8027f362087b7fc61d0d3ddfbf6f8b2963c9ed56fc1798c6195dc01b5a0",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-voiranime-one",
+      "sha256": "e80d25afc51d7c89e67882fe6a5d648194f72985f1bf16d582e53513d7c69d5d",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-voiranime-rip",
+      "sha256": "628cb2db710492c55cf306c8f6f4ae0683fc263a1a62e1ebb77b253e8cae30ad",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-papadustream",
+      "sha256": "22d528109be608f84e3f28f940ff3cc7807724912ebee3afb7d4a731f07fdb97",
+      "requests": 0,
+      "fixtureResults": [],
+      "status": "fixture timeout"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-hdplay4u",
+      "sha256": "b76f6bbbbd9b31ea7ab91b8267adf44171d3b7a0a241c76917fbf9a9bd366e0a",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-anikoto",
+      "sha256": "31d09b7a06df03d85a803303059d0e203bf6636bac01fd23bfc2c2f9c5f69a3e",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-vegaplay",
+      "sha256": "60d497a81fa5f82116cd21eb3d1e718065404379103129003d27515bc6bc4df0",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-play4u",
+      "sha256": "1fa4827b1c5eb771556f13e978f4e3fd4d05b3c1091e738085294b8d2aefdfaa",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-tungtube",
+      "sha256": "60714ec8726a2d653fb0c302cded207ac2444986a52b861603f337c7bd5890ce",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-flixtrz",
+      "sha256": "b0ff3af21305d51b68a608210d8a818a5d76c61021f8c5b26a158a30cd0b1c09",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-dizibox",
+      "sha256": "0cee9776981c53249f985ed16dbdc0fed7cce86ee9686b90595e58573c06f161",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    },
+    {
+      "manifest": "manifest-experimental.json",
+      "id": "ng-individual-animetr",
+      "sha256": "2f948110905b09da373d1580dfa7bb08c2f4e06f9355661960e7b25ea162fa5d",
+      "requests": 0,
+      "fixtureResults": [
+        {
+          "type": "movie",
+          "count": 0
+        },
+        {
+          "type": "tv",
+          "count": 0
+        }
+      ],
+      "status": "no synthetic requests observed"
+    }
+  ]
+}

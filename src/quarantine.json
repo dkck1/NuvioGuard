@@ -1,4 +1,7 @@
 {
+  "cinevibe": "discovery host DNS SERVFAIL; awaiting verified upstream recovery",
+  "streamflix": "catalog exceeds the strict response limit; bounded lookup and approved playback unverified",
+  "fullanime": "original and guarded scripts hit a QuickJS stack error during isolated adapter loading",
   "tungtube": "no request observed",
   "vegaplay": "no request observed",
   "anikoto": "no request observed",

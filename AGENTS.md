@@ -14,6 +14,13 @@ Maintain a security-first, locally executing Nuvio plugin collection with wide a
    - `python tools/build.py`, then rerun checks.
 5. Check the intended diff. Do not publish, modify a router, or install anything on a user device without authorization.
 
+## Standing command: `update list`
+Treat a message consisting of `update list` (case-insensitive, with optional surrounding whitespace) as a request to execute the full provider refresh in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#full-provider-refresh-update-list). A clear request to update the provider list also invokes it. Run the workflow through discovery, safety review, testing, quarantine decisions, regeneration, and final verification.
+
+Review every existing provider and eligible new candidate using [docs/PROVIDERS.md](docs/PROVIDERS.md). Preserve strict-mode permissions and manifest defaults, keep quarantined entries experimental and disabled, and rebuild all public manifest variants. Report the latest evidence separately for offline checks, isolated synthetic tests, and authorized device playback. Publication requires separate authorization.
+
+Recheck official discovery and playback endpoints during each refresh. For a blocked, retired, or moved endpoint, check the maintainer's current repository, release notes, and official announcements for a documented replacement. Verify its ownership and scope, then test it under the same Strict policy before promoting the provider. Keep unresolved providers disabled. Keep access denials intact and exclude unverified mirrors or proxies.
+
 ## Repository conventions
 - src/guard.js is hand-maintained runtime policy; tools/build.py generates providers/*.js and public manifests. Never manually patch generated JS.
 - src/build-config.json holds quality preference. src/overrides.json, audit-hosts.json and quarantine.json hold source-specific policy. Keep host capabilities as narrow as practicable.

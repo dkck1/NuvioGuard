@@ -119,13 +119,14 @@ return module.exports && typeof module.exports.getStreams==='function' ? module.
   (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
 }).call(undefined);
 }"""
-def emit(name,entries,mode):
+def emit(name,entries,mode,concurrency=None):
  packed=[]
  for p in entries:packed.append('{spec:'+json.dumps(p['spec'],ensure_ascii=False)+',factory:'+factory_start+'\n'+p['sourceCode']+'\n'+factory_end+'}')
  # Recreate policy state per invocation: no cross-title tracking or shared
  # credentials. In-run limits/cache/health shared across all sources in pack.
  body=prefix+guard+'const entries=['+',\n'.join(packed)+'];\n'
- limits={'outputMode':mode,'concurrency':2 if len(entries)>4 else 3,'maxRequests':min(96,max(12,len(entries)*12)),'perSource':12,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
+ if concurrency is None:concurrency=2 if len(entries)>4 else 3
+ limits={'outputMode':mode,'concurrency':concurrency,'maxRequests':min(96,max(12,len(entries)*12)),'perSource':12,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
  body+='let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:'+json.dumps(limits)+'});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};\n})();\n'
  path=ROOT/'providers'/name;path.write_bytes(body.encode('utf-8'))
  return path.relative_to(ROOT).as_posix()
@@ -147,7 +148,7 @@ for mode,manifest_name in [('strict','manifest.json'),('public-https','manifest-
  items=[]
  for tag,group in packs:
   if not group:continue
-  file=emit(mode+'-'+tag+'.js',group,mode)
+  file=emit(mode+'-'+tag+'.js',group,mode,concurrency=2 if tag=='core' else None)
   items.append(entry('ng-'+mode+'-'+tag,'NuvioGuard '+tag.title()+' ('+str(len(group))+')','Bounded discovery; '+', '.join(x['spec']['name'] for x in group),file,tag=='core',group))
  manifest('NuvioGuard '+('Strict' if mode=='strict' else 'Coverage (opt-in CDN URLs)'),items,manifest_name)
 individual=[];experimental=[];localOnly=[]

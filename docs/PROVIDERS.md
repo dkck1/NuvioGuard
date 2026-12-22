@@ -1,5 +1,9 @@
 # Provider onboarding and maintenance
 
+Use [`update list`](DEVELOPMENT.md#full-provider-refresh-update-list) to refresh the whole catalog. Apply the review below to existing providers as well as new candidates. Base retention and promotion decisions on evidence for the reviewed source revision and policy.
+
+For a failed or blocked site, look for an official move in the maintainer's current source, releases, or announcements. Record the old endpoint, documented replacement, evidence link, and reachability and Strict test outcomes. Treat a redirect as a candidate for review. Keep endpoints subject to the same exact allowlists and access controls, and keep the provider disabled when a replacement cannot be verified.
+
 ## Source of truth
 | File | Role |
 |---|---|

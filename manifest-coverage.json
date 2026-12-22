@@ -5,8 +5,8 @@
   "scrapers": [
     {
       "id": "ng-public-https-core",
-      "name": "NuvioGuard Core (6)",
-      "description": "Bounded discovery; StreamFlix, Vixsrc, DVDPlay, Cinevibe, CinemaCity, AniZone",
+      "name": "NuvioGuard Core (4)",
+      "description": "Bounded discovery; Vixsrc, DVDPlay, CinemaCity, AniZone",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -347,7 +347,7 @@
     {
       "id": "ng-public-https-gowaru-7",
       "name": "NuvioGuard Gowaru-7 (4)",
-      "description": "Bounded discovery; Voirdrama, FullAnime, Aniverse, AnimeVOST.fr",
+      "description": "Bounded discovery; Voirdrama, Aniverse, AnimeVOST.fr, Webflix",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -368,8 +368,8 @@
     },
     {
       "id": "ng-public-https-gowaru-8",
-      "name": "NuvioGuard Gowaru-8 (4)",
-      "description": "Bounded discovery; Webflix, FlixVision, DessinAnime, ToonAnime",
+      "name": "NuvioGuard Gowaru-8 (3)",
+      "description": "Bounded discovery; FlixVision, DessinAnime, ToonAnime",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [

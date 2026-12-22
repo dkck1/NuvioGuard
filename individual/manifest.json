@@ -126,27 +126,6 @@
       ]
     },
     {
-      "id": "ng-individual-streamflix",
-      "name": "Guarded StreamFlix",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "../providers/individual-streamflix.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "mkv"
-      ],
-      "contentLanguage": [
-        "en",
-        "hin"
-      ]
-    },
-    {
       "id": "ng-individual-moviebox",
       "name": "Guarded MovieBox",
       "description": "Least privilege; enable individually. yoru; synthetic requests observed",
@@ -349,26 +328,6 @@
         "en",
         "hi",
         "ja"
-      ]
-    },
-    {
-      "id": "ng-individual-cinevibe",
-      "name": "Guarded Cinevibe",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "../providers/individual-cinevibe.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "en"
       ]
     },
     {
@@ -1432,27 +1391,6 @@
         "tv"
       ],
       "filename": "../providers/individual-voirdrama.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "fr"
-      ]
-    },
-    {
-      "id": "ng-individual-fullanime",
-      "name": "Guarded FullAnime",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "../providers/individual-fullanime.js",
       "enabled": false,
       "hasSettings": false,
       "formats": [

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+- Moved CineVibe to the disabled experimental list after two public resolvers returned `SERVFAIL` for its discovery host. Yoru’s current CineVibe still uses that host.
+- Moved StreamFlix to the disabled experimental list because its public catalog exceeds the strict response limit. Kept Core at two workers after the membership change.
+- Added official endpoint replacement checks to the `update list` workflow and recorded a dated isolated test run of all generated entries. Live provider validation remains pending.
+- Moved Gowaru's FullAnime to the disabled experimental list after its original and guarded scripts both failed to load in the isolated QuickJS harness.
+
 ## 1.0.0 (2026-12-22)
 - Initial least-privilege guard, local scheduling and generated strict/coverage/individual/experimental manifests.
 - 110 distinct licensed source implementations from seven pinned repositories; 92 regular and 18 experimental.

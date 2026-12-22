@@ -217,7 +217,7 @@
     ]
   },
   {
-    "testStatus": "synthetic requests observed",
+    "testStatus": "catalog exceeds the strict response limit; bounded lookup and approved playback unverified",
     "spec": {
       "id": "streamflix",
       "name": "StreamFlix",
@@ -594,7 +594,7 @@
     ]
   },
   {
-    "testStatus": "synthetic requests observed",
+    "testStatus": "discovery host DNS SERVFAIL; awaiting verified upstream recovery",
     "spec": {
       "id": "cinevibe",
       "name": "Cinevibe",
@@ -3682,7 +3682,7 @@
     ]
   },
   {
-    "testStatus": "synthetic requests observed",
+    "testStatus": "original and guarded scripts hit a QuickJS stack error during isolated adapter loading",
     "spec": {
       "id": "fullanime",
       "name": "FullAnime",

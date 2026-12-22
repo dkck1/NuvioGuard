@@ -4,6 +4,47 @@
   "description": "Local least-privilege wrappers. No user credentials; authorized media only.",
   "scrapers": [
     {
+      "id": "ng-individual-streamflix",
+      "name": "Guarded StreamFlix",
+      "description": "Least privilege; enable individually. yoru; catalog exceeds the strict response limit; bounded lookup and approved playback unverified",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-streamflix.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin"
+      ]
+    },
+    {
+      "id": "ng-individual-cinevibe",
+      "name": "Guarded Cinevibe",
+      "description": "Least privilege; enable individually. yoru; discovery host DNS SERVFAIL; awaiting verified upstream recovery",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/individual-cinevibe.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
       "id": "ng-individual-showbox",
       "name": "Guarded ShowBox",
       "description": "Least privilege; enable individually. yoru; no request observed",
@@ -212,6 +253,27 @@
       ],
       "contentLanguage": [
         "en",
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-fullanime",
+      "name": "Guarded FullAnime",
+      "description": "Least privilege; enable individually. gowaru; original and guarded scripts hit a QuickJS stack error during isolated adapter loading",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-fullanime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
         "fr"
       ]
     },

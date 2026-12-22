@@ -4,7 +4,7 @@ Least-privilege, source-transparent plugin repository for Nuvio (especially Andr
 ## Install
 1. In a Nuvio build that supports plugins, open Settings → Content & Discovery → Plugins → Add repository.
 2. Paste the [public strict manifest URL](https://raw.githubusercontent.com/dkck1/NuvioGuard/refs/heads/main/manifest.json).
-3. Start with only **NuvioGuard Core (6)** enabled. Other packs ship disabled. Enable additional packs one by one. Do not install the individual and grouped manifests together because that duplicates requests.
+3. Start with only **NuvioGuard Core** enabled. Other packs ship disabled. Enable additional packs one by one. Do not install the individual and grouped manifests together because that duplicates requests.
 
 To list providers separately, use the [individual manifest](https://raw.githubusercontent.com/dkck1/NuvioGuard/refs/heads/main/individual/manifest.json). The [experimental manifest](https://raw.githubusercontent.com/dkck1/NuvioGuard/refs/heads/main/experimental/manifest.json) lists quarantined providers for separate testing. Both lists start with every entry disabled.
 
@@ -64,7 +64,9 @@ See **docs/IP-PRIVACY.md** for a separate isolated OpenWrt/Fire TV WireGuard-onl
 
 ## Developer and coding-agent handoff
 
-This is a complete source project, not only a plugin distribution. Start with [AGENTS.md](AGENTS.md) when using Codex, Claude Code, OpenCode or another coding assistant. The following guides document the project:
+This is a complete source project, not only a plugin distribution. Start with [AGENTS.md](AGENTS.md) when using Codex, Claude Code, OpenCode or another coding assistant.
+
+Send `update list` by itself to request a [full provider refresh](docs/DEVELOPMENT.md#full-provider-refresh-update-list). It checks for official replacements when existing sites move or stop responding, reviews and tests those endpoints under Strict, and rebuilds the grouped, individual, and experimental lists.
 
 | Document | Purpose |
 |---|---|
