@@ -2,12 +2,15 @@
 Least-privilege, source-transparent plugin repository for Nuvio (especially Android TV / Fire TV). Built from pinned, licensed upstream source snapshots. For media you own, have licensed access to, or are otherwise authorized to stream.
 
 ## Install
-1. Extract this archive, keeping the whole NuvioGuard folder.
-2. Create a GitHub repository under your account and push the contents of this folder as its root. **Do not publish a repository containing private credentials, local imports, or personalized PenguPlay URLs.** The clean archive includes no user tokens. Public repositories serve raw files without login; all source, licenses and corresponding upstream code must remain available per GPL/AGPL terms. A GitHub Pages or equivalent HTTPS static server also works; no backend is needed.
-3. In a sideloaded Nuvio build that supports plugins, open Settings → Content & Discovery → Plugins → Add repository. Use:
-   `https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/refs/heads/main/manifest.json`
-4. Start with only **NuvioGuard Core (6)** enabled. Other packs ship disabled. Enable additional packs one by one. Do not install the individual and grouped manifests together: it duplicates requests.
-5. For a local test only, run `python -m http.server 8765 --bind 0.0.0.0` from this folder on your trusted LAN, then point Nuvio at `http://YOUR_PC_LAN_IP:8765/manifest.json` if your build supports local repositories. Restrict the listening port to your own LAN/firewall; do not expose this server to the Internet. Production uses HTTPS. The plugin fetch guard itself denies private/literal IP URLs.
+1. In a Nuvio build that supports plugins, open Settings → Content & Discovery → Plugins → Add repository.
+2. Paste the [public strict manifest URL](https://raw.githubusercontent.com/dkck1/NuvioGuard/refs/heads/main/manifest.json).
+3. Start with only **NuvioGuard Core (6)** enabled. Other packs ship disabled. Enable additional packs one by one. Do not install the individual and grouped manifests together because that duplicates requests.
+
+To list providers separately, use the [individual manifest](https://raw.githubusercontent.com/dkck1/NuvioGuard/refs/heads/main/individual/manifest.json). The [experimental manifest](https://raw.githubusercontent.com/dkck1/NuvioGuard/refs/heads/main/experimental/manifest.json) lists quarantined providers for separate testing. Both lists start with every entry disabled.
+
+To host your own copy, keep the project root available on an HTTPS static host. Preserve the source, licenses and corresponding upstream code. Keep private credentials, local imports and personalized PenguPlay URLs out of published copies.
+
+For a local test only, run `python -m http.server 8765 --bind 0.0.0.0` from this folder on your trusted LAN, then point Nuvio at `http://YOUR_PC_LAN_IP:8765/manifest.json` if your build supports local repositories. Restrict the listening port to your own LAN/firewall. The plugin fetch guard itself denies private and literal IP URLs.
 
 ## Which manifest?
 | File | Purpose |

@@ -10,4 +10,6 @@
 - All external source snapshots were verified with their repository licenses and archive commit identifiers, not independently audited end-to-end.
 - Phisher's official repository was unavailable; a GPL fork contributed one additional distinct source. Ray's repo is abandoned and its providers are opt-in. Gowaru provides French-focused coverage.
 - Every source in strict grouped and individual manifests has a corresponding checked-in source policy. Other providers are disabled and isolated into experimental.
-- No GitHub publishing or physical Fire TV testing performed.
+
+## Publication check
+GitHub reported the release repository as public. The [strict manifest](https://raw.githubusercontent.com/dkck1/NuvioGuard/refs/heads/main/manifest.json) and its enabled Core provider downloaded without credentials. Physical Fire TV installation and playback remain unverified.

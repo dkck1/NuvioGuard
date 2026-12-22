@@ -1,0 +1,392 @@
+{
+  "name": "NuvioGuard Experimental (all off)",
+  "version": "1.0.0",
+  "description": "Local least-privilege wrappers. No user credentials; authorized media only.",
+  "scrapers": [
+    {
+      "id": "ng-individual-showbox",
+      "name": "Guarded ShowBox",
+      "description": "Least privilege; enable individually. yoru; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-showbox.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-animesama-co",
+      "name": "Guarded AnimeSama.co (DLE Mirror)",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-animesama-co.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-animoflix",
+      "name": "Guarded AnimoFlix",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-animoflix.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-french-anime",
+      "name": "Guarded French-Anime",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-french-anime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-french-manga",
+      "name": "Guarded French-Manga",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-french-manga.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-mugiwarastream",
+      "name": "Guarded Mugiwara-no-Streaming",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-mugiwarastream.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-voiranime",
+      "name": "Guarded VoirAnime",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-voiranime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-voiranime-one",
+      "name": "Guarded VoirAnime (Anisama)",
+      "description": "Least privilege; enable individually. gowaru; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-voiranime-one.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-voiranime-rip",
+      "name": "Guarded VoirAnime.rip",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-voiranime-rip.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-papadustream",
+      "name": "Guarded Papadustream",
+      "description": "Least privilege; enable individually. gowaru; timeout",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-papadustream.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-hdplay4u",
+      "name": "Guarded HDPlay4u",
+      "description": "Least privilege; enable individually. cb; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-hdplay4u.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-individual-anikoto",
+      "name": "Guarded Anikoto",
+      "description": "Least privilege; enable individually. cb; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-anikoto.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-individual-vegaplay",
+      "name": "Guarded VegaPlay",
+      "description": "Least privilege; enable individually. cb; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-vegaplay.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-individual-play4u",
+      "name": "Guarded Play4u",
+      "description": "Least privilege; enable individually. cb; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-play4u.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-individual-tungtube",
+      "name": "Guarded TungTube",
+      "description": "Least privilege; enable individually. cb; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-tungtube.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-individual-flixtrz",
+      "name": "Guarded Flixtrz",
+      "description": "Least privilege; enable individually. cb; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-flixtrz.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-dizibox",
+      "name": "Guarded CVN-DiziBOX",
+      "description": "Least privilege; enable individually. onrc; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-dizibox.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-animetr",
+      "name": "Guarded CVN-AnimeTR",
+      "description": "Least privilege; enable individually. onrc; no request observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-animetr.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    }
+  ]
+}

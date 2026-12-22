@@ -6,4 +6,5 @@
 - Static source catalog, test evidence, provider policies, licenses and local-only authorized AIO importer.
 - IP privacy guide for isolated VPN-only Wi-Fi; no automatic router/device changes.
 - Developer handoff, architecture and security model, contribution and release guide, automated offline validation and CI definition.
-- No GitHub publication or physical Nuvio/Fire TV playback verification yet.
+- Published the strict manifest on GitHub and verified that it and its Core provider download without signing in. Physical Nuvio/Fire TV playback remains unverified.
+- Added NuvioTV-compatible manifest URLs for the individual and experimental provider lists.

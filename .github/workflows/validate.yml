@@ -23,5 +23,5 @@ jobs:
       - run: node --expose-internals tests/preflight.js
       - name: Check generated files are committed
         run: |
-          git diff --exit-code -- providers manifest.json manifest-coverage.json manifest-individual.json manifest-experimental.json docs/source-catalog.json docs/excluded.json
-          test -z "$(git ls-files --others --exclude-standard -- providers manifest.json manifest-coverage.json manifest-individual.json manifest-experimental.json docs/source-catalog.json docs/excluded.json)"
+          git diff --exit-code -- providers manifest.json manifest-coverage.json manifest-individual.json manifest-experimental.json individual/manifest.json experimental/manifest.json docs/source-catalog.json docs/excluded.json
+          test -z "$(git ls-files --others --exclude-standard -- providers manifest.json manifest-coverage.json manifest-individual.json manifest-experimental.json individual/manifest.json experimental/manifest.json docs/source-catalog.json docs/excluded.json)"

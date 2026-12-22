@@ -11,7 +11,7 @@ python tools/check_release.py
 node --test tests/guard.test.js
 node --expose-internals tests/preflight.js
 ```
-On a system where Python is named python3, substitute python3. Alternatively npm run build, npm run test, npm run preflight (with python on PATH). The builder overwrites generated providers and public manifests; review the diff.
+On Windows, run `python -X utf8 tools/build.py` if the default Python encoding causes a `UnicodeDecodeError`. On a system where Python is named python3, substitute python3. With python on PATH, npm run build, npm run test, and npm run preflight are also available. The builder overwrites generated providers and public manifests, so review the diff.
 
 ## Smoke tests
 Use tests/smoke-one.js with a generated provider and optional browser library bundle as documented in README.md. Run in a network-isolated Linux namespace with Node permission limits; the VM alone is not adequate. The synthetic fixture uses test media IDs and returns mock JSON, not playable streams. The timeout is five seconds per VM evaluation of the async wrapper. A timeout or no observed request is quarantined pending review. Historical smoke evidence lives in docs/smoke-results.json and docs/pack-smoke-results.json. Reproduce individually before promoting a source. Never run these directly on a production LAN with unrestricted credentials.

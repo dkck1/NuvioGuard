@@ -46,4 +46,9 @@ check(regular.isdisjoint(experimental), 'regular and experimental overlap')
 check(regular | experimental == public, 'manifest membership differs from public catalog')
 check(experimental == set(q) & public, 'quarantine mismatch')
 check(not any(p.name.startswith('local-only-') for p in files), 'local-only import included in public manifest')
-print(f'PASS: {len(catalog)} sources, {len(regular)} regular, {len(experimental)} experimental, {len(files)} public generated files, {len(manifests)} manifests; provenance and membership verified.')
+for directory, legacy in zip(('individual', 'experimental'), manifests[2:]):
+    alias = read(f'{directory}/manifest.json')
+    original = read(legacy)
+    original['scrapers'] = [dict(item, filename='../' + item['filename']) for item in original['scrapers']]
+    check(alias == original, f'{directory} manifest differs from {legacy}')
+print(f'PASS: {len(catalog)} sources, {len(regular)} regular, {len(experimental)} experimental, {len(files)} public generated files, {len(manifests) + 2} manifests; provenance and membership verified.')

@@ -18,7 +18,7 @@ if (UP/'aio-local/manifest.json').exists() and (ROOT/'src/aio-local-policy.json'
 GUARD=(ROOT/'src/guard.js').read_text()
 BUILD_CONFIG=load_config = json.loads((ROOT/'src/build-config.json').read_text()) if (ROOT/'src/build-config.json').exists() else {}
 def load(p):return json.loads(p.read_text())
-def write(p,x):p.write_text(json.dumps(x,indent=2,ensure_ascii=False)+'\n')
+def write(p,x):p.write_bytes((json.dumps(x,indent=2,ensure_ascii=False)+'\n').encode('utf-8'))
 def valid(h):return bool(re.fullmatch(r'[a-z0-9.-]+\.[a-z][a-z0-9-]*',h)) and not re.search(r'(?:^|\.)(?:localhost|local|lan|internal|home|test|invalid|onion|localdomain|nip\.io|sslip\.io|xip\.io)$',h)
 def candidates(s):
  urls=re.findall(r'https://[a-zA-Z0-9.-]+(?:/[^\s"\x27`<>\\,;)\]}]*)?',s)
@@ -84,7 +84,7 @@ for repo,directory,homepage,commit,license in REPOS:
   spec={'id':pid,'name':name,'repo':repo,'types':p.get('supportedTypes',['movie','tv']),'hosts':sorted(hosts),'configPaths':sorted(paths),'postHosts':sorted(post&hosts),'deniedHosts':sorted(deny),'priority':prefer.index(pid) if pid in prefer else 10,'disabled':False}
   if not hosts:skipped.append({'id':pid,'repo':repo,'reason':'no explicit HTTPS hosts identified'});continue
   # Preserve source-aligned language/format info, omit upstream logos (tracking requests).
-  item={'testStatus':quarantine.get(pid,'synthetic requests observed' if (ROOT/'docs/smoke-results.json').exists() and repo!='aio-local' else 'not yet verified'),'spec':spec,'source':str(file.relative_to(ROOT)),'upstream':homepage,'commit':commit,'license':license,'sha256':hashlib.sha256(original.encode()).hexdigest(),'patchedSha256':hashlib.sha256(s.encode()).hexdigest(),'formats':p.get('formats',[]),'languages':p.get('contentLanguage',[]),'sourceCode':s}
+  item={'testStatus':quarantine.get(pid,'synthetic requests observed' if (ROOT/'docs/smoke-results.json').exists() and repo!='aio-local' else 'not yet verified'),'spec':spec,'source':file.relative_to(ROOT).as_posix(),'upstream':homepage,'commit':commit,'license':license,'sha256':hashlib.sha256(original.encode()).hexdigest(),'patchedSha256':hashlib.sha256(s.encode()).hexdigest(),'formats':p.get('formats',[]),'languages':p.get('contentLanguage',[]),'sourceCode':s}
   catalog.append(item);selected.add(pid)
 
 # Individual scripts are also grouped into independent, small packs to bound
@@ -127,8 +127,8 @@ def emit(name,entries,mode):
  body=prefix+guard+'const entries=['+',\n'.join(packed)+'];\n'
  limits={'outputMode':mode,'concurrency':2 if len(entries)>4 else 3,'maxRequests':min(96,max(12,len(entries)*12)),'perSource':12,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
  body+='let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:'+json.dumps(limits)+'});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};\n})();\n'
- path=ROOT/'providers'/name;path.write_text(body)
- return str(path.relative_to(ROOT))
+ path=ROOT/'providers'/name;path.write_bytes(body.encode('utf-8'))
+ return path.relative_to(ROOT).as_posix()
 def entry(id,name,desc,filename,enabled,entries):
  return {'id':id,'name':name,'description':desc,'version':'1.0.0','author':'NuvioGuard (upstream authors credited)','supportedTypes':sorted(set(t for x in entries for t in x['spec']['types'])),'filename':filename,'enabled':enabled,'hasSettings':False,'formats':sorted(set(t for x in entries for t in x['formats'])) or ['mp4','mkv','m3u8'],'contentLanguage':sorted(set(t for x in entries for t in x['languages'])) or ['en']}
 def manifest(name,entries,path):
@@ -157,6 +157,14 @@ for x in catalog:
  target.append(entry('ng-individual-'+pid,'Guarded '+x['spec']['name'],'Least privilege; enable individually. '+x['spec']['repo']+'; '+x['testStatus'],file,False,[x]))
 manifest('NuvioGuard Individual (all off)',individual,'manifest-individual.json')
 manifest('NuvioGuard Experimental (all off)',experimental,'manifest-experimental.json')
+# NuvioTV expects repository URLs ending in /manifest.json. Keep the existing
+# root files and expose the same lists at canonical URLs.
+for directory, name, entries in [
+ ('individual','NuvioGuard Individual (all off)',individual),
+ ('experimental','NuvioGuard Experimental (all off)',experimental),
+]:
+ (ROOT/directory).mkdir(exist_ok=True)
+ manifest(name,[dict(item,filename='../'+item['filename']) for item in entries],directory+'/manifest.json')
 if localOnly:manifest('NuvioGuard Local Only (all off)',localOnly,'manifest-local-only.json')
 write(ROOT/'docs/source-catalog.json',[{k:v for k,v in x.items() if k!='sourceCode'} for x in catalog])
 write(ROOT/'docs/excluded.json',skipped)
