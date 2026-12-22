@@ -189,3 +189,10 @@ test('scheduler ranks quality, deduplicates, and exposes no native modules',asyn
  const out=await g.run([{spec,factory}],'962','movie');assert.equal(out.length,2);assert.equal(out[0].name,'4K');
  assert.deepEqual(await g.run([{spec,factory}],'oops<script>','movie'),[]);
 });
+
+test('custom x-* and Cookie headers are dropped even when a provider sets them (no per-provider exception)',async()=>{
+  const seen=[];const g=createGuard(async(u,i)=>{seen.push(i);return reply(u,200,'{}');},null,{});
+  const spec={id:'p',hosts:['api.example.org'],configPaths:[],postHosts:[],deniedHosts:[]};
+  await g.request(spec,'https://api.example.org/x',{headers:{'x-player-key':'k','Cookie':'c=1','Accept':'application/json'}},0,{n:0});
+  assert.equal(seen[0].headers['x-player-key'],undefined);assert.equal(seen[0].headers.cookie,undefined);assert.equal(seen[0].headers.accept,'application/json');
+});

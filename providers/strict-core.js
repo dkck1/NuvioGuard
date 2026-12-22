@@ -533,7 +533,456 @@ function createGuard(nativeFetch, hostRequire, options) {
 if(typeof module!=='undefined'&&module.exports)module.exports={createGuard};
 
 return module.exports.createGuard;})();
-const entries=[{spec:{"id": "vixsrc", "name": "Vixsrc", "repo": "yoru", "types": ["movie", "tv"], "hosts": ["api.themoviedb.org", "sub.wyzie.ru", "vixsrc.to"], "configPaths": [], "postHosts": [], "deniedHosts": [], "priority": 3, "disabled": false},factory:function(fetch, require, module, exports, restricted) {
+const entries=[{spec:{"id": "4khdhub", "name": "4KHDHub", "repo": "yoru", "types": ["movie", "tv"], "hosts": ["4khdhub.click", "4khdhub.lol", "api.themoviedb.org", "gamerxyt.com", "greenmotors.cc", "greenmotors.club", "hubcloud.cx", "hubcloud.mov", "hubdrive.blog", "raw.githubusercontent.com"], "configPaths": ["/phisher98/TVVVV/refs/heads/main/domains.json"], "postHosts": [], "deniedHosts": [], "priority": 1, "disabled": false, "playbackHostSuffixes": ["r2.cloudflarestorage.com", "workers.dev"], "limits": {"perSource": 32}},factory:function(fetch, require, module, exports, restricted) {
+'use strict';
+restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.Int8Array=typeof Int8Array!=='undefined'?Int8Array:undefined; restricted.Uint8ClampedArray=typeof Uint8ClampedArray!=='undefined'?Uint8ClampedArray:undefined; restricted.Int16Array=typeof Int16Array!=='undefined'?Int16Array:undefined; restricted.Uint16Array=typeof Uint16Array!=='undefined'?Uint16Array:undefined; restricted.Int32Array=typeof Int32Array!=='undefined'?Int32Array:undefined; restricted.Uint32Array=typeof Uint32Array!=='undefined'?Uint32Array:undefined; restricted.Float32Array=typeof Float32Array!=='undefined'?Float32Array:undefined; restricted.Float64Array=typeof Float64Array!=='undefined'?Float64Array:undefined; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
+const globalThis=restricted, global=restricted, window=restricted, self=restricted;
+const Buffer=restricted.Buffer, TextEncoder=restricted.TextEncoder, TextDecoder=restricted.TextDecoder, setTimeout=restricted.setTimeout, clearTimeout=restricted.clearTimeout, AbortController=restricted.AbortController, Reflect=restricted.Reflect;
+const process=Object.freeze({env:Object.freeze({}),platform:'unknown'});
+const navigator=Object.freeze({userAgent:'NuvioGuard/1.0'});
+const console=Object.freeze({log(){},warn(){},error(){},info(){},debug(){}});
+const Function=undefined, XMLHttpRequest=undefined, WebSocket=undefined, EventSource=undefined, localStorage=undefined, sessionStorage=undefined, indexedDB=undefined, document=undefined, Android=undefined;
+const __native_fetch=undefined, __get_tmdb_api_key=undefined, __get_scraper_settings=undefined, __get_call_args=undefined;
+const __cheerio_load=undefined, __cheerio_select=undefined, __cheerio_find=undefined, __parse_url=undefined, __cheerio_attr=undefined, __cheerio_html=undefined, __cheerio_inner_html=undefined, __cheerio_next=undefined, __cheerio_prev=undefined, __cheerio_text=undefined, __get_scraper_id=undefined, __capture_result=undefined;
+return (function() {
+'use strict';
+
+"use strict";
+var __defProp = Object.defineProperty;
+var __defProps = Object.defineProperties;
+var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b || (b = {}))
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
+var __async = (__this, __arguments, generator) => {
+  return new Promise((resolve, reject) => {
+    var fulfilled = (value) => {
+      try {
+        step(generator.next(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var rejected = (value) => {
+      try {
+        step(generator.throw(value));
+      } catch (e) {
+        reject(e);
+      }
+    };
+    var step = (x) => x.done ? resolve(x.value) : Promise.resolve(x.value).then(fulfilled, rejected);
+    step((generator = generator.apply(__this, __arguments)).next());
+  });
+};
+var BASE_URL = "https://4khdhub.click";
+var TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
+var USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36";
+var DOMAINS_URL = "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json";
+var domainCache = { url: BASE_URL, ts: 0 };
+function fetchLatestDomain() {
+  return __async(this, null, function* () {
+    const now = Date.now();
+    if (now - domainCache.ts < 36e5)
+      return domainCache.url;
+    try {
+      const response = yield fetch(DOMAINS_URL);
+      const data = yield response.json();
+      if (data && data["4khdhub"]) {
+        domainCache.url = data["4khdhub"];
+        domainCache.ts = now;
+      }
+    } catch (e) {
+    }
+    return domainCache.url;
+  });
+}
+function fetchText(_0) {
+  return __async(this, arguments, function* (url, options = {}) {
+    const retries = options.retries !== void 0 ? options.retries : 2;
+    const delay = options.delay !== void 0 ? options.delay : 1e3;
+    for (let i = 0; i <= retries; i++) {
+      try {
+        const response = yield fetch(url, {
+          headers: __spreadValues({
+            "User-Agent": USER_AGENT
+          }, options.headers)
+        });
+        return yield response.text();
+      } catch (err) {
+        console.log(`[4KHDHub] Request failed for ${url}: ${err.message}${i < retries ? `, retrying (${i + 1}/${retries})...` : ""}`);
+      }
+      if (i < retries) {
+        yield new Promise((r) => setTimeout(r, delay * Math.pow(2, i)));
+      }
+    }
+    return null;
+  });
+}
+function getTmdbDetails(tmdbId, type) {
+  return __async(this, null, function* () {
+    const isSeries = type === "series" || type === "tv";
+    const endpoint = isSeries ? "tv" : "movie";
+    const url = `https://api.themoviedb.org/3/${endpoint}/${tmdbId}?api_key=${TMDB_API_KEY}`;
+    console.log(`[4KHDHub] Fetching TMDB details from: ${url}`);
+    try {
+      const response = yield fetch(url);
+      const data = yield response.json();
+      if (isSeries) {
+        return {
+          title: data.name,
+          year: data.first_air_date ? parseInt(data.first_air_date.split("-")[0]) : 0
+        };
+      } else {
+        return {
+          title: data.title,
+          year: data.release_date ? parseInt(data.release_date.split("-")[0]) : 0
+        };
+      }
+    } catch (error) {
+      console.log(`[4KHDHub] TMDB request failed: ${error.message}`);
+      return null;
+    }
+  });
+}
+function atob(input) {
+  const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+  let str = String(input).replace(/=+$/, "");
+  if (str.length % 4 === 1) {
+    throw new Error("'atob' failed: The string to be decoded is not correctly encoded.");
+  }
+  let output = "";
+  for (let bc = 0, bs, buffer, i = 0; buffer = str.charAt(i++); ~buffer && (bs = bc % 4 ? bs * 64 + buffer : buffer, bc++ % 4) ? output += String.fromCharCode(255 & bs >> (-2 * bc & 6)) : 0) {
+    buffer = chars.indexOf(buffer);
+  }
+  return output;
+}
+function rot13Cipher(str) {
+  return str.replace(/[a-zA-Z]/g, function(c) {
+    return String.fromCharCode((c <= "Z" ? 90 : 122) >= (c = c.charCodeAt(0) + 13) ? c : c - 26);
+  });
+}
+function levenshteinDistance(s, t) {
+  if (s === t)
+    return 0;
+  const n = s.length;
+  const m = t.length;
+  if (n === 0)
+    return m;
+  if (m === 0)
+    return n;
+  const d = [];
+  for (let i = 0; i <= n; i++) {
+    d[i] = [];
+    d[i][0] = i;
+  }
+  for (let j = 0; j <= m; j++) {
+    d[0][j] = j;
+  }
+  for (let i = 1; i <= n; i++) {
+    for (let j = 1; j <= m; j++) {
+      const cost = s.charAt(i - 1) === t.charAt(j - 1) ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost);
+    }
+  }
+  return d[n][m];
+}
+function parseBytes(val) {
+  if (typeof val === "number")
+    return val;
+  if (!val)
+    return 0;
+  const match = val.match(/^([0-9.]+)\s*([a-zA-Z]+)$/);
+  if (!match)
+    return 0;
+  const num = parseFloat(match[1]);
+  const unit = match[2].toLowerCase();
+  let multiplier = 1;
+  if (unit.indexOf("k") === 0)
+    multiplier = 1024;
+  else if (unit.indexOf("m") === 0)
+    multiplier = 1024 * 1024;
+  else if (unit.indexOf("g") === 0)
+    multiplier = 1024 * 1024 * 1024;
+  else if (unit.indexOf("t") === 0)
+    multiplier = 1024 * 1024 * 1024 * 1024;
+  return num * multiplier;
+}
+function formatBytes(val) {
+  if (val === 0)
+    return "0 B";
+  const k = 1024;
+  const sizes = ["B", "KB", "MB", "GB", "TB"];
+  let i = Math.floor(Math.log(val) / Math.log(k));
+  if (i < 0)
+    i = 0;
+  return parseFloat((val / Math.pow(k, i)).toFixed(2)) + " " + sizes[i];
+}
+var cheerio = require("cheerio-without-node-native");
+function fetchPageUrl(name, year, isSeries) {
+  return __async(this, null, function* () {
+    const domain = yield fetchLatestDomain();
+    const searchUrl = `${domain}/?s=${encodeURIComponent(name + " " + year)}`;
+    console.log(`[4KHDHub] Search Request URL: ${searchUrl}`);
+    const html = yield fetchText(searchUrl);
+    if (!html) {
+      console.log("[4KHDHub] Search failed: No HTML response");
+      return null;
+    }
+    const $ = cheerio.load(html);
+    const targetType = isSeries ? "Series" : "Movies";
+    console.log(`[4KHDHub] Parsing search results for type: ${targetType}`);
+    const matchingCards = $(".movie-card").filter((_, el) => {
+      const hasFormat = $(el).find(`.movie-card-format:contains("${targetType}")`).length > 0;
+      if (!hasFormat) {
+      }
+      return hasFormat;
+    }).filter((_, el) => {
+      const metaText = $(el).find(".movie-card-meta").text();
+      const movieCardYear = parseInt(metaText);
+      const yearMatch = !isNaN(movieCardYear) && Math.abs(movieCardYear - year) <= 1;
+      if (!yearMatch) {
+        console.log(`[4KHDHub] Skip: Year mismatch (${movieCardYear} vs ${year}) - ${$(el).find(".movie-card-title").text().trim()}`);
+      }
+      return yearMatch;
+    }).filter((_, el) => {
+      const movieCardTitle = $(el).find(".movie-card-title").text().replace(/\[.*?]/g, "").trim();
+      const distance = levenshteinDistance(movieCardTitle.toLowerCase(), name.toLowerCase());
+      const match = distance < 5;
+      console.log(`[4KHDHub] Checking: "${movieCardTitle}" (Dist: ${distance}) vs "${name}"`);
+      return match;
+    }).map((_, el) => {
+      let href = $(el).attr("href");
+      if (href && !href.startsWith("http")) {
+        href = domain + (href.startsWith("/") ? "" : "/") + href;
+      }
+      return href;
+    }).get();
+    if (matchingCards.length === 0) {
+      console.log("[4KHDHub] No matching cards found after filtering");
+    } else {
+      console.log(`[4KHDHub] Found ${matchingCards.length} matching cards`);
+    }
+    return matchingCards.length > 0 ? matchingCards[0] : null;
+  });
+}
+var cheerio2 = require("cheerio-without-node-native");
+function resolveRedirectUrl(redirectUrl) {
+  return __async(this, null, function* () {
+    if (redirectUrl.includes("hubcloud.") || redirectUrl.includes("hubdrive.")) {
+      return redirectUrl;
+    }
+    const redirectHtml = yield fetchText(redirectUrl);
+    if (!redirectHtml)
+      return redirectUrl;
+    try {
+      const redirectDataMatch = redirectHtml.match(/'o','(.*?)'/);
+      if (!redirectDataMatch)
+        return redirectUrl;
+      const step1 = atob(redirectDataMatch[1]);
+      const step2 = atob(step1);
+      const step3 = rot13Cipher(step2);
+      const step4 = atob(step3);
+      const redirectData = JSON.parse(step4);
+      if (redirectData && redirectData.o) {
+        return atob(redirectData.o);
+      }
+    } catch (e) {
+      console.log(`[4KHDHub] Error resolving redirect: ${e.message}`);
+    }
+    return redirectUrl;
+  });
+}
+function extractSourceResults($, el) {
+  return __async(this, null, function* () {
+    const localHtml = $(el).html();
+    const sizeMatch = localHtml.match(/([\d.]+ ?[GM]B)/);
+    const heightMatch = localHtml.match(/\d{3,}p/);
+    const title = $(el).find(".file-title, .episode-file-title").text().trim();
+    let height = heightMatch ? parseInt(heightMatch[0]) : 0;
+    if (height === 0 && (title.includes("4K") || title.includes("4k") || localHtml.includes("4K") || localHtml.includes("4k"))) {
+      height = 2160;
+    }
+    const meta = {
+      bytes: sizeMatch ? parseBytes(sizeMatch[1]) : 0,
+      height,
+      title
+    };
+    const hubCloudLink = $(el).find("a").filter((_, a) => {
+      const text = $(a).text();
+      const href = $(a).attr("href") || "";
+      return text.includes("HubCloud") || href.includes("hubcloud.") || href.includes("hubcloud/");
+    }).attr("href");
+    if (hubCloudLink) {
+      const resolved = yield resolveRedirectUrl(hubCloudLink);
+      return { url: resolved, meta };
+    }
+    const hubDriveLink = $(el).find("a").filter((_, a) => {
+      const text = $(a).text();
+      const href = $(a).attr("href") || "";
+      return text.includes("HubDrive") || href.includes("hubdrive.") || href.includes("hubdrive/");
+    }).attr("href");
+    if (hubDriveLink) {
+      const resolvedDrive = yield resolveRedirectUrl(hubDriveLink);
+      if (resolvedDrive) {
+        const hubDriveHtml = yield fetchText(resolvedDrive);
+        if (hubDriveHtml) {
+          const $2 = cheerio2.load(hubDriveHtml);
+          const innerCloudLink = $2('a:contains("HubCloud")').attr("href") || $2("a").filter((_, a) => {
+            const text = $2(a).text();
+            const href = $2(a).attr("href") || "";
+            return text.includes("HubCloud") || href.includes("hubcloud.") || href.includes("hubcloud/");
+          }).attr("href");
+          if (innerCloudLink) {
+            return { url: innerCloudLink, meta };
+          }
+        }
+      }
+    }
+    return null;
+  });
+}
+function extractHubCloud(hubCloudUrl, baseMeta) {
+  return __async(this, null, function* () {
+    if (!hubCloudUrl)
+      return [];
+    const redirectHtml = yield fetchText(hubCloudUrl, { headers: { Referer: hubCloudUrl } });
+    if (!redirectHtml)
+      return [];
+    const redirectUrlMatch = redirectHtml.match(/var url ?= ?'(.*?)'/);
+    if (!redirectUrlMatch)
+      return [];
+    const finalLinksUrl = redirectUrlMatch[1];
+    const linksHtml = yield fetchText(finalLinksUrl, { headers: { Referer: hubCloudUrl } });
+    if (!linksHtml)
+      return [];
+    const $ = cheerio2.load(linksHtml);
+    const results = [];
+    const sizeText = $("#size").text();
+    const titleText = $("title").text().trim();
+    const currentMeta = __spreadProps(__spreadValues({}, baseMeta), {
+      bytes: parseBytes(sizeText) || baseMeta.bytes,
+      title: titleText || baseMeta.title
+    });
+    $("a").each((_, el) => {
+      const text = $(el).text().trim();
+      const href = $(el).attr("href");
+      if (!href)
+        return;
+      if (text.includes("10Gbps") || text.includes("PixelServer") || href.includes("hubcloud.cx")) {
+        results.push({
+          source: "HubCloud 10Gbps",
+          url: href,
+          meta: currentMeta
+        });
+      } else if (text.includes("Download File") || href.includes("r2.dev")) {
+        results.push({
+          source: "Direct R2",
+          url: href,
+          meta: currentMeta
+        });
+      } else if (text.includes("ZipDisk") || href.includes("workers.dev")) {
+        results.push({
+          source: "ZipDisk Server",
+          url: href,
+          meta: currentMeta
+        });
+      } else if (text.includes("FSL")) {
+        results.push({
+          source: "FSL",
+          url: href,
+          meta: currentMeta
+        });
+      }
+    });
+    return results;
+  });
+}
+var cheerio3 = require("cheerio-without-node-native");
+function getStreams(tmdbId, type, season, episode) {
+  return __async(this, null, function* () {
+    const tmdbDetails = yield getTmdbDetails(tmdbId, type);
+    if (!tmdbDetails)
+      return [];
+    const { title, year } = tmdbDetails;
+    console.log(`[4KHDHub] Search: ${title} (${year})`);
+    const isSeries = type === "series" || type === "tv";
+    const pageUrl = yield fetchPageUrl(title, year, isSeries);
+    if (!pageUrl) {
+      console.log("[4KHDHub] Page not found");
+      return [];
+    }
+    console.log(`[4KHDHub] Found page: ${pageUrl}`);
+    const html = yield fetchText(pageUrl);
+    if (!html)
+      return [];
+    const $ = cheerio3.load(html);
+    const itemsToProcess = [];
+    if (isSeries && season && episode) {
+      const seasonStr = "S" + String(season).padStart(2, "0");
+      const episodeStr = "Episode-" + String(episode).padStart(2, "0");
+      $(".episode-item").each((_, el) => {
+        if ($(".episode-title", el).text().includes(seasonStr)) {
+          const downloadItems = $(".episode-download-item", el).filter((_2, item) => $(item).text().includes(episodeStr));
+          downloadItems.each((_2, item) => {
+            itemsToProcess.push(item);
+          });
+        }
+      });
+    } else {
+      $(".download-item").each((_, el) => {
+        itemsToProcess.push(el);
+      });
+    }
+    console.log(`[4KHDHub] Processing ${itemsToProcess.length} items`);
+    const streamPromises = itemsToProcess.map((item) => __async(this, null, function* () {
+      try {
+        const sourceResult = yield extractSourceResults($, item);
+        if (sourceResult && sourceResult.url) {
+          console.log(`[4KHDHub] Extracting from HubCloud: ${sourceResult.url}`);
+          const extractedLinks = yield extractHubCloud(sourceResult.url, sourceResult.meta);
+          return extractedLinks.map((link) => ({
+            name: `4KHDHub - ${link.source}${sourceResult.meta.height ? ` ${sourceResult.meta.height}p` : ""}`,
+            title: `${link.meta.title}
+${formatBytes(link.meta.bytes || 0)}`,
+            url: link.url,
+            quality: sourceResult.meta.height ? `${sourceResult.meta.height}p` : void 0,
+            behaviorHints: {
+              bingeGroup: `4khdhub-${link.source}`
+            }
+          }));
+        }
+        return [];
+      } catch (err) {
+        console.log(`[4KHDHub] Item processing error: ${err.message}`);
+        return [];
+      }
+    }));
+    const results = yield Promise.all(streamPromises);
+    return results.reduce((acc, val) => acc.concat(val), []);
+  });
+}
+module.exports = { getStreams };
+
+
+return module.exports && typeof module.exports.getStreams==='function' ? module.exports :
+  (typeof getStreams==='function' ? {getStreams:getStreams} :
+  (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
+}).call(undefined);
+}},
+{spec:{"id": "castle", "name": "Castle", "repo": "yoru", "types": ["movie", "tv"], "hosts": ["api.hlowb.com", "api.themoviedb.org"], "configPaths": [], "postHosts": [], "deniedHosts": [], "priority": 0, "disabled": false},factory:function(fetch, require, module, exports, restricted) {
 'use strict';
 restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.Int8Array=typeof Int8Array!=='undefined'?Int8Array:undefined; restricted.Uint8ClampedArray=typeof Uint8ClampedArray!=='undefined'?Uint8ClampedArray:undefined; restricted.Int16Array=typeof Int16Array!=='undefined'?Int16Array:undefined; restricted.Uint16Array=typeof Uint16Array!=='undefined'?Uint16Array:undefined; restricted.Int32Array=typeof Int32Array!=='undefined'?Int32Array:undefined; restricted.Uint32Array=typeof Uint32Array!=='undefined'?Uint32Array:undefined; restricted.Float32Array=typeof Float32Array!=='undefined'?Float32Array:undefined; restricted.Float64Array=typeof Float64Array!=='undefined'?Float64Array:undefined; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
 const globalThis=restricted, global=restricted, window=restricted, self=restricted;
@@ -548,8 +997,8 @@ return (function() {
 'use strict';
 
 /**
- * vixsrc - Built from src/vixsrc/
- * Generated: 2025-12-31T21:23:16.687Z
+ * castle - Built from src/castle/
+ * Generated: 2025-12-31T21:23:16.715Z
  */
 "use strict";
 var __defProp = Object.defineProperty;
@@ -589,191 +1038,478 @@ var __async = (__this, __arguments, generator) => {
   });
 };
 
-// src/vixsrc/constants.js
-var TMDB_API_KEY = "68e094699525b18a70bab2f86b1fa706";
-var BASE_URL = "https://vixsrc.to";
-var USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+// src/castle/constants.js
+var TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
+var TMDB_BASE_URL = "https://api.themoviedb.org/3";
+var CASTLE_BASE = "https://api.hlowb.com";
+var PKG = "com.external.castle";
+var CHANNEL = "IndiaA";
+var CLIENT = "1";
+var LANG = "en-US";
+var API_HEADERS = {
+  "User-Agent": "okhttp/4.9.3",
+  "Accept": "application/json",
+  "Accept-Language": "en-US,en;q=0.9",
+  "Connection": "Keep-Alive",
+  "Referer": CASTLE_BASE
+};
+var PLAYBACK_HEADERS = {
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+  "Accept": "video/webm,video/ogg,video/*;q=0.9,application/ogg;q=0.7,audio/*;q=0.6,*/*;q=0.5",
+  "Accept-Language": "en-US,en;q=0.9",
+  "Accept-Encoding": "identity",
+  "Connection": "keep-alive",
+  "Sec-Fetch-Dest": "video",
+  "Sec-Fetch-Mode": "no-cors",
+  "Sec-Fetch-Site": "cross-site",
+  "DNT": "1"
+};
 
-// src/vixsrc/http.js
+// src/castle/http.js
 function makeRequest(_0) {
   return __async(this, arguments, function* (url, options = {}) {
-    const defaultHeaders = __spreadValues({
-      "User-Agent": USER_AGENT,
-      "Accept": "application/json,*/*",
-      "Accept-Language": "en-US,en;q=0.5",
-      "Accept-Encoding": "gzip, deflate",
-      "Connection": "keep-alive"
-    }, options.headers);
     try {
-      const response = yield fetch(url, __spreadValues({
+      const response = yield fetch(url, {
         method: options.method || "GET",
-        headers: defaultHeaders
-      }, options));
+        headers: __spreadValues(__spreadValues({}, API_HEADERS), options.headers),
+        body: options.body
+      });
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}: ${response.statusText}`);
       }
       return response;
     } catch (error) {
-      console.error(`[Vixsrc] Request failed for ${url}: ${error.message}`);
+      console.error(`[Castle] Request failed for ${url}: ${error.message}`);
+      throw error;
+    }
+  });
+}
+function extractCipherFromResponse(response) {
+  return __async(this, null, function* () {
+    const text = yield response.text();
+    const trimmed = text.trim();
+    if (!trimmed) {
+      throw new Error("Empty response");
+    }
+    try {
+      const json = JSON.parse(trimmed);
+      if (json && json.data && typeof json.data === "string") {
+        return json.data.trim();
+      }
+    } catch (e) {
+    }
+    return trimmed;
+  });
+}
+function extractDataBlock(obj) {
+  if (obj && obj.data && typeof obj.data === "object") {
+    return obj.data;
+  }
+  return obj || {};
+}
+
+// src/castle/tmdb.js
+function getTMDBDetails(tmdbId, mediaType) {
+  return __async(this, null, function* () {
+    const endpoint = mediaType === "tv" ? "tv" : "movie";
+    const url = `${TMDB_BASE_URL}/${endpoint}/${tmdbId}?api_key=${TMDB_API_KEY}&append_to_response=external_ids`;
+    const response = yield makeRequest(url);
+    const data = yield response.json();
+    const title = mediaType === "tv" ? data.name : data.title;
+    const releaseDate = mediaType === "tv" ? data.first_air_date : data.release_date;
+    const year = releaseDate ? parseInt(releaseDate.split("-")[0]) : null;
+    return {
+      title,
+      year,
+      tmdbId
+    };
+  });
+}
+
+// src/castle/decrypt.js
+function decryptCastle(encryptedB64, securityKeyB64) {
+  return __async(this, null, function* () {
+    console.log("[Castle] Starting local AES-CBC decryption...");
+    try {
+      const CryptoJS = require("crypto-js");
+      
+      // Monkey-patch to bypass NuvioMobile QuickJS JNI typed array mapping bug
+      if (typeof __crypto_aes_decrypt_raw !== 'undefined') {
+        const originalDecrypt = CryptoJS.AES.decrypt;
+        CryptoJS.AES.decrypt = function(cipher, key, options) {
+          try {
+            const wordArrayToBytes = (wordArray) => {
+              const bytes = new Uint8Array(wordArray.sigBytes);
+              for (let i = 0; i < wordArray.sigBytes; i++) {
+                bytes[i] = (wordArray.words[i >>> 2] >>> (24 - (i % 4) * 8)) & 0xff;
+              }
+              return bytes;
+            };
+            const toUint8Array = (data) => {
+              if (data instanceof Uint8Array) return data;
+              if (data instanceof ArrayBuffer) return new Uint8Array(data);
+              if (data && typeof data.length === 'number') return new Uint8Array(Array.prototype.slice.call(data));
+              return new Uint8Array(0);
+            };
+            const data = typeof cipher === 'string'
+              ? new Uint8Array(Array.from(atob(cipher), c => c.charCodeAt(0)))
+              : (cipher.ciphertext ? wordArrayToBytes(cipher.ciphertext) : toUint8Array(cipher));
+            const kBytes = wordArrayToBytes(key);
+            const ivBytes = (options && options.iv) ? wordArrayToBytes(options.iv) : new Uint8Array(0);
+            const mode = (options && options.mode) || 'AES-CBC';
+            
+            // Map Uint8Array (unsigned) to Int8Array (signed) to match Kotlin ByteArray
+            const keyArg = typeof Int8Array !== 'undefined' ? new Int8Array(kBytes.buffer) : kBytes;
+            const ivArg = typeof Int8Array !== 'undefined' ? new Int8Array(ivBytes.buffer) : ivBytes;
+            const dataArg = typeof Int8Array !== 'undefined' ? new Int8Array(data.buffer) : data;
+            
+            const resBytes = __crypto_aes_decrypt_raw(mode, keyArg, ivArg, dataArg);
+            const plain = new TextDecoder().decode(resBytes);
+            return { toString: function() { return plain; } };
+          } catch (err) {
+            console.error("[Castle JNI Patch] Decrypt failed, falling back:", err);
+            return originalDecrypt.call(CryptoJS.AES, cipher, key, options);
+          }
+        };
+      }
+
+      const CASTLE_SUFFIX = "T!BgJB";
+      
+      const securityKeyWords = CryptoJS.enc.Base64.parse(securityKeyB64);
+      const suffixWords = CryptoJS.enc.Utf8.parse(CASTLE_SUFFIX);
+      const keyMaterial = securityKeyWords.concat(suffixWords);
+      
+      let finalKey;
+      if (keyMaterial.sigBytes < 16) {
+        const padding = CryptoJS.lib.WordArray.create(new Array(16 - keyMaterial.sigBytes).fill(0));
+        finalKey = keyMaterial.concat(padding);
+      } else if (keyMaterial.sigBytes > 16) {
+        finalKey = CryptoJS.lib.WordArray.create(keyMaterial.words.slice(0, 4), 16);
+      } else {
+        finalKey = keyMaterial;
+      }
+      
+      const iv = finalKey;
+      
+      const decrypted = CryptoJS.AES.decrypt(encryptedB64, finalKey, {
+        iv,
+        mode: CryptoJS.mode.CBC,
+        padding: CryptoJS.pad.Pkcs7
+      });
+      
+      const result = decrypted.toString(CryptoJS.enc.Utf8);
+      if (!result) {
+        throw new Error("Decryption resulted in empty string (possible key/IV mismatch)");
+      }
+      
+      console.log("[Castle] Local decryption successful");
+      return result;
+    } catch (error) {
+      console.error(`[Castle] Local decryption failed: ${error.message}`);
       throw error;
     }
   });
 }
 
-// src/vixsrc/tmdb.js
-function getTmdbInfo(tmdbId, mediaType) {
+// src/castle/api.js
+function getSecurityKey() {
   return __async(this, null, function* () {
-    var _a, _b;
-    const endpoint = mediaType === "tv" ? "tv" : "movie";
-    const url = `https://api.themoviedb.org/3/${endpoint}/${tmdbId}?api_key=${TMDB_API_KEY}`;
+    console.log("[Castle] Fetching security key...");
+    const url = `${CASTLE_BASE}/v0.1/system/getSecurityKey/1?channel=${CHANNEL}&clientType=${CLIENT}&lang=${LANG}`;
     const response = yield makeRequest(url);
     const data = yield response.json();
-    const title = mediaType === "tv" ? data.name : data.title;
-    const year = mediaType === "tv" ? (_a = data.first_air_date) == null ? void 0 : _a.substring(0, 4) : (_b = data.release_date) == null ? void 0 : _b.substring(0, 4);
-    if (!title) {
-      throw new Error("Could not extract title from TMDB response");
+    if (data.code !== 200 || !data.data) {
+      throw new Error(`Security key API error: ${JSON.stringify(data)}`);
     }
-    console.log(`[Vixsrc] TMDB Info: "${title}" (${year})`);
-    return { title, year, data };
+    console.log("[Castle] Security key obtained");
+    return data.data;
+  });
+}
+function searchCastle(securityKey, keyword, page = 1, size = 30) {
+  return __async(this, null, function* () {
+    console.log(`[Castle] Searching for: ${keyword}`);
+    const params = new URLSearchParams({
+      channel: CHANNEL,
+      clientType: CLIENT,
+      keyword,
+      lang: LANG,
+      mode: "1",
+      packageName: PKG,
+      page: page.toString(),
+      size: size.toString()
+    });
+    const url = `${CASTLE_BASE}/film-api/v1.1.0/movie/searchByKeyword?${params.toString()}`;
+    const response = yield makeRequest(url);
+    const cipher = yield extractCipherFromResponse(response);
+    const decrypted = yield decryptCastle(cipher, securityKey);
+    return JSON.parse(decrypted);
+  });
+}
+function getDetails(securityKey, movieId) {
+  return __async(this, null, function* () {
+    console.log(`[Castle] Fetching details for movieId: ${movieId}`);
+    const url = `${CASTLE_BASE}/film-api/v1.9.9/movie?channel=${CHANNEL}&clientType=${CLIENT}&lang=${LANG}&movieId=${movieId}&packageName=${PKG}`;
+    const response = yield makeRequest(url);
+    const cipher = yield extractCipherFromResponse(response);
+    const decrypted = yield decryptCastle(cipher, securityKey);
+    return JSON.parse(decrypted);
+  });
+}
+function getVideoV1(securityKey, movieId, episodeId, languageId, resolution = 2) {
+  return __async(this, null, function* () {
+    console.log(`[Castle] Fetching video (v1) for movieId: ${movieId}, languageId: ${languageId}`);
+    const url = `${CASTLE_BASE}/film-api/v2.0.1/movie/getVideo2?clientType=${CLIENT}&packageName=${PKG}&channel=${CHANNEL}&lang=${LANG}`;
+    const body = {
+      mode: "1",
+      appMarket: "GuanWang",
+      clientType: CLIENT,
+      woolUser: "false",
+      apkSignKey: "ED0955EB04E67A1D9F3305B95454FED485261475",
+      androidVersion: "13",
+      movieId: movieId.toString(),
+      episodeId: episodeId.toString(),
+      languageId: languageId.toString(),
+      isNewUser: "true",
+      resolution: resolution.toString(),
+      packageName: PKG
+    };
+    const response = yield makeRequest(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    });
+    const cipher = yield extractCipherFromResponse(response);
+    const decrypted = yield decryptCastle(cipher, securityKey);
+    return JSON.parse(decrypted);
+  });
+}
+function getVideo2(securityKey, movieId, episodeId, resolution = 2) {
+  return __async(this, null, function* () {
+    console.log(`[Castle] Fetching video (v2) for movieId: ${movieId}, episodeId: ${episodeId}`);
+    const url = `${CASTLE_BASE}/film-api/v2.0.1/movie/getVideo2?clientType=${CLIENT}&packageName=${PKG}&channel=${CHANNEL}&lang=${LANG}`;
+    const body = {
+      mode: "1",
+      appMarket: "GuanWang",
+      clientType: CLIENT,
+      woolUser: "false",
+      apkSignKey: "ED0955EB04E67A1D9F3305B95454FED485261475",
+      androidVersion: "13",
+      movieId: movieId.toString(),
+      episodeId: episodeId.toString(),
+      isNewUser: "true",
+      resolution: resolution.toString(),
+      packageName: PKG
+    };
+    const response = yield makeRequest(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    });
+    const cipher = yield extractCipherFromResponse(response);
+    const decrypted = yield decryptCastle(cipher, securityKey);
+    return JSON.parse(decrypted);
+  });
+}
+function findCastleMovieId(securityKey, tmdbInfo) {
+  return __async(this, null, function* () {
+    const searchTerm = tmdbInfo.year ? `${tmdbInfo.title} ${tmdbInfo.year}` : tmdbInfo.title;
+    const searchResult = yield searchCastle(securityKey, searchTerm);
+    const data = extractDataBlock(searchResult);
+    const rows = data.rows || [];
+    if (rows.length === 0) {
+      throw new Error("No search results found");
+    }
+    for (const item of rows) {
+      const itemTitle = (item.title || item.name || "").toLowerCase();
+      const searchTitle = tmdbInfo.title.toLowerCase();
+      if (itemTitle.includes(searchTitle) || searchTitle.includes(itemTitle)) {
+        const movieId2 = item.id || item.redirectId || item.redirectIdStr;
+        if (movieId2) {
+          console.log(`[Castle] Found match: ${item.title || item.name} (id: ${movieId2})`);
+          return movieId2.toString();
+        }
+      }
+    }
+    const firstItem = rows[0];
+    const movieId = firstItem.id || firstItem.redirectId || firstItem.redirectIdStr;
+    if (movieId) {
+      console.log(`[Castle] Using first result: ${firstItem.title || firstItem.name} (id: ${movieId})`);
+      return movieId.toString();
+    }
+    throw new Error("Could not extract movie ID from search results");
   });
 }
 
-// src/vixsrc/extractor.js
-function extractStreamFromPage(contentType, contentId, seasonNum, episodeNum) {
-  return __async(this, null, function* () {
-    let vixsrcUrl;
-    let subtitleApiUrl;
-    if (contentType === "movie") {
-      vixsrcUrl = `${BASE_URL}/movie/${contentId}`;
-      subtitleApiUrl = `https://sub.wyzie.ru/search?id=${contentId}`;
-    } else {
-      vixsrcUrl = `${BASE_URL}/tv/${contentId}/${seasonNum}/${episodeNum}`;
-      subtitleApiUrl = `https://sub.wyzie.ru/search?id=${contentId}&season=${seasonNum}&episode=${episodeNum}`;
-    }
-    console.log(`[Vixsrc] Fetching: ${vixsrcUrl}`);
-    const response = yield makeRequest(vixsrcUrl, {
-      headers: {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+// src/castle/utils.js
+function getQualityValue(quality) {
+  if (!quality)
+    return 0;
+  const cleanQuality = quality.toString().toLowerCase().replace(/^(sd|hd|fhd|uhd|4k)\s*/i, "").replace(/p$/, "").trim();
+  const qualityMap = {
+    "4k": 2160,
+    "2160": 2160,
+    "1440": 1440,
+    "1080": 1080,
+    "720": 720,
+    "480": 480,
+    "360": 360,
+    "240": 240
+  };
+  if (qualityMap[cleanQuality]) {
+    return qualityMap[cleanQuality];
+  }
+  const numQuality = parseInt(cleanQuality);
+  if (!isNaN(numQuality) && numQuality > 0) {
+    return numQuality;
+  }
+  return 0;
+}
+function formatSize(sizeValue) {
+  if (typeof sizeValue !== "number" || sizeValue <= 0) {
+    return "Unknown";
+  }
+  if (sizeValue > 1e9) {
+    return `${(sizeValue / 1e9).toFixed(2)} GB`;
+  }
+  return `${(sizeValue / 1e6).toFixed(0)} MB`;
+}
+function resolutionToQuality(resolution) {
+  const qualityMap = {
+    1: "480p",
+    2: "720p",
+    3: "1080p"
+  };
+  return qualityMap[resolution] || `${resolution}p`;
+}
+
+// src/castle/index.js
+function processVideoResponse(videoData, mediaInfo, seasonNum, episodeNum, resolution, languageInfo) {
+  const streams = [];
+  const data = extractDataBlock(videoData);
+  const videoUrl = data.videoUrl;
+  if (!videoUrl) {
+    console.log("[Castle] No videoUrl found in response");
+    return streams;
+  }
+  
+  const subtitles = [];
+  if (data.subtitles && Array.isArray(data.subtitles)) {
+    data.subtitles.forEach((sub) => {
+      if (sub.url) {
+        subtitles.push({
+          url: sub.url,
+          language: sub.abbreviate || "Unknown",
+          name: sub.title || sub.abbreviate || "Unknown",
+          headers: PLAYBACK_HEADERS
+        });
       }
     });
-    const html = yield response.text();
-    console.log(`[Vixsrc] HTML length: ${html.length} characters`);
-    let masterPlaylistUrl = null;
-    if (html.includes("window.masterPlaylist")) {
-      console.log("[Vixsrc] Found window.masterPlaylist");
-      const urlMatch = html.match(/url:\s*['"]([^'"]+)['"]/);
-      const tokenMatch = html.match(/['"]?token['"]?\s*:\s*['"]([^'"]+)['"]/);
-      const expiresMatch = html.match(/['"]?expires['"]?\s*:\s*['"]([^'"]+)['"]/);
-      if (urlMatch && tokenMatch && expiresMatch) {
-        const baseUrl = urlMatch[1];
-        const token = tokenMatch[1];
-        const expires = expiresMatch[1];
-        console.log("[Vixsrc] Extracted tokens:");
-        console.log(`  - Base URL: ${baseUrl}`);
-        console.log(`  - Token: ${token.substring(0, 20)}...`);
-        console.log(`  - Expires: ${expires}`);
-        if (baseUrl.includes("?b=1")) {
-          masterPlaylistUrl = `${baseUrl}&token=${token}&expires=${expires}&h=1&lang=en`;
-        } else {
-          masterPlaylistUrl = `${baseUrl}?token=${token}&expires=${expires}&h=1&lang=en`;
+  }
+
+  let mediaTitle = mediaInfo.title || "Unknown";
+  if (mediaInfo.year) {
+    mediaTitle += ` (${mediaInfo.year})`;
+  }
+  if (seasonNum && episodeNum) {
+    mediaTitle = `${mediaInfo.title} S${String(seasonNum).padStart(2, "0")}E${String(episodeNum).padStart(2, "0")}`;
+  }
+  const quality = resolutionToQuality(resolution);
+  if (data.videos && Array.isArray(data.videos)) {
+    for (const video of data.videos) {
+      let videoQuality = video.resolutionDescription || video.resolution || quality;
+      videoQuality = videoQuality.replace(/^(SD|HD|FHD)\s+/i, "");
+      const streamName = languageInfo ? `Castle ${languageInfo} - ${videoQuality}` : `Castle - ${videoQuality}`;
+      streams.push({
+        name: streamName,
+        title: mediaTitle,
+        url: video.url || videoUrl,
+        quality: videoQuality,
+        size: formatSize(video.size),
+        headers: PLAYBACK_HEADERS,
+        provider: "castle",
+        subtitles
+      });
+    }
+  } else {
+    const streamName = languageInfo ? `Castle ${languageInfo} - ${quality}` : `Castle - ${quality}`;
+    streams.push({
+      name: streamName,
+      title: mediaTitle,
+      url: videoUrl,
+      quality,
+      size: formatSize(data.size),
+      headers: PLAYBACK_HEADERS,
+      provider: "castle",
+      subtitles
+    });
+  }
+  return streams;
+}
+function getStreams(tmdbId, mediaType, seasonNum, episodeNum) {
+  return __async(this, null, function* () {
+    console.log(`[Castle] Starting extraction for TMDB ID: ${tmdbId}, Type: ${mediaType}${mediaType === "tv" ? `, S:${seasonNum}E:${episodeNum}` : ""}`);
+    try {
+      const tmdbInfo = yield getTMDBDetails(tmdbId, mediaType);
+      console.log(`[Castle] TMDB Info: "${tmdbInfo.title}" (${tmdbInfo.year || "N/A"})`);
+      const securityKey = yield getSecurityKey();
+      const movieId = yield findCastleMovieId(securityKey, tmdbInfo);
+      let details = yield getDetails(securityKey, movieId);
+      let currentMovieId = movieId;
+      if (mediaType === "tv" && seasonNum && episodeNum) {
+        const data = extractDataBlock(details);
+        const seasons = data.seasons || [];
+        const season = seasons.find((s) => s.number === seasonNum);
+        if (season && season.movieId && season.movieId !== movieId) {
+          console.log(`[Castle] Fetching season ${seasonNum} details...`);
+          details = yield getDetails(securityKey, season.movieId.toString());
+          currentMovieId = season.movieId.toString();
         }
-        console.log(`[Vixsrc] Constructed master playlist URL: ${masterPlaylistUrl}`);
       }
-    }
-    if (!masterPlaylistUrl) {
-      const m3u8Match = html.match(/(https?:\/\/[^'"\s]+\.m3u8[^'"\s]*)/);
-      if (m3u8Match) {
-        masterPlaylistUrl = m3u8Match[1];
-        console.log("[Vixsrc] Found direct .m3u8 URL:", masterPlaylistUrl);
+      const detailsData = extractDataBlock(details);
+      const episodes = detailsData.episodes || [];
+      let episodeId = null;
+      if (mediaType === "tv" && seasonNum && episodeNum) {
+        const episode2 = episodes.find((e) => e.number === episodeNum);
+        if (episode2 && episode2.id) {
+          episodeId = episode2.id.toString();
+        }
+      } else if (episodes.length > 0) {
+        episodeId = episodes[0].id.toString();
       }
-    }
-    if (!masterPlaylistUrl) {
-      const scriptMatches = html.match(new RegExp("<script[^>]*>(.*?)<\\/script>", "gs"));
-      if (scriptMatches) {
-        for (const script of scriptMatches) {
-          const streamMatch = script.match(/['"]?(https?:\/\/[^'"\s]+(?:\.m3u8|playlist)[^'"\s]*)/);
-          if (streamMatch) {
-            masterPlaylistUrl = streamMatch[1];
-            console.log("[Vixsrc] Found stream in script:", masterPlaylistUrl);
-            break;
+      if (!episodeId) {
+        throw new Error("Could not find episode ID");
+      }
+      const episode = episodes.find((e) => e.id.toString() === episodeId);
+      const tracks = episode && episode.tracks || [];
+      const resolution = 2;
+      const allStreams = [];
+      for (const track of tracks) {
+        const langName = track.languageName || track.abbreviate || "Unknown";
+        if (track.existIndividualVideo && track.languageId) {
+          try {
+            console.log(`[Castle] Fetching ${langName} (languageId: ${track.languageId})`);
+            const videoData = yield getVideoV1(securityKey, currentMovieId, episodeId, track.languageId, resolution);
+            const langStreams = processVideoResponse(videoData, tmdbInfo, seasonNum, episodeNum, resolution, `[${langName}]`);
+            if (langStreams.length > 0) {
+              console.log(`[Castle] \u2705 ${langName}: Found ${langStreams.length} streams`);
+              allStreams.push(...langStreams);
+            }
+          } catch (error) {
+            console.log(`[Castle] \u26A0\uFE0F ${langName}: Failed - ${error.message}`);
           }
         }
       }
-    }
-    if (!masterPlaylistUrl) {
-      console.log("[Vixsrc] No master playlist URL found");
-      return null;
-    }
-    return { masterPlaylistUrl, subtitleApiUrl };
-  });
-}
-
-// src/vixsrc/subtitles.js
-function getSubtitles(subtitleApiUrl) {
-  return __async(this, null, function* () {
-    try {
-      const response = yield makeRequest(subtitleApiUrl);
-      const subtitleData = yield response.json();
-      let subtitleTrack = subtitleData.find(
-        (track) => track.display.includes("English") && (track.encoding === "ASCII" || track.encoding === "UTF-8")
-      );
-      if (!subtitleTrack) {
-        subtitleTrack = subtitleData.find(
-          (track) => track.display.includes("English") && track.encoding === "CP1252"
-        );
+      if (allStreams.length === 0) {
+        console.log("[Castle] Falling back to shared stream (v2)");
+        const videoData = yield getVideo2(securityKey, currentMovieId, episodeId, resolution);
+        const sharedStreams = processVideoResponse(videoData, tmdbInfo, seasonNum, episodeNum, resolution, "[Shared]");
+        allStreams.push(...sharedStreams);
       }
-      if (!subtitleTrack) {
-        subtitleTrack = subtitleData.find(
-          (track) => track.display.includes("English") && track.encoding === "CP1250"
-        );
-      }
-      if (!subtitleTrack) {
-        subtitleTrack = subtitleData.find(
-          (track) => track.display.includes("English") && track.encoding === "CP850"
-        );
-      }
-      const subtitles = subtitleTrack ? subtitleTrack.url : "";
-      console.log(
-        subtitles ? `[Vixsrc] Found subtitles: ${subtitles}` : "[Vixsrc] No English subtitles found"
-      );
-      return subtitles;
+      allStreams.sort((a, b) => getQualityValue(b.quality) - getQualityValue(a.quality));
+      console.log(`[Castle] Total streams found: ${allStreams.length}`);
+      return allStreams;
     } catch (error) {
-      console.log("[Vixsrc] Subtitle fetch failed:", error.message);
-      return "";
-    }
-  });
-}
-
-// src/vixsrc/index.js
-function getStreams(tmdbId, mediaType = "movie", seasonNum = null, episodeNum = null) {
-  return __async(this, null, function* () {
-    console.log(`[Vixsrc] Fetching streams for TMDB ID: ${tmdbId}, Type: ${mediaType}`);
-    try {
-      const tmdbInfo = yield getTmdbInfo(tmdbId, mediaType);
-      const { title, year } = tmdbInfo;
-      console.log(`[Vixsrc] Title: "${title}" (${year})`);
-      const streamData = yield extractStreamFromPage(mediaType, tmdbId, seasonNum, episodeNum);
-      if (!streamData) {
-        console.log("[Vixsrc] No stream data found");
-        return [];
-      }
-      const { masterPlaylistUrl, subtitleApiUrl } = streamData;
-      const subtitles = yield getSubtitles(subtitleApiUrl);
-      const nuvioStreams = [{
-        name: "Vixsrc",
-        title: "Auto Quality Stream",
-        url: masterPlaylistUrl,
-        quality: "Auto",
-        type: "direct",
-        headers: {
-          "Referer": BASE_URL,
-          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-        }
-      }];
-      console.log("[Vixsrc] Successfully processed 1 stream with Auto quality");
-      return nuvioStreams;
-    } catch (error) {
-      console.error(`[Vixsrc] Error in getStreams: ${error.message}`);
+      console.error(`[Castle] Error: ${error.message}`);
       return [];
     }
   });
@@ -786,991 +1522,7 @@ return module.exports && typeof module.exports.getStreams==='function' ? module.
   (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
 }).call(undefined);
 }},
-{spec:{"id": "dvdplay", "name": "DVDPlay", "repo": "yoru", "types": ["movie", "tv"], "hosts": ["api.themoviedb.org", "dvdplay.cv", "pixeldrain.net"], "configPaths": [], "postHosts": [], "deniedHosts": [], "priority": 4, "disabled": false},factory:function(fetch, require, module, exports, restricted) {
-'use strict';
-restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.Int8Array=typeof Int8Array!=='undefined'?Int8Array:undefined; restricted.Uint8ClampedArray=typeof Uint8ClampedArray!=='undefined'?Uint8ClampedArray:undefined; restricted.Int16Array=typeof Int16Array!=='undefined'?Int16Array:undefined; restricted.Uint16Array=typeof Uint16Array!=='undefined'?Uint16Array:undefined; restricted.Int32Array=typeof Int32Array!=='undefined'?Int32Array:undefined; restricted.Uint32Array=typeof Uint32Array!=='undefined'?Uint32Array:undefined; restricted.Float32Array=typeof Float32Array!=='undefined'?Float32Array:undefined; restricted.Float64Array=typeof Float64Array!=='undefined'?Float64Array:undefined; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
-const globalThis=restricted, global=restricted, window=restricted, self=restricted;
-const Buffer=restricted.Buffer, TextEncoder=restricted.TextEncoder, TextDecoder=restricted.TextDecoder, setTimeout=restricted.setTimeout, clearTimeout=restricted.clearTimeout, AbortController=restricted.AbortController, Reflect=restricted.Reflect;
-const process=Object.freeze({env:Object.freeze({}),platform:'unknown'});
-const navigator=Object.freeze({userAgent:'NuvioGuard/1.0'});
-const console=Object.freeze({log(){},warn(){},error(){},info(){},debug(){}});
-const Function=undefined, XMLHttpRequest=undefined, WebSocket=undefined, EventSource=undefined, localStorage=undefined, sessionStorage=undefined, indexedDB=undefined, document=undefined, Android=undefined;
-const __native_fetch=undefined, __get_tmdb_api_key=undefined, __get_scraper_settings=undefined, __get_call_args=undefined;
-const __cheerio_load=undefined, __cheerio_select=undefined, __cheerio_find=undefined, __parse_url=undefined, __cheerio_attr=undefined, __cheerio_html=undefined, __cheerio_inner_html=undefined, __cheerio_next=undefined, __cheerio_prev=undefined, __cheerio_text=undefined, __get_scraper_id=undefined, __capture_result=undefined;
-return (function() {
-'use strict';
-
-// DVDPlay scraper for Nuvio
-// Scrapes content from dvdplay.forum with HubCloud link extraction
-
-// Constants
-const TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c"; // This will be replaced by Nuvio
-const BASE_URL = 'https://dvdplay.cv';
-
-// Temporarily disable URL validation for faster results
-global.URL_VALIDATION_ENABLED = true;
-
-// === HubCloud Extractor Functions (embedded) ===
-
-// Utility functions
-function getBaseUrl(url) {
-    try {
-        const urlObj = new URL(url);
-        return `${urlObj.protocol}//${urlObj.host}`;
-    } catch (e) {
-        return '';
-    }
-}
-
-// Base64 and encoding utilities (from 4KHDHub)
-function base64Decode(str) {
-    try {
-        // Convert base64 -> binary string -> UTF-8
-        // escape/unescape is deprecated but works in RN environments for this use case
-        return decodeURIComponent(escape(atob(str)));
-    } catch (e) {
-        return '';
-    }
-}
-
-function base64Encode(str) {
-    try {
-        return btoa(unescape(encodeURIComponent(str)));
-    } catch (e) {
-        return '';
-    }
-}
-
-function rot13(str) {
-    return (str || '').replace(/[A-Za-z]/g, function (char) {
-        var start = char <= 'Z' ? 65 : 97;
-        return String.fromCharCode(((char.charCodeAt(0) - start + 13) % 26) + start);
-    });
-}
-
-// Advanced title normalization (from 4KHDHub)
-function normalizeTitle(title) {
-    return (title || '')
-        .toLowerCase()
-        .replace(/[^a-z0-9\s]/g, ' ')
-        .replace(/\s+/g, ' ')
-        .trim();
-}
-
-// String similarity calculation (from 4KHDHub)
-function calculateSimilarity(str1, str2) {
-    var s1 = normalizeTitle(str1);
-    var s2 = normalizeTitle(str2);
-    if (s1 === s2) return 1.0;
-    var len1 = s1.length;
-    var len2 = s2.length;
-    if (len1 === 0) return len2 === 0 ? 1.0 : 0.0;
-    if (len2 === 0) return 0.0;
-    var matrix = Array(len1 + 1).fill(null).map(function () { return Array(len2 + 1).fill(0); });
-    for (var i = 0; i <= len1; i++) matrix[i][0] = i;
-    for (var j = 0; j <= len2; j++) matrix[0][j] = j;
-    for (i = 1; i <= len1; i++) {
-        for (j = 1; j <= len2; j++) {
-            var cost = s1[i - 1] === s2[j - 1] ? 0 : 1;
-            matrix[i][j] = Math.min(matrix[i - 1][j] + 1, matrix[i][j - 1] + 1, matrix[i - 1][j - 1] + cost);
-        }
-    }
-    var maxLen = Math.max(len1, len2);
-    return (maxLen - matrix[len1][len2]) / maxLen;
-}
-
-function makeRequest(url, options = {}) {
-    return new Promise((resolve, reject) => {
-        const urlObj = new URL(url);
-        const fetchOptions = {
-            method: options.method || 'GET',
-            headers: {
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
-                ...options.headers
-            },
-            timeout: 30000
-        };
-
-        fetch(url, fetchOptions)
-            .then(response => {
-                if (options.allowRedirects === false && (response.status === 301 || response.status === 302 || response.status === 303 || response.status === 307 || response.status === 308)) {
-                    resolve({ statusCode: response.status, headers: Object.fromEntries(response.headers) });
-                    return;
-                }
-
-                return response.text().then(data => {
-                    if (options.parseHTML && data) {
-                        const cheerio = require('cheerio-without-node-native');
-                        const $ = cheerio.load(data);
-                        resolve({ $: $, body: data, statusCode: response.status, headers: Object.fromEntries(response.headers) });
-                    } else {
-                        resolve({ body: data, statusCode: response.status, headers: Object.fromEntries(response.headers) });
-                    }
-                });
-            })
-            .catch(reject);
-    });
-}
-
-function getIndexQuality(str) {
-    const match = (str || '').match(/(\d{3,4})[pP]/);
-    return match ? parseInt(match[1]) : null; // Don't assume quality if not found
-}
-
-function decodeFilename(filename) {
-    if (!filename) return filename;
-
-    try {
-        let decoded = filename;
-
-        if (decoded.startsWith('UTF-8')) {
-            decoded = decoded.substring(5);
-        }
-
-        decoded = decodeURIComponent(decoded);
-
-        return decoded;
-    } catch (error) {
-        return filename;
-    }
-}
-
-function cleanTitle(title) {
-    const decodedTitle = decodeFilename(title);
-    const parts = decodedTitle.split(/[.\-_]/);
-
-    const qualityTags = ['WEBRip', 'WEB-DL', 'WEB', 'BluRay', 'HDRip', 'DVDRip', 'HDTV', 'CAM', 'TS', 'R5', 'DVDScr', 'BRRip', 'BDRip', 'DVD', 'PDTV', 'HD'];
-    const audioTags = ['AAC', 'AC3', 'DTS', 'MP3', 'FLAC', 'DD5', 'EAC3', 'Atmos'];
-    const subTags = ['ESub', 'ESubs', 'Subs', 'MultiSub', 'NoSub', 'EnglishSub', 'HindiSub'];
-    const codecTags = ['x264', 'x265', 'H264', 'HEVC', 'AVC'];
-
-    const startIndex = parts.findIndex(part =>
-        qualityTags.some(tag => part.toLowerCase().includes(tag.toLowerCase()))
-    );
-
-    const endIndex = parts.map((part, index) => {
-        const hasTag = [...subTags, ...audioTags, ...codecTags].some(tag =>
-            part.toLowerCase().includes(tag.toLowerCase())
-        );
-        return hasTag ? index : -1;
-    }).filter(index => index !== -1).pop() || -1;
-
-    if (startIndex !== -1 && endIndex !== -1 && endIndex >= startIndex) {
-        return parts.slice(startIndex, endIndex + 1).join('.');
-    } else if (startIndex !== -1) {
-        return parts.slice(startIndex).join('.');
-    } else {
-        return parts.slice(-3).join('.');
-    }
-}
-
-function getFilenameFromUrl(url) {
-    return new Promise((resolve) => {
-        try {
-            fetch(url, { method: 'HEAD', timeout: 10000 })
-                .then(response => {
-                    const contentDisposition = response.headers.get('content-disposition');
-                    let filename = null;
-
-                    if (contentDisposition) {
-                        const filenameMatch = contentDisposition.match(/filename[^;=\n]*=((['"]).*?\2|[^;\n]*)/i);
-                        if (filenameMatch && filenameMatch[1]) {
-                            filename = filenameMatch[1].replace(/["']/g, '');
-                        }
-                    }
-
-                    if (!filename) {
-                        const urlObj = new URL(url);
-                        const pathParts = urlObj.pathname.split('/');
-                        filename = pathParts[pathParts.length - 1];
-                        if (filename && filename.includes('.')) {
-                            filename = filename.replace(/\.[^.]+$/, '');
-                        }
-                    }
-
-                    const decodedFilename = decodeFilename(filename);
-                    resolve(decodedFilename || null);
-                })
-                .catch(() => resolve(null));
-        } catch (error) {
-            resolve(null);
-        }
-    });
-}
-
-function extractHubCloudLinks(url, referer = 'HubCloud') {
-    var origin;
-    try { origin = new URL(url).origin; } catch (e) { origin = ''; }
-
-    // Helper function for absolute URL resolution
-    function toAbsolute(href, base) {
-        try {
-            return new URL(href, base).href;
-        } catch (e) {
-            return href;
-        }
-    }
-
-    return makeRequest(url, { parseHTML: true })
-        .then(response => {
-            const $ = response.$;
-
-            var href;
-            if (url.indexOf('hubcloud.php') !== -1) {
-                href = url;
-            } else {
-                // Check for token-based HubCloud URLs (newer format)
-                var tokenMatch = url.match(/\/video\/([^\/\?]+)(\?token=([^&\s]+))?/);
-                if (tokenMatch) {
-                    var videoId = tokenMatch[1];
-                    var token = tokenMatch[3];
-                    if (token) {
-                        // Use the token-based URL format
-                        href = origin + '/video/' + videoId + '?token=' + token;
-                    } else {
-                        // Try to find token in the page
-                        var tokenFromPage = $.html().match(/token=([^"'\s&]+)/);
-                        if (tokenFromPage) {
-                            href = origin + '/video/' + videoId + '?token=' + tokenFromPage[1];
-                        } else {
-                            href = url; // Use original URL as fallback
-                        }
-                    }
-                } else {
-                    // Traditional approach for older HubCloud formats
-                    var rawHref = $('#download').attr('href') || $('a[href*="hubcloud.php"]').attr('href') || $('.download-btn').attr('href') || $('a[href*="download"]').attr('href');
-                    if (!rawHref) throw new Error('Download element not found');
-                    href = toAbsolute(rawHref, origin);
-                }
-            }
-
-            return makeRequest(href, { parseHTML: true }).then(function (secondResponse) {
-                return { firstResponse: response, secondResponse: secondResponse, href: href };
-            });
-        })
-        .then(response => {
-            const $$ = response.secondResponse.$; // Use $$ for the second cheerio instance like 4KHDHub
-            const href = response.href;
-
-            // Helper function to resolve intermediate HubCloud URLs (.fans/?id= and .workers.dev/?id=)
-            function resolveHubCloudUrl(url) {
-                console.log(`[DVDPlay] Resolving HubCloud URL: ${url.substring(0, 50)}...`);
-
-                // If it's already an R2 Cloudflare URL, it's already resolved
-                if (url.includes('r2.cloudflarestorage.com')) {
-                    console.log(`[DVDPlay] URL already resolved (R2): ${url.substring(0, 50)}...`);
-                    return Promise.resolve(url);
-                }
-
-                // Extract the actual download URL from 360news4u.net/dl.php?link= URLs FIRST
-                if (url.includes('360news4u.net/dl.php?link=')) {
-                    console.log(`[DVDPlay] 🔍 Processing 360news4u.net URL: ${url.substring(0, 100)}...`);
-                    const linkMatch = url.match(/360news4u\.net\/dl\.php\?link=([^&\s]+)/);
-                    console.log(`[DVDPlay] 🔍 Regex match result:`, linkMatch);
-
-                    if (linkMatch && linkMatch[1]) {
-                        const actualUrl = decodeURIComponent(linkMatch[1]);
-                        console.log(`[DVDPlay] ✅ Extracted Google Drive URL from 360news4u.net: ${actualUrl.substring(0, 80)}...`);
-                        return Promise.resolve(actualUrl);
-                    } else {
-                        console.log(`[DVDPlay] ❌ Failed to extract URL from 360news4u.net link`);
-                        console.log(`[DVDPlay] ❌ Full URL for debugging: ${url}`);
-                    }
-                }
-
-                // Extract the actual download URL from gamerxyt.com/dl.php?link= URLs
-                if (url.includes('gamerxyt.com/dl.php?link=')) {
-                    console.log(`[DVDPlay] 🔍 Processing gamerxyt.com URL: ${url.substring(0, 100)}...`);
-                    const linkMatch = url.match(/gamerxyt\.com\/dl\.php\?link=([^&\s]+)/);
-                    console.log(`[DVDPlay] 🔍 Regex match result:`, linkMatch);
-
-                    if (linkMatch && linkMatch[1]) {
-                        const actualUrl = decodeURIComponent(linkMatch[1]);
-                        console.log(`[DVDPlay] ✅ Extracted Google Drive URL from gamerxyt.com: ${actualUrl.substring(0, 80)}...`);
-                        return Promise.resolve(actualUrl);
-                    } else {
-                        console.log(`[DVDPlay] ❌ Failed to extract URL from gamerxyt.com link`);
-                        console.log(`[DVDPlay] ❌ Full URL for debugging: ${url}`);
-                    }
-                }
-
-                // If it's a direct Google Drive download URL, it might be final
-                if (url.includes('video-downloads.googleusercontent.com')) {
-                    console.log(`[DVDPlay] Google Drive download URL found: ${url.substring(0, 50)}...`);
-                    return Promise.resolve(url);
-                }
-
-                return fetch(url, {
-                    method: 'GET',
-                    headers: {
-                        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
-                        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
-                    },
-                    redirect: 'manual' // Don't follow redirects automatically
-                }).then(response => {
-                    if (response.status >= 300 && response.status < 400) {
-                        // Follow redirect manually
-                        const location = response.headers.get('location');
-                        if (location) {
-                            console.log(`[DVDPlay] Following redirect to: ${location.substring(0, 50)}...`);
-                            // Recursively resolve the redirect URL
-                            return resolveHubCloudUrl(location);
-                        }
-                    }
-
-                    // If no redirect, check if this is already a direct file URL
-                    if (response.status === 200 && response.headers.get('content-type')?.includes('video/')) {
-                        console.log(`[DVDPlay] Direct file URL found: ${url.substring(0, 50)}...`);
-                        return url;
-                    }
-
-                    // Check if it's a direct S3/R2 URL in the response
-                    if (response.status === 200) {
-                        console.log(`[DVDPlay] Checking for direct URL in response...`);
-                        return response.text().then(text => {
-                            // Look for direct download URLs in the response
-                            const directUrlMatch = text.match(/(https?:\/\/[^"'\s]+\.r2\.cloudflarestorage\.com[^"'\s]*)/);
-                            if (directUrlMatch) {
-                                console.log(`[DVDPlay] Found direct URL in response: ${directUrlMatch[1].substring(0, 50)}...`);
-                                return directUrlMatch[1];
-                            }
-
-                            // Look for other direct download patterns
-                            const otherDirectMatch = text.match(/(https?:\/\/[^"'\s]+\/[^"'\s]*\.(mkv|mp4|avi|m4v)[^"'\s]*)/i);
-                            if (otherDirectMatch) {
-                                console.log(`[DVDPlay] Found direct file URL: ${otherDirectMatch[1].substring(0, 50)}...`);
-                                return otherDirectMatch[1];
-                            }
-
-                            // Return original URL if we can't find a direct URL
-                            console.log(`[DVDPlay] No direct URL found, returning original`);
-                            return url;
-                        });
-                    }
-
-                    // Return original URL if we can't resolve it
-                    console.log(`[DVDPlay] Could not resolve URL, returning original`);
-                    return url;
-                }).catch(error => {
-                    console.log(`[DVDPlay] Error resolving URL: ${error.message}`);
-                    return url;
-                });
-            }
-
-            function buildTask(buttonText, buttonLink, headerDetails, size, quality) {
-                const qualityLabel = quality ? (' - ' + quality + 'p') : ' - Unknown';
-
-                // Pixeldrain normalization (from 4KHDHub)
-                const pd = buttonLink.match(/pixeldrain\.(?:net|dev)\/u\/([a-zA-Z0-9]+)/);
-                if (pd && pd[1]) buttonLink = 'https://pixeldrain.net/api/file/' + pd[1];
-
-                // Handle intermediate HubCloud URLs (.fans/?id=, .workers.dev/?id=, and Google Drive redirects)
-                if (buttonLink.includes('.fans/?id=') || buttonLink.includes('.workers.dev/?id=') || buttonLink.includes('360news4u.net/dl.php')) {
-                    return resolveHubCloudUrl(buttonLink)
-                        .then(resolvedUrl => {
-                            // If resolution failed and we still have an intermediate URL, try one more time
-                            if (resolvedUrl.includes('.workers.dev/?id=') &&
-                                !resolvedUrl.includes('r2.cloudflarestorage.com') &&
-                                !resolvedUrl.includes('video-downloads.googleusercontent.com') &&
-                                !resolvedUrl.includes('360news4u.net/dl.php')) {
-                                console.log(`[DVDPlay] Second attempt to resolve: ${resolvedUrl.substring(0, 50)}...`);
-                                return resolveHubCloudUrl(resolvedUrl);
-                            }
-                            return resolvedUrl;
-                        })
-                        .then(resolvedUrl => {
-                            return getFilenameFromUrl(resolvedUrl)
-                                .then(actualFilename => {
-                                    const displayFilename = actualFilename || headerDetails || 'Unknown';
-
-                                    // Try to extract quality from filename if not already found
-                                    let finalQuality = quality;
-                                    if (!finalQuality) {
-                                        finalQuality = getIndexQuality(displayFilename);
-                                    }
-                                    if (!finalQuality && headerDetails) {
-                                        finalQuality = getIndexQuality(headerDetails);
-                                    }
-
-                                    const finalQualityLabel = finalQuality ? (' - ' + finalQuality + 'p') : ' - Unknown';
-
-                                    const titleParts = [];
-                                    if (displayFilename) titleParts.push(displayFilename);
-                                    if (size) titleParts.push(size);
-                                    const finalTitle = titleParts.join('\n');
-
-                                    let name;
-                                    if (buttonText.includes('FSL Server')) name = 'DVDPlay - FSL Server' + finalQualityLabel;
-                                    else if (buttonText.includes('S3 Server')) name = 'DVDPlay - S3 Server' + finalQualityLabel;
-                                    else if (/pixeldra/i.test(buttonText) || /pixeldra/i.test(buttonLink)) name = 'DVDPlay - Pixeldrain' + finalQualityLabel;
-                                    else if (buttonText.includes('Download File')) name = 'DVDPlay - HubCloud' + finalQualityLabel;
-                                    else name = 'DVDPlay - HubCloud' + finalQualityLabel;
-
-                                    return {
-                                        name: name,
-                                        title: finalTitle,
-                                        url: resolvedUrl,
-                                        quality: finalQuality ? finalQuality + 'p' : 'Unknown',
-                                        size: size || null,
-                                        fileName: actualFilename || null,
-                                        type: 'direct'
-                                    };
-                                })
-                                .catch(() => {
-                                    const displayFilename = headerDetails || 'Unknown';
-                                    const titleParts = [];
-                                    if (displayFilename) titleParts.push(displayFilename);
-                                    if (size) titleParts.push(size);
-                                    const finalTitle = titleParts.join('\n');
-
-                                    const name = 'DVDPlay - HubCloud' + qualityLabel;
-                                    return {
-                                        name: name,
-                                        title: finalTitle,
-                                        url: resolvedUrl,
-                                        quality: quality ? quality + 'p' : 'Unknown',
-                                        size: size || null,
-                                        fileName: null,
-                                        type: 'direct'
-                                    };
-                                });
-                        });
-                }
-
-                return getFilenameFromUrl(buttonLink)
-                    .then(actualFilename => {
-                        const displayFilename = actualFilename || headerDetails || 'Unknown';
-
-                        // Try to extract quality from filename if not already found
-                        let finalQuality = quality;
-                        if (!finalQuality) {
-                            finalQuality = getIndexQuality(displayFilename);
-                        }
-                        if (!finalQuality && headerDetails) {
-                            finalQuality = getIndexQuality(headerDetails);
-                        }
-
-                        const finalQualityLabel = finalQuality ? (' - ' + finalQuality + 'p') : ' - Unknown';
-
-                        const titleParts = [];
-                        if (displayFilename) titleParts.push(displayFilename);
-                        if (size) titleParts.push(size);
-                        const finalTitle = titleParts.join('\n');
-
-                        let name;
-                        if (buttonText.includes('FSL Server')) name = 'DVDPlay - FSL Server' + finalQualityLabel;
-                        else if (buttonText.includes('S3 Server')) name = 'DVDPlay - S3 Server' + finalQualityLabel;
-                        else if (/pixeldra/i.test(buttonText) || /pixeldra/i.test(buttonLink)) name = 'DVDPlay - Pixeldrain' + finalQualityLabel;
-                        else if (buttonText.includes('Download File')) name = 'DVDPlay - HubCloud' + finalQualityLabel;
-                        else name = 'DVDPlay - HubCloud' + finalQualityLabel;
-
-                        return {
-                            name: name,
-                            title: finalTitle,
-                            url: buttonLink,
-                            quality: finalQuality ? finalQuality + 'p' : 'Unknown',
-                            size: size || null,
-                            fileName: actualFilename || null,
-                            type: 'direct'
-                        };
-                    })
-                    .catch(() => {
-                        const displayFilename = headerDetails || 'Unknown';
-                        const titleParts = [];
-                        if (displayFilename) titleParts.push(displayFilename);
-                        if (size) titleParts.push(size);
-                        const finalTitle = titleParts.join('\n');
-
-                        const name = 'DVDPlay - HubCloud' + qualityLabel;
-                        return {
-                            name: name,
-                            title: finalTitle,
-                            url: buttonLink,
-                            quality: quality ? quality + 'p' : 'Unknown',
-                            size: size || null,
-                            fileName: null,
-                            type: 'direct'
-                        };
-                    });
-            }
-
-            // Iterate per card to capture per-quality sections (from 4KHDHub)
-            const tasks = [];
-            const cards = $$('.card');
-            if (cards.length > 0) {
-                cards.each(function (ci, card) {
-                    const $card = $$(card);
-                    const header = $card.find('div.card-header').text() || $$('div.card-header').first().text() || '';
-                    const size = $card.find('i#size').text() || $$('i#size').first().text() || '';
-                    const quality = getIndexQuality(header);
-                    const headerDetails = cleanTitle(header);
-
-                    let localBtns = $card.find('div.card-body h2 a.btn');
-                    if (localBtns.length === 0) localBtns = $card.find('a.btn, .btn, a[href]');
-
-                    localBtns.each(function (i, el) {
-                        const $btn = $$(el);
-                        const text = ($btn.text() || '').trim();
-                        let link = $btn.attr('href');
-
-                        if (!link) return;
-                        link = toAbsolute(link, href);
-
-                        // Only consider plausible buttons (from 4KHDHub)
-                        const isPlausible = /(hubcloud|hubdrive|pixeldrain|buzz|10gbps|workers\.dev|r2\.dev|download|api\/file)/i.test(link) ||
-                            text.toLowerCase().includes('download');
-
-                        if (!isPlausible) return;
-
-                        tasks.push(buildTask(text, link, headerDetails, size, quality));
-                    });
-                });
-            }
-
-            // Fallback: whole page buttons (from 4KHDHub)
-            if (tasks.length === 0) {
-                let buttons = $$.root().find('div.card-body h2 a.btn');
-                if (buttons.length === 0) {
-                    const altSelectors = ['a.btn', '.btn', 'a[href]'];
-                    for (const selector of altSelectors) {
-                        buttons = $$.root().find(selector);
-                        if (buttons.length > 0) break;
-                    }
-                }
-
-                const size = $$('i#size').first().text() || '';
-                const header = $$('div.card-header').first().text() || '';
-                const quality = getIndexQuality(header);
-                const headerDetails = cleanTitle(header);
-
-                buttons.each(function (i, el) {
-                    const $btn = $$(el);
-                    const text = ($btn.text() || '').trim();
-                    let link = $btn.attr('href');
-
-                    if (!link) return;
-                    link = toAbsolute(link, href);
-
-                    tasks.push(buildTask(text, link, headerDetails, size, quality));
-                });
-            }
-
-            if (tasks.length === 0) return [];
-            return Promise.all(tasks).then(arr => (arr || []).filter(x => !!x));
-        })
-        .catch(error => {
-            console.error(`[DVDPlay] HubCloud extraction error for ${url}:`, error.message);
-            return [];
-        });
-}
-
-// Advanced redirect resolution (from 4KHDHub)
-function getRedirectLinks(url) {
-    return makeRequest(url).then(function (res) { return res.body; }).then(function (html) {
-        var regex = /s\('o','([A-Za-z0-9+/=]+)'|ck\('_wp_http_\d+','([^']+)'/g;
-        var combined = '';
-        var m;
-        while ((m = regex.exec(html)) !== null) {
-            var val = m[1] || m[2];
-            if (val) combined += val;
-        }
-        try {
-            var decoded = base64Decode(rot13(base64Decode(base64Decode(combined))));
-            var obj = JSON.parse(decoded);
-            var encodedurl = base64Decode(obj.o || '').trim();
-            var data = base64Decode(obj.data || '').trim();
-            var blog = (obj.blog_url || '').trim();
-            if (encodedurl) return encodedurl;
-            if (blog && data) {
-                return makeRequest(blog + '?re=' + data).then(function (r) { return r.body; }).then(function (txt) { return (txt || '').trim(); }).catch(function () { return ''; });
-            }
-            return '';
-        } catch (e) {
-            return '';
-        }
-    }).catch(function () { return ''; });
-}
-
-// === End of HubCloud Extractor Functions ===
-
-// Helper function for HTTP requests with better error handling
-function makeHTTPRequest(url, options = {}) {
-    const defaultHeaders = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
-        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
-        'Accept-Language': 'en-US,en;q=0.5',
-        'Accept-Encoding': 'gzip, deflate, br',
-        'Connection': 'keep-alive',
-        'Upgrade-Insecure-Requests': '1',
-        'Sec-Fetch-Dest': 'document',
-        'Sec-Fetch-Mode': 'navigate',
-        'Sec-Fetch-Site': 'none'
-    };
-
-    return fetch(url, {
-        ...options,
-        headers: {
-            ...defaultHeaders,
-            ...options.headers
-        },
-        redirect: 'follow'
-    }).then(response => {
-        // Handle different status codes more gracefully
-        if (response.status === 500) {
-            console.log(`[DVDPlay] Server error (500) for ${url}, this might be temporary`);
-            throw new Error(`Server temporarily unavailable (HTTP 500)`);
-        }
-
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-        }
-
-        return response;
-    }).catch(error => {
-        console.error(`[DVDPlay] Request failed for ${url}: ${error.message}`);
-        throw error;
-    });
-}
-
-// Search for content on DVDPlay with fallback strategies
-function searchContent(title, year, mediaType) {
-    const searchQuery = title.trim(); // Remove year from search
-    // DVDPlay expects spaces to be encoded as + signs, not %20
-    const encodedQuery = searchQuery.replace(/\s+/g, '+');
-    const searchUrl = `${BASE_URL}/search.php?q=${encodedQuery}`;
-
-    console.log(`[DVDPlay] Searching for: "${searchQuery}" at ${searchUrl}`);
-
-    return makeHTTPRequest(searchUrl)
-        .then(response => response.text())
-        .then(html => {
-            const moviePageRegex = /<a href="([^"]+)"[^>]*>\s*<p class="home">/g;
-            const results = [];
-            let match;
-
-            while ((match = moviePageRegex.exec(html)) !== null) {
-                const movieUrl = new URL(match[1], BASE_URL).href;
-                results.push({
-                    title: title, // We'll extract the actual title later
-                    url: movieUrl
-                });
-            }
-
-            console.log(`[DVDPlay] Found ${results.length} search results`);
-            return results;
-        })
-        .catch(error => {
-            console.log(`[DVDPlay] Search failed: ${error.message}`);
-
-            // Fallback strategy: try browsing recent updates on main page
-            console.log(`[DVDPlay] Attempting fallback: browsing recent updates`);
-            return searchFromMainPage(title, year).catch(fallbackError => {
-                console.error(`[DVDPlay] Fallback search also failed: ${fallbackError.message}`);
-                return [];
-            });
-        });
-}
-
-// Fallback search strategy: look through recent updates on main page
-function searchFromMainPage(title, year) {
-    console.log(`[DVDPlay] Searching main page for "${title}"`);
-
-    return makeHTTPRequest(BASE_URL)
-        .then(response => response.text())
-        .then(html => {
-            // Look for movie links in the main page
-            const movieLinkRegex = /<a href="(\/page-\d+-[^"]+)"[^>]*>([^<]+)</g;
-            const results = [];
-            let match;
-
-            const titleLower = title.toLowerCase();
-
-            while ((match = movieLinkRegex.exec(html)) !== null) {
-                const pageUrl = new URL(match[1], BASE_URL).href;
-                const pageTitle = match[2].trim();
-
-                // Simple matching - check if title words appear in the page title
-                if (titleLower.split(' ').some(word =>
-                    word.length > 2 && pageTitle.toLowerCase().includes(word)
-                )) {
-                    results.push({
-                        title: pageTitle,
-                        url: pageUrl
-                    });
-                    console.log(`[DVDPlay] Found potential match: "${pageTitle}" at ${pageUrl}`);
-                }
-            }
-
-            console.log(`[DVDPlay] Fallback search found ${results.length} potential matches`);
-            return results;
-        });
-}
-
-// Extract download links from movie page
-function extractDownloadLinks(pageUrl) {
-    console.log(`[DVDPlay] Extracting download links from: ${pageUrl}`);
-
-    return makeHTTPRequest(pageUrl)
-        .then(response => response.text())
-        .then(html => {
-            const downloadPageLinks = [];
-            const htmlChunks = html.split('<div align="center">');
-
-            for (const chunk of htmlChunks) {
-                if (chunk.includes('<a class="touch"')) {
-                    const hrefMatch = chunk.match(/href="(\/download\/file\/[^"]+)"/);
-                    if (hrefMatch) {
-                        const fullLink = new URL(hrefMatch[1], BASE_URL).href;
-                        downloadPageLinks.push(fullLink);
-                    }
-                }
-            }
-
-            console.log(`[DVDPlay] Found ${downloadPageLinks.length} download pages`);
-            return downloadPageLinks;
-        });
-}
-
-// Process download page to get HubCloud links
-function processDownloadLink(downloadPageUrl) {
-    console.log(`[DVDPlay] Processing download page: ${downloadPageUrl}`);
-
-    return makeHTTPRequest(downloadPageUrl)
-        .then(response => response.text())
-        .then(downloadPageHtml => {
-            const hubCloudUrls = [];
-
-            // Only look for HubCloud links
-            const hubCloudRegex = /<a href="(https?:\/\/hubcloud\.[^"]+)"/g;
-            let hubCloudMatch;
-
-            while ((hubCloudMatch = hubCloudRegex.exec(downloadPageHtml)) !== null) {
-                hubCloudUrls.push(hubCloudMatch[1]);
-            }
-
-            console.log(`[DVDPlay] Found ${hubCloudUrls.length} HubCloud links in page`);
-
-            // Extract final links from all HubCloud URLs
-            const finalLinkPromises = hubCloudUrls.map(hubCloudUrl => {
-                return extractHubCloudLinks(hubCloudUrl).catch(err => {
-                    console.error(`[DVDPlay] Failed to extract from ${hubCloudUrl}: ${err.message}`);
-                    return [];
-                });
-            });
-
-            return Promise.all(finalLinkPromises).then(allFinalLinks => allFinalLinks.flat());
-        })
-        .catch(error => {
-            console.error(`[DVDPlay] Error processing download link ${downloadPageUrl}: ${error.message}`);
-            return [];
-        });
-}
-
-// Find best match from search results (enhanced from 4KHDHub)
-function findBestMatch(results, query) {
-    if (!results || results.length === 0) return null;
-    if (results.length === 1) return results[0];
-
-    var scored = results.map(function (r) {
-        var score = 0;
-        if (normalizeTitle(r.title) === normalizeTitle(query)) score += 100;
-        var sim = calculateSimilarity(r.title, query); score += sim * 50;
-        if (normalizeTitle(r.title).indexOf(normalizeTitle(query)) !== -1) score += 15; // quick containment bonus
-        var lengthDiff = Math.abs(r.title.length - query.length);
-        score += Math.max(0, 10 - lengthDiff / 5);
-        if (/(19|20)\d{2}/.test(r.title)) score += 5;
-        return { item: r, score: score };
-    });
-    scored.sort(function (a, b) { return b.score - a.score; });
-    return scored[0].item;
-}
-
-// Parse quality for sorting
-function parseQualityForSort(qualityString) {
-    const match = (qualityString || '').match(/(\d{3,4})p/i);
-    return match ? parseInt(match[1], 10) : 0;
-}
-
-// Extract quality from text
-function extractQuality(text) {
-    const match = (text || '').match(/(480p|720p|1080p|2160p|4k)/i);
-    return match ? match[1] : 'Unknown';
-}
-
-// Extract size from text
-function extractSize(text) {
-    const match = (text || '').match(/\[([^\]]+)\]/);
-    return match ? match[1] : null;
-}
-
-// Get service name from URL
-function getServiceName(url) {
-    try {
-        const urlObj = new URL(url);
-        const hostname = urlObj.hostname.toLowerCase();
-
-        if (hostname.includes('gofile')) return 'GoFile';
-        if (hostname.includes('gdflix')) return 'GdFlix';
-        if (hostname.includes('filepress')) return 'FilePress';
-        if (hostname.includes('fpgo')) return 'FpGo';
-        if (hostname.includes('hubcloud')) return 'HubCloud';
-
-        // Extract domain name for unknown services
-        const parts = hostname.split('.');
-        if (parts.length >= 2) {
-            return parts[parts.length - 2].charAt(0).toUpperCase() + parts[parts.length - 2].slice(1);
-        }
-
-        return 'Unknown Service';
-    } catch (error) {
-        return 'Unknown Service';
-    }
-}
-
-// TMDB helper (from 4KHDHub)
-function getTMDBDetails(tmdbId, mediaType) {
-    var url = 'https://api.themoviedb.org/3/' + mediaType + '/' + tmdbId + '?api_key=' + TMDB_API_KEY;
-    return makeHTTPRequest(url).then(function (res) { return res.json(); }).then(function (data) {
-        if (mediaType === 'movie') {
-            return { title: data.title, original_title: data.original_title, year: data.release_date ? data.release_date.split('-')[0] : null };
-        } else {
-            return { title: data.name, original_title: data.original_name, year: data.first_air_date ? data.first_air_date.split('-')[0] : null };
-        }
-    }).catch(function () { return null; });
-}
-
-// Validate if a video URL is working (not 404 or broken)
-function validateVideoUrl(url, timeout = 10000) {
-    console.log(`[DVDPlay] Validating URL: ${url.substring(0, 100)}...`);
-
-    return fetch(url, {
-        method: 'HEAD',
-        headers: {
-            'Range': 'bytes=0-1',
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
-        },
-        signal: AbortSignal.timeout(timeout)
-    }).then(response => {
-        if (response.ok || response.status === 206) {
-            console.log(`[DVDPlay] ✓ URL validation successful (${response.status})`);
-            return true;
-        } else {
-            console.log(`[DVDPlay] ✗ URL validation failed with status: ${response.status}`);
-            return false;
-        }
-    }).catch(error => {
-        console.log(`[DVDPlay] ✗ URL validation failed: ${error.message}`);
-        return false;
-    });
-}
-
-// Main function that Nuvio will call (enhanced with better TMDB handling)
-function getStreams(tmdbId, mediaType = 'movie', seasonNum = null, episodeNum = null) {
-    console.log(`[DVDPlay] Fetching streams for TMDB ID: ${tmdbId}, Type: ${mediaType}`);
-
-    var tmdbType = (mediaType === 'series' ? 'tv' : mediaType);
-    return getTMDBDetails(tmdbId, tmdbType).then(function (tmdb) {
-        if (!tmdb || !tmdb.title) return [];
-
-        console.log(`[DVDPlay] TMDB Info: "${tmdb.title}" (${tmdb.year})`);
-
-        // 2. Search for content
-        return searchContent(tmdb.title, tmdb.year, mediaType).then(searchResults => {
-            if (searchResults.length === 0) {
-                console.log(`[DVDPlay] No search results found`);
-                return [];
-            }
-
-            // 3. Extract download links from best match
-            const selectedResult = findBestMatch(searchResults, tmdb.title);
-            return extractDownloadLinks(selectedResult.url).then(downloadLinks => {
-                if (downloadLinks.length === 0) {
-                    console.log(`[DVDPlay] No download pages found`);
-                    return [];
-                }
-
-                // 4. Process download links to get final streams
-                const streamPromises = downloadLinks.map(link => processDownloadLink(link));
-                return Promise.all(streamPromises).then(nestedStreams => {
-                    let allStreams = nestedStreams.flat();
-
-                    // 5. Filter out unwanted links (e.g., Google AMP links, suspicious domains)
-                    allStreams = allStreams.filter(stream => {
-                        const url = stream.url.toLowerCase();
-                        return !url.includes('cdn.ampproject.org') &&
-                            !url.includes('bloggingvector.shop') &&
-                            !url.includes('winexch.com');
-                    });
-
-                    // 6. Remove duplicates based on URL
-                    const uniqueStreams = Array.from(new Map(allStreams.map(stream => [stream.url, stream])).values());
-
-                    // 7. Validate URLs in parallel (optional, can be disabled for speed)
-                    console.log(`[DVDPlay] Validating ${uniqueStreams.length} stream URLs...`);
-                    const validationPromises = uniqueStreams.map(stream => {
-                        try {
-                            // Check if URL validation is enabled (can be disabled for faster results)
-                            if (typeof URL_VALIDATION_ENABLED !== 'undefined' && !URL_VALIDATION_ENABLED) {
-                                console.log(`[DVDPlay] ✓ URL validation disabled, accepting stream`);
-                                return Promise.resolve(stream);
-                            }
-
-                            return validateVideoUrl(stream.url, 8000).then(isValid => {
-                                if (isValid) {
-                                    return stream;
-                                } else {
-                                    console.log(`[DVDPlay] ✗ Filtering out invalid stream: ${stream.name}`);
-                                    return null;
-                                }
-                            }).catch(error => {
-                                console.log(`[DVDPlay] ✗ Validation error for ${stream.name}: ${error.message}`);
-                                return null; // Filter out streams that fail validation
-                            });
-                        } catch (error) {
-                            console.log(`[DVDPlay] ✗ Validation error for ${stream.name}: ${error.message}`);
-                            return Promise.resolve(null); // Filter out streams that fail validation
-                        }
-                    });
-
-                    return Promise.all(validationPromises).then(validatedStreams => {
-                        const validStreams = validatedStreams.filter(stream => stream !== null);
-
-                        // 8. Sort by quality (highest first)
-                        validStreams.sort((a, b) => {
-                            const qualityA = parseQualityForSort(a.quality);
-                            const qualityB = parseQualityForSort(b.quality);
-                            return qualityB - qualityA;
-                        });
-
-                        console.log(`[DVDPlay] Successfully processed ${validStreams.length} valid streams (${uniqueStreams.length - validStreams.length} filtered out)`);
-                        return validStreams;
-                    });
-                });
-            });
-        });
-    }).catch(function (error) {
-        console.error(`[DVDPlay] Error in getStreams: ${error.message}`);
-        return [];
-    });
-}
-
-// Export for React Native
-if (typeof module !== 'undefined' && module.exports) {
-    module.exports = { getStreams, extractHubCloudLinks, searchContent, extractDownloadLinks, processDownloadLink };
-} else {
-    global.getStreams = getStreams;
-    global.extractHubCloudLinks = extractHubCloudLinks;
-    global.searchContent = searchContent;
-    global.extractDownloadLinks = extractDownloadLinks;
-    global.processDownloadLink = processDownloadLink;
-}
-
-return module.exports && typeof module.exports.getStreams==='function' ? module.exports :
-  (typeof getStreams==='function' ? {getStreams:getStreams} :
-  (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
-}).call(undefined);
-}},
-{spec:{"id": "cinemacity", "name": "CinemaCity", "repo": "yoru", "types": ["movie", "tv"], "hosts": ["api.themoviedb.org", "cinemacity.cc"], "configPaths": [], "postHosts": [], "deniedHosts": [], "priority": 1, "disabled": false},factory:function(fetch, require, module, exports, restricted) {
+{spec:{"id": "kurage", "name": "Kurage", "repo": "yoru", "types": ["movie", "tv"], "hosts": ["api.themoviedb.org", "arm.haglund.dev", "graphql.anilist.co", "kurage.live", "v3-cinemeta.strem.io"], "configPaths": [], "postHosts": ["graphql.anilist.co"], "deniedHosts": [], "priority": 2, "disabled": false, "playbackHosts": ["kurage.live"]},factory:function(fetch, require, module, exports, restricted) {
 'use strict';
 restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.Int8Array=typeof Int8Array!=='undefined'?Int8Array:undefined; restricted.Uint8ClampedArray=typeof Uint8ClampedArray!=='undefined'?Uint8ClampedArray:undefined; restricted.Int16Array=typeof Int16Array!=='undefined'?Int16Array:undefined; restricted.Uint16Array=typeof Uint16Array!=='undefined'?Uint16Array:undefined; restricted.Int32Array=typeof Int32Array!=='undefined'?Int32Array:undefined; restricted.Uint32Array=typeof Uint32Array!=='undefined'?Uint32Array:undefined; restricted.Float32Array=typeof Float32Array!=='undefined'?Float32Array:undefined; restricted.Float64Array=typeof Float64Array!=='undefined'?Float64Array:undefined; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
 const globalThis=restricted, global=restricted, window=restricted, self=restricted;
@@ -1785,17 +1537,13 @@ return (function() {
 'use strict';
 
 /**
- * cinemacity - Built from src/cinemacity/
- * Generated: 2026-06-01T14:20:20.706Z
+ * kurage - Built from src/kurage/
+ * Generated: 2026-06-02T14:17:12.167Z
  */
-var __create = Object.create;
 var __defProp = Object.defineProperty;
 var __defProps = Object.defineProperties;
-var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
-var __getOwnPropNames = Object.getOwnPropertyNames;
 var __getOwnPropSymbols = Object.getOwnPropertySymbols;
-var __getProtoOf = Object.getPrototypeOf;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
 var __propIsEnum = Object.prototype.propertyIsEnumerable;
 var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
@@ -1811,22 +1559,6 @@ var __spreadValues = (a, b) => {
   return a;
 };
 var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
-var __copyProps = (to, from, except, desc) => {
-  if (from && typeof from === "object" || typeof from === "function") {
-    for (let key of __getOwnPropNames(from))
-      if (!__hasOwnProp.call(to, key) && key !== except)
-        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
-  }
-  return to;
-};
-var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__getProtoOf(mod)) : {}, __copyProps(
-  // If the importer is in node compatibility mode or this is not an ESM
-  // file that has been converted to a CommonJS file using a Babel-
-  // compatible transform (i.e. "__esModule" has not been set), then set
-  // "default" to the CommonJS "module.exports" for node compatibility.
-  isNodeMode || !mod || !mod.__esModule ? __defProp(target, "default", { value: mod, enumerable: true }) : target,
-  mod
-));
 var __async = (__this, __arguments, generator) => {
   return new Promise((resolve, reject) => {
     var fulfilled = (value) => {
@@ -1848,621 +1580,213 @@ var __async = (__this, __arguments, generator) => {
   });
 };
 
-// src/cinemacity/index.js
-var import_cheerio_without_node_native = __toESM(require("cheerio-without-node-native"));
-
-// src/cinemacity/constants.js
-var MAIN_URL = "https://cinemacity.cc";
-var HEADERS = {
-  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36",
-  "Cookie": "dle_user_id=32729; dle_password=894171c6a8dab18ee594d5c652009a35;",
-  "Referer": "https://cinemacity.cc/"
+// src/kurage/constants.js
+var KURAGE_BASE = "https://kurage.live";
+var TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
+var ANILIST_URL = "https://graphql.anilist.co";
+var ARM_BASE = "https://arm.haglund.dev/api/v2";
+var CINEMETA_URL = "https://v3-cinemeta.strem.io/meta";
+var DEFAULT_HEADERS = {
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "Accept": "application/json, text/plain, */*",
+  "Accept-Language": "en-US,en;q=0.9",
+  "Origin": KURAGE_BASE,
+  "Referer": KURAGE_BASE + "/"
 };
-var TMDB_API_KEY = "1865f43a0549ca50d341dd9ab8b29f49";
 
-// src/cinemacity/utils.js
-var atobPolyfill = (str) => {
-  try {
-    const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
-    let output = "";
-    str = String(str).replace(/[=]+$/, "");
-    if (str.length % 4 === 1)
-      return "";
-    for (let bc = 0, bs = 0, buffer, i = 0; buffer = str.charAt(i++); ~buffer && (bs = bc % 4 ? bs * 64 + buffer : buffer, bc++ % 4) ? output += String.fromCharCode(255 & bs >> (-2 * bc & 6)) : 0) {
-      buffer = chars.indexOf(buffer);
-    }
-    return output;
-  } catch (e) {
-    return "";
-  }
-};
+// src/kurage/utils.js
 function fetchText(_0) {
   return __async(this, arguments, function* (url, options = {}) {
-    const response = yield fetch(url, __spreadValues({
-      headers: options.headers || HEADERS,
-      skipSizeCheck: true
-    }, options));
+    const response = yield fetch(url, __spreadProps(__spreadValues({}, options), {
+      headers: __spreadValues(__spreadValues({}, DEFAULT_HEADERS), options.headers || {})
+    }));
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}: ${url}`);
+    }
     return yield response.text();
   });
 }
-function extractQuality(url) {
-  const low = (url || "").toLowerCase();
-  if (low.includes("2160p") || low.includes("4k"))
-    return "4K";
-  if (low.includes("1080p"))
-    return "1080p";
-  if (low.includes("720p"))
-    return "720p";
-  if (low.includes("480p"))
-    return "480p";
-  if (low.includes("360p"))
-    return "360p";
-  return "HD";
-}
-
-// src/cinemacity/index.js
-function getStreams(tmdbId, mediaType, season, episode) {
-  return __async(this, null, function* () {
-    var _a;
-    const streams = [];
-    try {
-      const tmdbUrl = `https://api.themoviedb.org/3/${mediaType === "tv" ? "tv" : "movie"}/${tmdbId}?api_key=${TMDB_API_KEY}&append_to_response=external_ids`;
-      const tmdbRes = yield fetch(tmdbUrl, { skipSizeCheck: true });
-      const tmdbData = yield tmdbRes.json();
-      const imdbId = ((_a = tmdbData.external_ids) == null ? void 0 : _a.imdb_id) || tmdbData.imdb_id;
-      const animeTitle = mediaType === "movie" ? tmdbData.title : tmdbData.name;
-      if (!animeTitle && !imdbId)
-        return [];
-      const searchQuery = imdbId || animeTitle;
-      const searchUrl = `${MAIN_URL}/?do=search&subaction=search&search_start=0&full_search=0&story=${encodeURIComponent(searchQuery)}`;
-      console.log(`[CinemaCity] Searching for: ${searchQuery}`);
-      const searchHtml = yield fetchText(searchUrl);
-      const $search = import_cheerio_without_node_native.default.load(searchHtml);
-      let mediaUrl = null;
-      $search("div.dar-short_item").each((i, el) => {
-        if (mediaUrl)
-          return;
-        const anchor = $search(el).find("a").filter((idx, a) => ($search(a).attr("href") || "").includes(".html")).first();
-        if (!anchor.length)
-          return;
-        const href = anchor.attr("href");
-        const foundTitle = anchor.text().toLowerCase();
-        if (imdbId && searchHtml.includes(imdbId)) {
-          mediaUrl = href;
-        } else if (foundTitle.includes(animeTitle.toLowerCase()) || animeTitle.toLowerCase().includes(foundTitle)) {
-          mediaUrl = href;
-        }
-      });
-      if (!mediaUrl && imdbId && searchQuery !== animeTitle) {
-        console.log(`[CinemaCity] IMDB search failed, falling back to title search: ${animeTitle}`);
-        const titleSearchUrl = `${MAIN_URL}/?do=search&subaction=search&search_start=0&full_search=0&story=${encodeURIComponent(animeTitle)}`;
-        const titleSearchHtml = yield fetchText(titleSearchUrl);
-        const $titleSearch = import_cheerio_without_node_native.default.load(titleSearchHtml);
-        $titleSearch("div.dar-short_item").each((i, el) => {
-          if (mediaUrl)
-            return;
-          const anchor = $titleSearch(el).find("a").filter((idx, a) => ($titleSearch(a).attr("href") || "").includes(".html")).first();
-          if (anchor.length)
-            mediaUrl = anchor.attr("href");
-        });
-      }
-      if (!mediaUrl) {
-        console.log(`[CinemaCity] No media found for ${animeTitle}`);
-        return [];
-      }
-      console.log(`[CinemaCity] Loading media page: ${mediaUrl}`);
-      const pageHtml = yield fetchText(mediaUrl);
-      const $page = import_cheerio_without_node_native.default.load(pageHtml);
-      let fileData = null;
-      let globalSubtitleData = null;
-      $page("script").each((i, el) => {
-        if (fileData)
-          return;
-        const html = $page(el).html();
-        if (html && html.includes("atob")) {
-          const regex = /atob\s*\(\s*(['"])(.*?)\1\s*\)/g;
-          let match;
-          while ((match = regex.exec(html)) !== null) {
-            try {
-              const decoded = atobPolyfill(match[2]);
-              const fileMatch = decoded.match(new RegExp(`file\\s*:\\s*(['"])(.*?)\\1`, "s")) || decoded.match(new RegExp("file\\s*:\\s*(\\[.*?\\])", "s")) || decoded.match(new RegExp("file\\s*:\\s*(\\{.*?\\})", "s"));
-              const subMatch = decoded.match(new RegExp(`subtitle\\s*:\\s*(['"])(.*?)\\1`, "s"));
-              if (fileMatch) {
-                let rawFile = fileMatch[2] || fileMatch[1];
-                if (rawFile && rawFile.length > 5) {
-                  if (rawFile.startsWith("[") || rawFile.startsWith("{")) {
-                    try {
-                      const unescaped = rawFile.replace(/\\(.)/g, "$1");
-                      fileData = JSON.parse(unescaped);
-                    } catch (e) {
-                      try {
-                        fileData = JSON.parse(rawFile);
-                      } catch (e2) {
-                        fileData = rawFile;
-                      }
-                    }
-                  } else {
-                    fileData = rawFile;
-                  }
-                }
-              }
-              if (subMatch) {
-                globalSubtitleData = subMatch[2];
-              }
-              if (fileData)
-                break;
-            } catch (err) {
-            }
-          }
-        }
-      });
-      if (!fileData) {
-        console.log(`[CinemaCity] Failed to extract player data`);
-        return [];
-      }
-      const parseSubtitles = (raw) => {
-        const subtitles = [];
-        if (!raw || typeof raw !== "string")
-          return subtitles;
-        raw.split(",").forEach((entry) => {
-          const match = entry.trim().match(/\[(.+?)\](https?:\/\/.+)/);
-          if (match) {
-            subtitles.push({
-              url: match[2],
-              language: match[1],
-              name: match[1],
-              headers: { Referer: "https://cinemacity.cc/" }
-            });
-          }
-        });
-        return subtitles;
-      };
-      const addStream = (url, title, quality, subtitles) => {
-        if (!url || !url.startsWith("http") || url.length < 15)
-          return;
-        streams.push({
-          name: "CinemaCity",
-          title,
-          url,
-          quality: quality || extractQuality(url),
-          headers: __spreadProps(__spreadValues({}, HEADERS), {
-            Referer: "https://cinemacity.cc/"
-          }),
-          subtitles: subtitles || []
-        });
-      };
-      const processStr = (str, title, subtitles) => {
-        if (str.includes(".urlset/master.m3u8")) {
-          addStream(str, title, "Auto", subtitles);
-        } else {
-          const urls = str.includes("[") ? str.split(",") : [str];
-          urls.forEach((u) => {
-            const m = u.match(/\[(.*?)\](.*)/);
-            if (m)
-              addStream(m[2], title, m[1], subtitles);
-            else
-              addStream(u, title, extractQuality(u), subtitles);
-          });
-        }
-      };
-      if (mediaType === "movie") {
-        if (Array.isArray(fileData)) {
-          const obj = fileData.find((f) => !f.folder && f.file) || fileData[0];
-          if (obj && obj.file) {
-            const subs = parseSubtitles(obj.subtitle || globalSubtitleData);
-            processStr(obj.file, animeTitle, subs);
-          }
-        } else if (typeof fileData === "string") {
-          const subs = parseSubtitles(globalSubtitleData);
-          processStr(fileData, animeTitle, subs);
-        }
-      } else {
-        if (Array.isArray(fileData)) {
-          const sLabel = `Season ${season}`;
-          const sObj = fileData.find((s) => (s.title || "").includes(sLabel) || (s.title || "").includes(`S${season}`));
-          if (sObj && sObj.folder) {
-            const eLabel = `Episode ${episode}`;
-            const eObj = sObj.folder.find((e) => (e.title || "").includes(eLabel) || (e.title || "").includes(`E${episode}`));
-            if (eObj && eObj.file) {
-              const subs = parseSubtitles(eObj.subtitle || sObj.subtitle || globalSubtitleData);
-              processStr(eObj.file, `${animeTitle} S${season}E${episode}`, subs);
-            }
-          }
-        }
-      }
-      console.log(`[CinemaCity] Successfully processed ${streams.length} streams`);
-      return streams;
-    } catch (error) {
-      console.error(`[CinemaCity] Error in getStreams: ${error.message}`);
-      return [];
-    }
-  });
-}
-module.exports = { getStreams };
-
-
-return module.exports && typeof module.exports.getStreams==='function' ? module.exports :
-  (typeof getStreams==='function' ? {getStreams:getStreams} :
-  (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
-}).call(undefined);
-}},
-{spec:{"id": "anizone", "name": "AniZone", "repo": "yoru", "types": ["movie", "tv"], "hosts": ["anizone.to", "api.jikan.moe", "api.themoviedb.org", "id-mapping-api-malid.hf.space"], "configPaths": [], "postHosts": [], "deniedHosts": [], "priority": 5, "disabled": false},factory:function(fetch, require, module, exports, restricted) {
-'use strict';
-restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.Int8Array=typeof Int8Array!=='undefined'?Int8Array:undefined; restricted.Uint8ClampedArray=typeof Uint8ClampedArray!=='undefined'?Uint8ClampedArray:undefined; restricted.Int16Array=typeof Int16Array!=='undefined'?Int16Array:undefined; restricted.Uint16Array=typeof Uint16Array!=='undefined'?Uint16Array:undefined; restricted.Int32Array=typeof Int32Array!=='undefined'?Int32Array:undefined; restricted.Uint32Array=typeof Uint32Array!=='undefined'?Uint32Array:undefined; restricted.Float32Array=typeof Float32Array!=='undefined'?Float32Array:undefined; restricted.Float64Array=typeof Float64Array!=='undefined'?Float64Array:undefined; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
-const globalThis=restricted, global=restricted, window=restricted, self=restricted;
-const Buffer=restricted.Buffer, TextEncoder=restricted.TextEncoder, TextDecoder=restricted.TextDecoder, setTimeout=restricted.setTimeout, clearTimeout=restricted.clearTimeout, AbortController=restricted.AbortController, Reflect=restricted.Reflect;
-const process=Object.freeze({env:Object.freeze({}),platform:'unknown'});
-const navigator=Object.freeze({userAgent:'NuvioGuard/1.0'});
-const console=Object.freeze({log(){},warn(){},error(){},info(){},debug(){}});
-const Function=undefined, XMLHttpRequest=undefined, WebSocket=undefined, EventSource=undefined, localStorage=undefined, sessionStorage=undefined, indexedDB=undefined, document=undefined, Android=undefined;
-const __native_fetch=undefined, __get_tmdb_api_key=undefined, __get_scraper_settings=undefined, __get_call_args=undefined;
-const __cheerio_load=undefined, __cheerio_select=undefined, __cheerio_find=undefined, __parse_url=undefined, __cheerio_attr=undefined, __cheerio_html=undefined, __cheerio_inner_html=undefined, __cheerio_next=undefined, __cheerio_prev=undefined, __cheerio_text=undefined, __get_scraper_id=undefined, __capture_result=undefined;
-return (function() {
-'use strict';
-
-/**
- * anizone - Built from src/anizone/
- * Generated: 2026-06-05T21:04:20.318Z
- */
-var __create = Object.create;
-var __defProp = Object.defineProperty;
-var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
-var __getOwnPropNames = Object.getOwnPropertyNames;
-var __getOwnPropSymbols = Object.getOwnPropertySymbols;
-var __getProtoOf = Object.getPrototypeOf;
-var __hasOwnProp = Object.prototype.hasOwnProperty;
-var __propIsEnum = Object.prototype.propertyIsEnumerable;
-var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
-var __spreadValues = (a, b) => {
-  for (var prop in b || (b = {}))
-    if (__hasOwnProp.call(b, prop))
-      __defNormalProp(a, prop, b[prop]);
-  if (__getOwnPropSymbols)
-    for (var prop of __getOwnPropSymbols(b)) {
-      if (__propIsEnum.call(b, prop))
-        __defNormalProp(a, prop, b[prop]);
-    }
-  return a;
-};
-var __copyProps = (to, from, except, desc) => {
-  if (from && typeof from === "object" || typeof from === "function") {
-    for (let key of __getOwnPropNames(from))
-      if (!__hasOwnProp.call(to, key) && key !== except)
-        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
-  }
-  return to;
-};
-var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__getProtoOf(mod)) : {}, __copyProps(
-  // If the importer is in node compatibility mode or this is not an ESM
-  // file that has been converted to a CommonJS file using a Babel-
-  // compatible transform (i.e. "__esModule" has not been set), then set
-  // "default" to the CommonJS "module.exports" for node compatibility.
-  isNodeMode || !mod || !mod.__esModule ? __defProp(target, "default", { value: mod, enumerable: true }) : target,
-  mod
-));
-var __async = (__this, __arguments, generator) => {
-  return new Promise((resolve, reject) => {
-    var fulfilled = (value) => {
-      try {
-        step(generator.next(value));
-      } catch (e) {
-        reject(e);
-      }
-    };
-    var rejected = (value) => {
-      try {
-        step(generator.throw(value));
-      } catch (e) {
-        reject(e);
-      }
-    };
-    var step = (x) => x.done ? resolve(x.value) : Promise.resolve(x.value).then(fulfilled, rejected);
-    step((generator = generator.apply(__this, __arguments)).next());
-  });
-};
-
-// src/anizone/index.js
-var import_cheerio_without_node_native = __toESM(require("cheerio-without-node-native"));
-
-// src/anizone/constants.js
-var MAIN_URL = "https://anizone.to";
-var HEADERS = {
-  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36",
-  "Referer": "https://anizone.to/"
-};
-
-// src/anizone/utils.js
-function fetchText(_0) {
+function fetchJson(_0) {
   return __async(this, arguments, function* (url, options = {}) {
-    const finalUrl = url.startsWith("http") ? url : `${MAIN_URL}${url}`;
-    try {
-      const response = yield fetch(finalUrl, __spreadValues({
-        headers: HEADERS
-      }, options));
-      if (!response.ok)
-        return "";
-      return yield response.text();
-    } catch (e) {
-      return "";
-    }
+    const text = yield fetchText(url, options);
+    return JSON.parse(text);
   });
 }
-function getImdbId(tmdbId, mediaType) {
+function getSyncInfo(id, mediaType, season, episode) {
   return __async(this, null, function* () {
-    try {
-      const url = `https://api.themoviedb.org/3/${mediaType === "tv" ? "tv" : "movie"}/${tmdbId}/external_ids?api_key=1865f43a0549ca50d341dd9ab8b29f49`;
-      const res = yield fetch(url, { headers: HEADERS });
-      if (!res.ok)
-        return null;
-      const data = yield res.json();
-      return data.imdb_id;
-    } catch (e) {
-      return null;
+    const getCinemetaInfo = (imdbId2) => __async(this, null, function* () {
+      const type = mediaType === "movie" ? "movie" : "series";
+      const url = `${CINEMETA_URL}/${type}/${imdbId2}.json`;
+      try {
+        const data = yield fetchJson(url);
+        const meta = data.meta;
+        if (!meta)
+          throw new Error("No Cinemata metadata");
+        if (mediaType === "movie")
+          return { date: meta.released ? meta.released.split("T")[0] : null, title: meta.name, dayIndex: 1 };
+        const videos = meta.videos || [];
+        const target = videos.find((v) => v.season == season && v.episode == episode);
+        if (!target || !target.released)
+          return { date: null, title: null, dayIndex: 1 };
+        const targetDate = target.released.split("T")[0];
+        const dayIndex = videos.filter((v) => v.season == season && v.released && v.released.split("T")[0] === targetDate && parseInt(v.episode) < parseInt(episode)).length + 1;
+        return { date: targetDate, title: target.name || null, dayIndex };
+      } catch (e) {
+        return { date: null, title: null, dayIndex: 1 };
+      }
+    });
+    const tmdbBase = `https://api.themoviedb.org/3/${mediaType === "movie" ? "movie" : "tv"}/${id}`;
+    const [details, base] = yield Promise.all([
+      fetchJson(tmdbBase + (mediaType === "movie" ? "" : "/external_ids") + `?api_key=${TMDB_API_KEY}`),
+      fetchJson(tmdbBase + `?api_key=${TMDB_API_KEY}`)
+    ]);
+    let imdbId = details.imdb_id || null;
+    const title = base.name || base.title || null;
+    if (!imdbId) {
+      try {
+        const armData = yield fetchJson(`${ARM_BASE}/themoviedb?id=${id}`);
+        imdbId = Array.isArray(armData) && armData.length > 0 ? armData[0].imdb : null;
+      } catch (e) {
+      }
     }
+    if (!imdbId)
+      throw new Error(`No IMDb ID found for TMDB ${id}`);
+    const cMeta = yield getCinemetaInfo(imdbId);
+    let finalDate = cMeta.date;
+    if (mediaType === "movie" && base.release_date)
+      finalDate = base.release_date;
+    if (!finalDate)
+      throw new Error(`Could not find release date for ID ${imdbId}`);
+    return {
+      imdbId,
+      tmdbId: id,
+      releaseDate: finalDate,
+      title,
+      episodeTitle: cMeta.title,
+      dayIndex: cMeta.dayIndex,
+      episode
+    };
   });
 }
-function resolveMapping(imdbId, season, episode) {
+function resolveAnilistId(syncInfo) {
   return __async(this, null, function* () {
-    try {
-      const url = `https://id-mapping-api-malid.hf.space/api/resolve?id=${imdbId}&s=${season}&e=${episode}`;
-      const res = yield fetch(url);
-      if (!res.ok)
-        return null;
-      return yield res.json();
-    } catch (e) {
+    var _a, _b;
+    const { releaseDate, title, episode, episodeTitle, dayIndex } = syncInfo;
+    if (!releaseDate || !/^\d{4}-\d{2}-\d{2}/.test(releaseDate))
       return null;
-    }
-  });
-}
-function getMalTitle(malId) {
-  return __async(this, null, function* () {
+    const query = "query($search:String){Page(perPage:20){media(search:$search,type:ANIME){id type format title{romaji english}startDate{year month day}endDate{year month day}episodes streamingEpisodes{title}}}}";
     try {
-      const res = yield fetch(`https://api.jikan.moe/v4/anime/${malId}`);
-      if (!res.ok)
+      const json = yield fetchJson(ANILIST_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query, variables: { search: title } })
+      });
+      const candidates = ((_b = (_a = json.data) == null ? void 0 : _a.Page) == null ? void 0 : _b.media) || [];
+      if (candidates.length === 0)
         return null;
-      const data = yield res.json();
-      return data.data.title;
+      const targetDate = new Date(releaseDate);
+      for (const anime of candidates) {
+        const s = anime.startDate;
+        const startStr = s.year && s.month && s.day ? `${s.year}-${String(s.month).padStart(2, "0")}-${String(s.day).padStart(2, "0")}` : null;
+        if (!startStr)
+          continue;
+        const startDate = new Date(startStr);
+        const diffDays = Math.ceil(Math.abs(targetDate.getTime() - startDate.getTime()) / (1e3 * 60 * 60 * 24));
+        let isMatch = false;
+        if (anime.format === "MOVIE" || anime.format === "SPECIAL" || anime.episodes === 1) {
+          if (diffDays <= 2)
+            isMatch = true;
+        } else {
+          const startLimit = new Date(startDate);
+          startLimit.setDate(startLimit.getDate() - 2);
+          if (targetDate >= startLimit) {
+            if (anime.endDate && anime.endDate.year) {
+              const endDate = new Date(anime.endDate.year, (anime.endDate.month || 12) - 1, anime.endDate.day || 31);
+              endDate.setDate(endDate.getDate() + 2);
+              if (targetDate <= endDate)
+                isMatch = true;
+            } else {
+              isMatch = true;
+            }
+          }
+        }
+        if (isMatch) {
+          const isTV = anime.format !== "MOVIE" && anime.format !== "SPECIAL" && anime.episodes !== 1;
+          let episodeNum = isTV && episode ? episode : dayIndex || 1;
+          const episodes = anime.streamingEpisodes || [];
+          if (episodes.length > 1 && episodeTitle) {
+            const cleanTarget = episodeTitle.toLowerCase().replace(/[^a-z0-9]/g, "");
+            for (let j = 0; j < episodes.length; j++) {
+              const cleanAl = (episodes[j].title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+              if (cleanAl && (cleanAl.indexOf(cleanTarget) !== -1 || cleanTarget.indexOf(cleanAl) !== -1)) {
+                episodeNum = j + 1;
+                break;
+              }
+            }
+          }
+          return { alId: anime.id, episode: episodeNum };
+        }
+      }
     } catch (e) {
-      return null;
     }
+    return null;
   });
 }
 
-// src/anizone/index.js
-function extractCardInfo($, el) {
-  const href = $(el).find('a[href*="/anime/"]').first().attr("href");
-  if (!href)
-    return null;
-  const parts = href.split("/");
-  const slug = parts[parts.length - 1] || parts[parts.length - 2];
-  const xData = $(el).attr("x-data") || "";
-  const defaultTitleMatch = xData.match(/window\.getTitle\(this\.anmTitles,\s*'([^']+)'\)/);
-  const defaultTitle = defaultTitleMatch ? defaultTitleMatch[1] : "";
-  const titles = /* @__PURE__ */ new Set();
-  if (defaultTitle)
-    titles.add(defaultTitle);
-  const jsonMatch = xData.match(/JSON\.parse\('([^']+)'\)/);
-  if (jsonMatch) {
-    try {
-      const jsonStr = jsonMatch[1].replace(/\\\\/g, "\\").replace(/\\u([0-9a-fA-F]{4})/g, (m, grp) => String.fromCharCode(parseInt(grp, 16))).replace(/\\'/g, "'");
-      const parsed = JSON.parse(jsonStr);
-      Object.values(parsed).forEach((t) => {
-        if (t)
-          titles.add(t);
-      });
-    } catch (e) {
-    }
-  }
-  return {
-    slug,
-    titles: Array.from(titles)
-  };
-}
-function normalize(str) {
-  return str.toLowerCase().replace(/[^a-z0-9]/g, "").trim();
-}
-function getSeasonRegexes(season) {
-  if (season === 1) {
-    return {
-      mustNot: [/season\s*[2-9]/i, /[\s\-][iI]{2,}/, /\s+[2-9]nd/i, /\s+[2-9]rd/i, /\s+[2-9]th/i, /\s+ii/i, /\s+iii/i, /\s+iv/i, /\s+v/i]
-    };
-  }
-  const patterns = [];
-  if (season === 2) {
-    patterns.push(/season\s*2/i, /2nd\s*season/i, /[\s\-]ii\b/i, /\b2\b/);
-  } else if (season === 3) {
-    patterns.push(/season\s*3/i, /3rd\s*season/i, /[\s\-]iii\b/i, /\b3\b/);
-  } else if (season === 4) {
-    patterns.push(/season\s*4/i, /4th\s*season/i, /[\s\-]iv\b/i, /\b4\b/);
-  } else {
-    patterns.push(new RegExp(`season\\s*${season}`, "i"), new RegExp(`\\b${season}\\b`));
-  }
-  return { must: patterns };
-}
-function matchCard(cards, jikanTitle, baseTitle, season) {
-  const normalizedJikan = normalize(jikanTitle);
-  const normalizedJikanNoSub = normalize(jikanTitle.split(":")[0]);
-  const normalizedBase = normalize(baseTitle);
-  for (const card of cards) {
-    for (const title of card.titles) {
-      const normTitle = normalize(title);
-      const normTitleNoSub = normalize(title.split(":")[0]);
-      if (normTitle === normalizedJikan || normTitleNoSub === normalizedJikanNoSub) {
-        return card.slug;
-      }
-    }
-  }
-  const seasonRules = getSeasonRegexes(season);
-  for (const card of cards) {
-    let matchesBase = false;
-    for (const title of card.titles) {
-      if (normalize(title).includes(normalizedBase)) {
-        matchesBase = true;
-        break;
-      }
-    }
-    if (!matchesBase)
-      continue;
-    let seasonMatches = false;
-    if (season === 1) {
-      let hasOtherSeason = false;
-      for (const title of card.titles) {
-        if (seasonRules.mustNot.some((regex) => regex.test(title))) {
-          hasOtherSeason = true;
-          break;
-        }
-      }
-      if (!hasOtherSeason)
-        seasonMatches = true;
-    } else {
-      for (const title of card.titles) {
-        if (seasonRules.must.some((regex) => regex.test(title))) {
-          seasonMatches = true;
-          break;
-        }
-      }
-    }
-    if (seasonMatches)
-      return card.slug;
-  }
-  return null;
-}
-function matchMovieCard(cards, targetTitle) {
-  const normTarget = normalize(targetTitle);
-  for (const card of cards) {
-    for (const title of card.titles) {
-      if (normalize(title) === normTarget)
-        return card.slug;
-    }
-  }
-  for (const card of cards) {
-    for (const title of card.titles) {
-      if (normalize(title).includes(normTarget) || normTarget.includes(normalize(title)))
-        return card.slug;
-    }
-  }
-  return cards[0].slug;
-}
+// src/kurage/index.js
 function getStreams(tmdbId, mediaType, season, episode) {
   return __async(this, null, function* () {
     try {
-      let animeTitle = "";
-      let mappedEp = episode;
-      let mapping = null;
-      if (mediaType === "tv") {
-        const imdbId = yield getImdbId(tmdbId, mediaType);
-        if (!imdbId)
-          return [];
-        mapping = yield resolveMapping(imdbId, season, episode);
-        if (!mapping || !mapping.mal_id)
-          return [];
-        mappedEp = mapping.mal_episode || episode;
-        animeTitle = yield getMalTitle(mapping.mal_id);
-      } else {
-        const tmdbUrl = `https://api.themoviedb.org/3/movie/${tmdbId}?api_key=1865f43a0549ca50d341dd9ab8b29f49`;
-        const tmdbRes = yield fetch(tmdbUrl);
-        const tmdbData = yield tmdbRes.json();
-        animeTitle = tmdbData.title || tmdbData.original_title;
-        mappedEp = 1;
-      }
-      if (!animeTitle)
+      const syncInfo = yield getSyncInfo(tmdbId, mediaType, season, episode);
+      const resolved = yield resolveAnilistId(syncInfo);
+      if (!resolved || !resolved.alId) {
+        console.log(`[Kurage] Could not resolve AniList ID for TMDB ${tmdbId}`);
         return [];
-      let searchQuery = animeTitle;
-      if (mediaType === "tv" && mapping) {
-        searchQuery = mapping.anime_title || animeTitle.split(":")[0].trim();
-      } else {
-        searchQuery = animeTitle.split(":")[0].trim();
       }
-      const searchUrl = `/anime?search=${encodeURIComponent(searchQuery)}`;
-      const searchHtml = yield fetchText(searchUrl);
-      if (!searchHtml)
-        return [];
-      const $search = import_cheerio_without_node_native.default.load(searchHtml);
-      const cards = [];
-      $search('[x-data*="anmTitles"]').each((i, el) => {
-        const info = extractCardInfo($search, el);
-        if (info)
-          cards.push(info);
-      });
-      let animeSlug = null;
-      if (cards.length > 0) {
-        if (mediaType === "tv") {
-          animeSlug = matchCard(cards, animeTitle, mapping && mapping.anime_title || animeTitle, season);
-        } else {
-          animeSlug = matchMovieCard(cards, animeTitle);
+      const { alId, episode: alEp } = resolved;
+      console.log(`[Kurage] Resolved to AniList ID: ${alId}, Episode: ${alEp}`);
+      const input = {
+        "0": { "json": { "id": alId } },
+        "1": { "json": { "animeId": alId, "episode": alEp, "language": "sub" } },
+        "2": { "json": { "animeId": alId, "episode": alEp, "language": "dub" } }
+      };
+      const url = `${KURAGE_BASE}/api/trpc/catalog.anilistInfo,episodes.source,episodes.source?batch=1&input=${encodeURIComponent(JSON.stringify(input))}`;
+      const data = yield fetchJson(url, {
+        headers: {
+          "trpc-accept": "application/json",
+          "x-trpc-source": "nextjs-react"
         }
-      }
-      if (!animeSlug) {
-        $search("main a").each((i, el) => {
-          const href = $search(el).attr("href");
-          if (href && (href.startsWith("https://anizone.to/anime/") || href.startsWith("/anime/")) && !animeSlug) {
-            const parts = href.split("/");
-            animeSlug = parts[parts.length - 1] || parts[parts.length - 2];
+      });
+      const allStreams = [];
+      data.forEach((r) => {
+        var _a, _b, _c;
+        const servers = ((_c = (_b = (_a = r.result) == null ? void 0 : _a.data) == null ? void 0 : _b.json) == null ? void 0 : _c.servers) || [];
+        servers.forEach((server) => {
+          const url2 = server.url.startsWith("/") ? `${KURAGE_BASE}${server.url}` : server.url;
+          let extraHeaders = {};
+          try {
+            const urlObj = new URL(url2);
+            const headersParam = urlObj.searchParams.get("headers");
+            if (headersParam) {
+              extraHeaders = JSON.parse(atob(headersParam));
+            }
+          } catch (e) {
           }
-        });
-      }
-      if (!animeSlug)
-        return [];
-      const episodeUrl = `/anime/${animeSlug}/${mappedEp}`;
-      const episodeHtml = yield fetchText(episodeUrl);
-      if (!episodeHtml)
-        return [];
-      const streams = [];
-      const $epPage = import_cheerio_without_node_native.default.load(episodeHtml);
-      let masterUrl = $epPage("media-player").attr("src");
-      if (!masterUrl) {
-        const matches = episodeHtml.match(/https:\/\/[^"']+\/master\.m3u8/);
-        if (matches) {
-          masterUrl = matches[0];
-        }
-      }
-      const subtitles = [];
-      $epPage("track").each((i, el) => {
-        const src = $epPage(el).attr("src");
-        const kind = $epPage(el).attr("kind");
-        if (src && (kind === "subtitles" || kind === "captions" || src.endsWith(".ass") || src.endsWith(".vtt"))) {
-          subtitles.push({
-            url: src,
-            name: $epPage(el).attr("label") || "English",
-            language: $epPage(el).attr("srclang") || "en"
+          const lang = (server.language || "sub").toUpperCase();
+          allStreams.push({
+            name: `[${lang}] Kurage - ${server.label}`,
+            title: `${syncInfo.title} - ${alEp}`,
+            url: url2,
+            quality: "Auto",
+            headers: __spreadValues(__spreadValues({}, DEFAULT_HEADERS), extraHeaders),
+            provider: "kurage",
+            type: server.sourceType || "mp4"
           });
-        }
-      });
-      let format = "Sub";
-      $epPage("button").each((i, el) => {
-        const text = $epPage(el).text();
-        if (text.includes("Audio:")) {
-          const hasJapanese = text.includes("Japanese");
-          const hasEnglish = text.includes("English");
-          if (hasEnglish && !hasJapanese)
-            format = "Dub";
-          else if (hasEnglish && hasJapanese)
-            format = "Sub & Dub";
-        }
-      });
-      if (format === "Sub") {
-        $epPage('button[wire\\:click^="setVideo"]').each((i, el) => {
-          const btnText = $epPage(el).text();
-          const hasJapanese = btnText.includes("Japanese");
-          const hasEnglish = btnText.includes("English");
-          if (hasEnglish && !hasJapanese)
-            format = "Dub";
-          else if (hasEnglish && hasJapanese)
-            format = "Sub & Dub";
         });
-      }
-      if (masterUrl) {
-        streams.push({
-          name: "AniZone",
-          title: `${animeTitle} - Episode ${mappedEp} [${format}]`,
-          url: masterUrl,
-          quality: "Multi",
-          headers: HEADERS,
-          subtitles
-        });
-      }
-      return streams;
-    } catch (error) {
+      });
+      return allStreams;
+    } catch (e) {
+      console.error(`[Kurage] Error: ${e.message}`);
       return [];
     }
   });
@@ -2475,5 +1799,5 @@ return module.exports && typeof module.exports.getStreams==='function' ? module.
   (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
 }).call(undefined);
 }}];
-let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:{"outputMode": "strict", "concurrency": 2, "maxRequests": 48, "perSource": 12, "budgetMs": 45000, "qualityPreference": "highest"}});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};
+let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:{"outputMode": "strict", "concurrency": 2, "maxRequests": 36, "perSource": 12, "budgetMs": 45000, "qualityPreference": "highest"}});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};
 })();

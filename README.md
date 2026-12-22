@@ -15,9 +15,9 @@ For a local test only, run `python -m http.server 8765 --bind 0.0.0.0` from this
 ## Which manifest?
 | File | Purpose |
 |---|---|
-| manifest.json | Strict, grouped allowing only known hostnames for discovery and playback; default core only |
+| manifest.json | Grouped. Default Core (castle, 4khdhub, kurage) uses media-https output so it returns links; the other packs and an opt-in strict Core allow only known hostnames for discovery and playback |
 | manifest-coverage.json | Explicit opt-in: same discovery restrictions, allows additional public-looking HTTPS playback CDN URLs |
-| manifest-individual.json | One guarded adapter per non-quarantined provider, all off by default |
+| manifest-individual.json | One guarded adapter per non-quarantined provider, all off by default. Also contains the opt-in `NuvioGuard Mixed Best` pack (links from several providers sorted best quality first; enable it alone) |
 | manifest-experimental.json | Providers that did not complete synthetic network testing or did not emit requests; all disabled |
 
 Strict can reject legitimate dynamically generated CDN URLs. Coverage preserves more compatible playback URLs but cannot ensure DNS resolution and player redirects are public. Do not enable coverage if strict least privilege is essential. No claim that all content survives filtering; zero network permission means zero remote content.
@@ -79,5 +79,8 @@ Send `update list` by itself to request a [full provider refresh](docs/DEVELOPME
 | [Changelog](CHANGELOG.md) | Release history |
 | [IP privacy](docs/IP-PRIVACY.md) | VPN isolation and leak prevention |
 | [Build report](docs/BUILD-REPORT.md) | Historical test evidence |
+| [Sweep, 22 Dec 2026](docs/SWEEP-2026-12-22.md) | Provider sweep and zero-result rerun results |
+| [Domain evidence](docs/DOMAIN-EVIDENCE.md) | Approved, trial, held and denied domains and the rules |
+| [Decisions](DECISIONS.md) | Policy decisions with reasons |`n| [Device test](docs/DEVICE-TEST.md) | Fire TV checklist: what to enable, in what order, what to report |
 
 Additional offline release check: `python tools/check_release.py`. A read-only GitHub Actions validation workflow is included; importing the archive does not publish it or execute the workflow. Generated provider scripts should be rebuilt rather than edited by hand.

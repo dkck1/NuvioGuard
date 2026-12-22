@@ -1,7 +1,7 @@
 # NuvioGuard: agent and maintainer instructions
 
 ## Mission
-Maintain a security-first, locally executing Nuvio plugin collection with wide authorized-source coverage, conservative network capabilities, and predictable performance. The user prioritizes privacy and security over silent compatibility workarounds. Do not weaken strict mode merely to increase results.
+Maintain a security-first, locally executing Nuvio plugin collection with wide authorized-source coverage, conservative network capabilities, and predictable performance. The user prioritizes privacy and security over silent compatibility workarounds. Do not weaken the guard silently to increase results; the owner decided (DECISIONS.md, 2026-12-22) that the enabled default Core uses media-https output because strict output allowlists returned no links. Strict packs stay strict and opt-in.
 
 ## Start here
 1. Read README.md, SECURITY.md, docs/ARCHITECTURE.md, docs/DEVELOPMENT.md and docs/ROADMAP.md.
@@ -29,6 +29,9 @@ Recheck official discovery and playback endpoints during each refresh. For a blo
 - Do not add unlicensed code, user credentials, API tokens, private proxy configurations, or telemetry. Keep authorized local AIO imports ignored by Git and out of public releases.
 - Keep strict, coverage, individual, and experimental manifests visibly distinct. Only the intended core is enabled by default in grouped manifests.
 - Never claim true sandboxing, anonymous IP addresses, completed Android testing or working streams unless independently verified. The native app/player and DNS/VPN layers are outside this wrapper.
+
+## Working set
+The regular manifests hold only providers with confirmed-live evidence (docs/SWEEP-2026-12-22.md). All new imports, retests, trials and fixes happen in the experimental set (src/quarantine.json). Promote to regular only with the owner's go-ahead and title-verified live evidence. See DECISIONS.md.
 
 ## Safe development
 Run source code only in a dedicated, network-isolated test process with no user credentials. Node VM is not an OS security boundary. Never run unreviewed providers against personal accounts or unrestricted LANs. Use controlled fixtures or authorized media. If static or dynamic checks fail, quarantine the provider and document why. Do not grant direct native bridge access, eval, arbitrary imports, arbitrary hosts, P2P, or forwarded identity headers.

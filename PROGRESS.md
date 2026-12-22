@@ -1,11 +1,22 @@
 # Project handoff
 
-Goal: Maximize working Nuvio providers on Fire TV without weakening privacy/safety (strict stays default for grouped manifests).
-Status:
-- Done (uncommitted): media-https output policy for individual/experimental scripts, per-provider host/suffix overrides, crypto/axios facades, Origin/Referer fix, GET retry, cross-origin POST->GET redirect fix. 16 unit tests, release PASS (177 sources, 89 regular, 88 experimental), preflight 0 issues.
-- Live guarded check (2026-12-22): 29/39 previously blocked pairs accepted. 4khdhub, toonstream, streamflix, anikage, kurage, asyaanimeleri, movix, animeworld work; hdhub got hostSuffixes (workers.dev, r2.cloudflarestorage.com) but is NOT retested.
-- Imported 4 GPL repos (67 sources: bebokurd, onrctr, chriskey, mkv9903): 0 playable in live check (embed pages only, or sites unreachable) -> quarantined.
-Next step: refresh Core (dead dvdplay/cinemacity/vixsrc), update BUILD-REPORT/README/SECURITY/ARCHITECTURE docs, verify upstream LICENSE files, test mixed-best on Fire TV (alone), then local commit for review.
-Known issues: no real device/Nuvio runtime verification (crypto/axios/globals in QuickJS unverified). vidlink/trybox/yapgrid return page URLs (filtered). webflix wrong paths for movies (upstream). Nothing committed or published.
-Key files: src/guard.js, src/overrides.json, src/quarantine.json, tools/build.py, tests/guard.test.js, CHANGELOG.md.
-How to run/test: python -X utf8 tools/build.py; python tools/check_release.py; node --test tests/guard.test.js (needs NODE_PATH with crypto-js/cheerio); node --expose-internals tests/preflight.js (run WITHOUT NODE_PATH).
+Goal: maximize working Nuvio providers on Fire TV without weakening privacy/safety (Strict stays default for grouped manifests).
+
+Status (2026-12-22, all uncommitted):
+- Done: media-https output for individual/experimental scripts; highest-first quality ranking; opt-in mixed-best pack; domain evidence policy (data/domain-evidence.json, tools/domain_policy.py, build filter, release gate, src/approved-hosts.json); relays denied; 4 GPL upstreams imported (67 sources, quarantined); full sweep + zero-result rerun saved in docs/SWEEP-2026-12-22.md.
+- Numbers (docs/sweep-2026-12-22.json): 177 providers = 31 works, 10 partial, 8 links-not-confirmed, 128 zero; rerun of 128: 89 empty, 24 domain-blocked, 7 timeouts, 2 budget, 4 guard-loses, 2 false positives.
+- Default Core (manifest.json) uses media-https: 23 links on 5/8 titles vs 0 for strict (synthetic, not device).
+- Checks: release PASS (177: 37 regular, 140 experimental), 19 guard + 6 domain-policy tests, preflight 0.
+- Decisions: DECISIONS.md (custom headers blocked, relays denied, domain policy, regular = 37 confirmed-live only, Core = castle/4khdhub/kurage, all further work in experimental).
+
+Next steps:
+1. Ask owner, then run the Strict/Coverage pack pass on the final build.
+2. Held after sweep (confirmed live but not promoted): voiranime-one, voiranime-rip, voiranime (titles unverified), fullanime (QuickJS stack error). 30-title language-appropriate rerun of the 89 empty providers before moving any to experimental.
+3. moviesdrive isolated trial (new7.moviesdrive.cyou only); review each hubcloud hop.
+4. All work now happens in the experimental set (see AGENTS.md Working set).
+5. Fire TV test of mixed-best and gokuhd (needs Google DNS or allowlisting hubcloud/fastdl on the TV).
+
+Known issues: no device verification; Nuvio cross-plugin ordering and QuickJS shims unverified; vidlink/gokuhd/animetr rate-limited on probe; filemoon.sx/bysebuho.com appear only as plain strings in upstream code (not permissions).
+
+Key files: src/guard.js, src/overrides.json, src/approved-hosts.json, src/quarantine.json, data/domain-evidence.json, tools/build.py, tools/domain_policy.py, tools/check_release.py, DECISIONS.md.
+How to test: python -X utf8 tools/build.py; python tools/check_release.py; python tests/test_domain_policy.py; node --test tests/guard.test.js (NODE_PATH with crypto-js/cheerio); node --expose-internals tests/preflight.js (without NODE_PATH).

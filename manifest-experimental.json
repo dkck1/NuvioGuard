@@ -4,6 +4,108 @@
   "description": "Local least-privilege wrappers. No user credentials; authorized media only.",
   "scrapers": [
     {
+      "id": "ng-individual-animepahe",
+      "name": "Guarded AnimePahe",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-animepahe.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-uhdmovies",
+      "name": "Guarded UHDMovies",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-uhdmovies.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-moviesmod",
+      "name": "Guarded MoviesMod",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-moviesmod.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-dahmermovies",
+      "name": "Guarded DahmerMovies",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-dahmermovies.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-netmirror",
+      "name": "Guarded NetMirror",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-netmirror.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
       "id": "ng-individual-streamflix",
       "name": "Guarded StreamFlix",
       "description": "Least privilege; enable individually; media-https playback output. yoru; catalog exceeds the strict response limit; bounded lookup and approved playback unverified",
@@ -25,6 +127,211 @@
       ]
     },
     {
+      "id": "ng-individual-moviebox",
+      "name": "Guarded MovieBox",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-moviebox.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mpd"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin",
+        "tam",
+        "tel"
+      ]
+    },
+    {
+      "id": "ng-individual-vixsrc",
+      "name": "Guarded Vixsrc",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vixsrc.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-dvdplay",
+      "name": "Guarded DVDPlay",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-dvdplay.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "hin",
+        "mal",
+        "tam"
+      ]
+    },
+    {
+      "id": "ng-individual-yflix",
+      "name": "Guarded YFlix",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-yflix.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-videasy",
+      "name": "Guarded VIDEASY",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-videasy.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "it",
+        "pt"
+      ]
+    },
+    {
+      "id": "ng-individual-mallumv",
+      "name": "Guarded MalluMV",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/individual-mallumv.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-individual-vidlink",
+      "name": "Guarded Vidlink",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. Links returned but none confirmed live by the sweep probe (rate-limited, denied or dead); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vidlink.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vidnest",
+      "name": "Guarded Vidnest",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vidnest.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vidnest-anime",
+      "name": "Guarded VidnestAnime",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vidnest-anime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja"
+      ]
+    },
+    {
       "id": "ng-individual-cinevibe",
       "name": "Guarded Cinevibe",
       "description": "Least privilege; enable individually; media-https playback output. yoru; discovery host DNS SERVFAIL; awaiting verified upstream recovery",
@@ -42,6 +349,32 @@
       ],
       "contentLanguage": [
         "en"
+      ]
+    },
+    {
+      "id": "ng-individual-cinemacity",
+      "name": "Guarded CinemaCity",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-cinemacity.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "ar",
+        "en",
+        "hi",
+        "id",
+        "pl",
+        "ta",
+        "te"
       ]
     },
     {
@@ -66,6 +399,514 @@
       ]
     },
     {
+      "id": "ng-individual-hdhub4u",
+      "name": "Guarded HDHub4u",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-hdhub4u.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin"
+      ]
+    },
+    {
+      "id": "ng-individual-allmovieland",
+      "name": "Guarded AllMovieLand",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-allmovieland.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-individual-dooflix",
+      "name": "Guarded DooFlix",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-dooflix.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-individual-movieblast",
+      "name": "Guarded MovieBlast",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. Links returned but none confirmed live by the sweep probe (rate-limited, denied or dead); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-movieblast.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-individual-mycima",
+      "name": "Guarded MyCima",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-mycima.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+    {
+      "id": "ng-individual-moviesdrive",
+      "name": "Guarded MoviesDrive",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-moviesdrive.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin"
+      ]
+    },
+    {
+      "id": "ng-individual-hianime",
+      "name": "Guarded HiAnime",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-hianime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-anizone",
+      "name": "Guarded AniZone",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-anizone.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-hexa",
+      "name": "Guarded Hexa",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-hexa.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vidzee",
+      "name": "Guarded Vidzee",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vidzee.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vidrock",
+      "name": "Guarded Vidrock",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vidrock.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vidfast",
+      "name": "Guarded VidFast",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vidfast.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vidcore",
+      "name": "Guarded Vidcore",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vidcore.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vaplayer",
+      "name": "Guarded VaPlayer",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vaplayer.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-primesrc",
+      "name": "Guarded PrimeSrc",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-primesrc.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-cinejoy",
+      "name": "Guarded Cinejoy",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-cinejoy.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-vegamovies",
+      "name": "Guarded VegaMovies",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-vegamovies.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-individual-rogmovies",
+      "name": "Guarded RogMovies",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-rogmovies.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-individual-bollyflix",
+      "name": "Guarded Bollyflix",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-bollyflix.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-individual-anidb",
+      "name": "Guarded AniDB",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-anidb.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko"
+      ]
+    },
+    {
+      "id": "ng-individual-just4anime",
+      "name": "Guarded Just4Anime",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-just4anime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-individual-1jour1film",
+      "name": "Guarded 1jour1film",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-1jour1film.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-anime-ultime",
+      "name": "Guarded Anime-Ultime",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-anime-ultime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-anime-sama",
+      "name": "Guarded Anime-Sama",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-anime-sama.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
       "id": "ng-individual-animesama-co",
       "name": "Guarded AnimeSama.co (DLE Mirror)",
       "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
@@ -80,6 +921,27 @@
       "hasSettings": false,
       "formats": [
         "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-animevostfr",
+      "name": "Guarded AnimeVOSTFR",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-animevostfr.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
         "mp4"
       ],
       "contentLanguage": [
@@ -108,6 +970,47 @@
       ]
     },
     {
+      "id": "ng-individual-dulourd",
+      "name": "Guarded DuLourd",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/individual-dulourd.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-fluneo",
+      "name": "Guarded Fluneo",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-fluneo.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
       "id": "ng-individual-french-manga",
       "name": "Guarded French-Manga",
       "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
@@ -129,16 +1032,37 @@
       ]
     },
     {
-      "id": "ng-individual-mugiwarastream",
-      "name": "Guarded Mugiwara-no-Streaming",
-      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
+      "id": "ng-individual-voiranime-homes",
+      "name": "Guarded VoirAnime.homes",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/individual-mugiwarastream.js",
+      "filename": "providers/individual-voiranime-homes.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-frenchstream",
+      "name": "Guarded Frenchstream",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-frenchstream.js",
       "enabled": false,
       "hasSettings": false,
       "formats": [
@@ -194,6 +1118,75 @@
       ]
     },
     {
+      "id": "ng-individual-jetanimes",
+      "name": "Guarded Jetanimes",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-jetanimes.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-individual-senanimes",
+      "name": "Guarded SenAnimes",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-senanimes.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-individual-animesite",
+      "name": "Guarded AnimeSite",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-animesite.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ]
+    },
+    {
       "id": "ng-individual-voiranime-rip",
       "name": "Guarded VoirAnime.rip",
       "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
@@ -236,6 +1229,68 @@
       ]
     },
     {
+      "id": "ng-individual-wookafr",
+      "name": "Guarded Wookafr",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-wookafr.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-waveanime",
+      "name": "Guarded WaveAnime",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-waveanime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "dash"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-voirdrama",
+      "name": "Guarded Voirdrama",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-voirdrama.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
       "id": "ng-individual-fullanime",
       "name": "Guarded FullAnime",
       "description": "Least privilege; enable individually; media-https playback output. gowaru; original and guarded scripts hit a QuickJS stack error during isolated adapter loading",
@@ -246,6 +1301,69 @@
         "tv"
       ],
       "filename": "providers/individual-fullanime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-aniverse",
+      "name": "Guarded Aniverse",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-aniverse.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-individual-dessinanime",
+      "name": "Guarded DessinAnime",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-dessinanime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-individual-toonanime",
+      "name": "Guarded ToonAnime",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-toonanime.js",
       "enabled": false,
       "hasSettings": false,
       "formats": [
@@ -275,6 +1393,29 @@
       "contentLanguage": [
         "en",
         "hi"
+      ]
+    },
+    {
+      "id": "ng-individual-gokuhd",
+      "name": "Guarded GokuHD",
+      "description": "Least privilege; enable individually; media-https playback output. cb; 2026-12-22 owner decision: moved to experimental. Links returned but none confirmed live by the sweep probe (rate-limited, denied or dead); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-gokuhd.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja"
       ]
     },
     {
@@ -346,6 +1487,27 @@
       ]
     },
     {
+      "id": "ng-individual-xdmovies",
+      "name": "Guarded XDMovies",
+      "description": "Least privilege; enable individually; media-https playback output. phisherfork; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-xdmovies.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi"
+      ]
+    },
+    {
       "id": "ng-individual-dizibox",
       "name": "Guarded CVN-DiziBOX",
       "description": "Least privilege; enable individually; media-https playback output. onrc; no request observed",
@@ -355,6 +1517,50 @@
         "tv"
       ],
       "filename": "providers/individual-dizibox.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-hdfilmcehennemi",
+      "name": "Guarded CVN-HDFilmCehennemi",
+      "description": "Least privilege; enable individually; media-https playback output. onrc; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-hdfilmcehennemi.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-webdramaturkey",
+      "name": "Guarded CVN-WebDramaTurkey",
+      "description": "Least privilege; enable individually; media-https playback output. onrc; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-webdramaturkey.js",
       "enabled": false,
       "hasSettings": false,
       "formats": [
@@ -385,6 +1591,113 @@
       ],
       "contentLanguage": [
         "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-airflix",
+      "name": "Guarded Airflix",
+      "description": "Least privilege; enable individually; media-https playback output. ray; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-airflix.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-anineko",
+      "name": "Guarded AniNeko",
+      "description": "Least privilege; enable individually; media-https playback output. ray; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-anineko.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-individual-embed69",
+      "name": "Guarded Embed69",
+      "description": "Least privilege; enable individually; media-https playback output. ray; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-embed69.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "id": "ng-individual-filmmodu",
+      "name": "Guarded FilmModu",
+      "description": "Least privilege; enable individually; media-https playback output. ray; 2026-12-22 owner decision: moved to experimental. Links returned but none confirmed live by the sweep probe (rate-limited, denied or dead); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/individual-filmmodu.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-tokyoinsider",
+      "name": "Guarded TokyoInsider",
+      "description": "Least privilege; enable individually; media-https playback output. ray; 2026-12-22 owner decision: moved to experimental. No confirmed-live link in the sweep (zero-result); see docs/sweep-2026-12-22.json",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-tokyoinsider.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
       ]
     },
     {
@@ -474,48 +1787,6 @@
       ]
     },
     {
-      "id": "ng-individual-cartoony",
-      "name": "Guarded Cartoony",
-      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "anime",
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/individual-cartoony.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-    {
-      "id": "ng-individual-carateen",
-      "name": "Guarded Carateen",
-      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "anime",
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/individual-carateen.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "ar"
-      ]
-    },
-    {
       "id": "ng-individual-wecima",
       "name": "Guarded وى سيما | WeCima",
       "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
@@ -536,28 +1807,6 @@
       "contentLanguage": [
         "ar",
         "en"
-      ]
-    },
-    {
-      "id": "ng-individual-kurdcinama",
-      "name": "Guarded کوردسینەما | KurdCinema",
-      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/individual-kurdcinama.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "en",
-        "ku"
       ]
     },
     {
@@ -714,7 +1963,7 @@
     {
       "id": "ng-individual-trybox",
       "name": "Guarded TryBox",
-      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 rerun: unguarded original also answers for a nonexistent title id (false positive on every title); guarded drops page URLs. Do not promote.",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -735,7 +1984,7 @@
     {
       "id": "ng-individual-yapgrid",
       "name": "Guarded YapGrid",
-      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 rerun: original returns a link for a nonexistent title id (false positive); guarded returns nothing. Do not promote.",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1020,27 +2269,6 @@
       ]
     },
     {
-      "id": "ng-individual-dizikorea",
-      "name": "Guarded DiziKorea",
-      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/individual-dizikorea.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "ng-individual-diziasia",
       "name": "Guarded DiziAsia",
       "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
@@ -1071,26 +2299,6 @@
         "tv"
       ],
       "filename": "providers/individual-asyawatch.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "ng-individual-animexe",
-      "name": "Guarded Animexe",
-      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/individual-animexe.js",
       "enabled": false,
       "hasSettings": false,
       "formats": [
@@ -1609,26 +2817,6 @@
       ]
     },
     {
-      "id": "ng-individual-filmfrei24",
-      "name": "Guarded FilmFrei24",
-      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/individual-filmfrei24.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "de"
-      ]
-    },
-    {
       "id": "ng-individual-flixitv",
       "name": "Guarded FlixiTV",
       "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
@@ -1672,7 +2860,7 @@
     {
       "id": "ng-individual-huhuto",
       "name": "Guarded HuhuTo",
-      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 rerun: original returns YouTube watch-page URLs (trailers), the same shape for every title; not playable streams. Guard correctly drops them. Do not promote.",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [

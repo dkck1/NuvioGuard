@@ -49,3 +49,6 @@ The standing command in [AGENTS.md](../AGENTS.md#standing-command-update-list) a
 - Missing provider: inspect docs/excluded.json and src/quarantine.json. Some implementations are duplicates or cannot be shipped with verified rights.
 - Native bridge mismatch: confirm app supports plugins and the expected getStreams/fetch contract. Playback tests are separate.
 - IP or DNS leak: stop playback and follow docs/IP-PRIVACY.md. Fix routing/firewall rather than modifying JS headers.
+
+## Domain evidence step (part of every refresh)
+For each provider that fails on a moved or blocked domain: record it in `data/domain-evidence.json`, check FMHY (top-priority source, but entries can be stale), the redirect chain from the FMHY-listed domain, and independent provider repositories. Never approve on name similarity or a redirect alone. Test candidate domains only in a local copy of the build outside the repository. Then run `python tools/build.py`, `python tools/check_release.py` and `python tests/test_domain_policy.py`.

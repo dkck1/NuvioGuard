@@ -19,6 +19,17 @@ REPOS=[
 ]
 if (UP/'aio-local/manifest.json').exists() and (ROOT/'src/aio-local-policy.json').exists():
  REPOS.append(('aio-local','aio-local','https://github.com/NuvioPlugin/All-in-One-Nuvio','user-authorized-local','LOCAL ONLY; NOT REDISTRIBUTABLE'))
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import domain_policy
+_EVIDENCE=domain_policy.load_evidence()
+BLOCKED=domain_policy.blocked_domains(_EVIDENCE)
+_APPROVED_EVIDENCE={r['domain'].lower() for r in _EVIDENCE['domains'] if r['status']=='approved'}
+APPROVED_HOSTS=json.loads((ROOT/'src/approved-hosts.json').read_text()) if (ROOT/'src/approved-hosts.json').exists() else {}
+for _k,_v in APPROVED_HOSTS.items():
+ if _k.startswith('_'):continue
+ for _h in _v:
+  if _h.lower() not in _APPROVED_EVIDENCE:raise SystemExit('approved-hosts entry lacks approved evidence: '+_h)
+POLICY_DROPPED=0
 GUARD=(ROOT/'src/guard.js').read_text()
 BUILD_CONFIG=load_config = json.loads((ROOT/'src/build-config.json').read_text()) if (ROOT/'src/build-config.json').exists() else {}
 def load(p):return json.loads(p.read_text())
@@ -42,7 +53,7 @@ overrides=load(ROOT/'src/overrides.json') if (ROOT/'src/overrides.json').exists(
 if (ROOT/'src/aio-local-policy.json').exists():overrides.update(load(ROOT/'src/aio-local-policy.json'))
 quarantine=load(ROOT/'src/quarantine.json') if (ROOT/'src/quarantine.json').exists() else {}
 catalog=[]; skipped=[]; selected=set()
-prefer=['cinevibe','cinemacity','streamflix','vixsrc','dvdplay','anizone']
+prefer=['castle','4khdhub','kurage'] # Core = yoru providers with confirmed-live links in the 2026-12-22 sweep (dead cinemacity, vixsrc, dvdplay, anizone, cinevibe, streamflix removed)
 def clean_id(x):return re.sub(r'[^a-z0-9-]','-',x.lower().removeprefix('nuvio-'))
 for repo,directory,homepage,commit,license in REPOS:
  root=UP/directory
@@ -71,6 +82,7 @@ for repo,directory,homepage,commit,license in REPOS:
    hosts=set(override.get('hosts',[]));paths=set(override.get('configPaths',[]))
   else:
    hosts.update(override.get('hosts',[]));paths.update(override.get('configPaths',[]))
+  hosts.update(h for h in APPROVED_HOSTS.get(repo+':'+pid,[]) if valid(h))
   playback_hosts={h for h in override.get('playbackHosts',[]) if valid(h)}
   playback_suffixes={h for h in override.get('playbackHostSuffixes',[]) if valid(h)}
   host_suffixes={h for h in override.get('hostSuffixes',[]) if valid(h)}
@@ -90,6 +102,15 @@ for repo,directory,homepage,commit,license in REPOS:
   playback_hosts={h for h in playback_hosts if h not in deny}
   playback_suffixes={h for h in playback_suffixes if h not in deny}
   host_suffixes={h for h in host_suffixes if h not in deny}
+  # Evidence policy (data/domain-evidence.json): hold/deny/trial domains are never granted.
+  def _ok(h,suffix=False):return not any(domain_policy.matches(h,b) or (suffix and domain_policy.matches(b,h)) for b in BLOCKED)
+  _before=len(hosts)+len(playback_hosts)+len(playback_suffixes)+len(host_suffixes)
+  hosts={h for h in hosts if _ok(h)}
+  playback_hosts={h for h in playback_hosts if _ok(h)}
+  playback_suffixes={h for h in playback_suffixes if _ok(h,True)}
+  host_suffixes={h for h in host_suffixes if _ok(h,True)}
+  post={h for h in post if _ok(h)}
+  POLICY_DROPPED+=_before-len(hosts)-len(playback_hosts)-len(playback_suffixes)-len(host_suffixes)
   name=p.get('name',pid)
   spec={'id':pid,'name':name,'repo':repo,'types':p.get('supportedTypes',['movie','tv']),'hosts':sorted(hosts),'configPaths':sorted(paths),'postHosts':sorted(post&hosts),'deniedHosts':sorted(deny),'priority':prefer.index(pid) if pid in prefer else 10,'disabled':False}
   if playback_hosts:spec['playbackHosts']=sorted(playback_hosts)
@@ -168,6 +189,14 @@ for mode,manifest_name in [('strict','manifest.json'),('public-https','manifest-
  for tag,group in packs:
   if not group:continue
   file=emit(mode+'-'+tag+'.js',group,mode,concurrency=2 if tag=='core' else None)
+  if mode=='strict' and tag=='core':
+   # Owner decision 2026-12-22: the enabled default Core uses media-https output (strict output allowlists returned 0 links in testing).
+   # The exact-host strict Core stays in the manifest as a disabled, opt-in entry.
+   dfile=emit('default-core.js',group,'media-https',concurrency=2)
+   names=', '.join(x['spec']['name'] for x in group)
+   items.append(entry('ng-default-core','NuvioGuard Core ('+str(len(group))+') default, media-https output','Default. Same guard, media-shaped HTTPS playback links allowed; '+names,dfile,True,group))
+   items.append(entry('ng-strict-core','NuvioGuard Core Strict ('+str(len(group))+') exact output hosts only','Opt-in, disabled. Exact output host allowlist; often returns no links. '+names,file,False,group))
+   continue
   items.append(entry('ng-'+mode+'-'+tag,'NuvioGuard '+tag.title()+' ('+str(len(group))+')','Bounded discovery; '+', '.join(x['spec']['name'] for x in group),file,tag=='core',group))
  manifest('NuvioGuard '+('Strict' if mode=='strict' else 'Coverage (opt-in CDN URLs)'),items,manifest_name)
 individual=[];experimental=[];localOnly=[]

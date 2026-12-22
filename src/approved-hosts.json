@@ -1,0 +1,22 @@
+{
+  "_note": "Exact per-provider host approvals backed by data/domain-evidence.json (status approved). Each host must be 'approved' there or the build fails.",
+  "onrctr:anizm": ["cinemeta-live.strem.io"],
+  "onrctr:asyawatch": ["cinemeta-live.strem.io"],
+  "onrctr:ddizi": ["cinemeta-live.strem.io"],
+  "onrctr:diziasia": ["cinemeta-live.strem.io"],
+  "onrctr:dizibol": ["cinemeta-live.strem.io"],
+  "onrctr:dizigom": ["cinemeta-live.strem.io"],
+  "onrctr:dizilla": ["cinemeta-live.strem.io"],
+  "onrctr:dizipal": ["cinemeta-live.strem.io"],
+  "onrctr:dizipal-alternatif": ["cinemeta-live.strem.io"],
+  "onrctr:dizipalhub": ["cinemeta-live.strem.io"],
+  "onrctr:dizipod": ["cinemeta-live.strem.io"],
+  "onrctr:dizisol": ["cinemeta-live.strem.io"],
+  "onrctr:diziyou": ["cinemeta-live.strem.io"],
+  "onrctr:filmmakinesi": ["cinemeta-live.strem.io"],
+  "onrctr:trdiziizle": ["cinemeta-live.strem.io"],
+  "chriskey:huhuto": ["www.mhub.mx"],
+  "gowaru:frenchstream": ["uqload.co", "trakx.lol", "1.multiup.us"],
+  "yoru:moviesdrive": ["mdrive.lol"],
+  "ray:tokyoinsider": ["tokyoinsider.com"]
+}

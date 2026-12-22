@@ -47,3 +47,8 @@ The guard defaults to a 45-second admission budget, 12 requests per source, two 
 
 ## Extensions
 Edit src/guard.js for policy or scheduling, src/build-config.json for the quality preference, and tools/build.py for manifest and packaging behavior. Keep discovery permissions scoped regardless of output mode. Coverage mode changes output hostname policy only; it cannot prevent actual playback DNS/redirect leakage.
+
+## Output modes, ranking and domain policy
+- `media-https` (individual, experimental and mixed packs) accepts public HTTPS media-shaped URLs; grouped Strict manifests keep exact output host allowlists. Coverage keeps discovery allowlists but accepts public-looking playback URLs.
+- Streams are ranked best quality first (`qualityPreference: highest`, parsed resolution, small Dolby Vision, HDR and remux tie-break, deterministic ties), then deduplicated. Mixed ordering is guaranteed only inside one script (`providers/mixed-best.js`). Nuvio's own cross-plugin ordering is unverified.
+- Domain policy: `tools/build.py` loads `data/domain-evidence.json`, adds the exact approvals from `src/approved-hosts.json` (each needs an `approved` evidence row) and removes held, denied and trial domains from every permission list. `tools/domain_policy.py` is shared with `tools/check_release.py`, which fails on any grant of a blocked domain.

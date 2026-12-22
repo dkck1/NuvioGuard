@@ -27,3 +27,11 @@ Do not publish working exploit details, account identifiers, tokens or sensitive
 
 ## Operational hardening
 See docs/IP-PRIVACY.md for isolated Wi-Fi, WireGuard-only forwarding, IPv6/DNS leak prevention and kill-switch verification. Never use unknown public proxy lists or spoofed forwarded IP headers. No network changes have been applied to the user's router.
+
+## Output modes, headers and domains (22 December 2026)
+- Grouped Strict manifests allow only exact approved hosts for discovery and output. Individual and experimental scripts use `media-https` output (any public HTTPS URL shaped like media, or a per-provider playback host). Playback hosts never become fetchable.
+- The guard drops every header outside a small known list, including `Cookie`, `Authorization`, `x-*` keys and device or forwarding headers, even when a provider sets them. A per-provider exception was considered and rejected ([DECISIONS.md](DECISIONS.md)).
+- Third-party relays (`r.jina.ai`, `api.allorigins.win`, `corsproxy.io`) are denied.
+- `data/domain-evidence.json` records every reviewed domain. Hosts that are held, denied or on trial are removed from all permissions at build time, and `tools/check_release.py` fails if one appears as a permission in a shipped file. Plain strings inside upstream provider code are not permissions. See [docs/DOMAIN-EVIDENCE.md](docs/DOMAIN-EVIDENCE.md).
+- Cloudflare challenges, HTTP 403 and HTTP 451 are access denials and are never worked around.
+- The enabled default Core in `manifest.json` uses `media-https` output (owner decision, DECISIONS.md). An exact-output-host Core (`ng-strict-core`) is available, disabled.

@@ -33,3 +33,6 @@ The public StreamFlix catalog returned HTTP 200 with 4,119,181 bytes. The server
 ## QuickJS comparison for the existing adapters
 
 An isolated QuickJS replay of the 90 regular adapters produced synthetic requests for 85 on the first pass. Four of the five inconclusive runs passed on individual retry. Gowaru's FullAnime stopped during adapter loading with a stack error. The same error reproduced in the pinned original and guarded scripts at both tested stack settings, before discovery. FullAnime is disabled in the experimental list pending a QuickJS-compatible upstream version. The dated refresh report remains evidence for the earlier build. On-device behavior and live streams remain unverified.
+
+## Addendum, 22 December 2026: full sweep, rerun and domain policy
+See [SWEEP-2026-12-22.md](SWEEP-2026-12-22.md) for method, results and limits. Summary: 177 providers; 41 with confirmed-live links (31 works, 10 partial), 8 with unconfirmed links, 128 zero. The rerun of the 128 on 15 titles, guarded versus original code, found 4 where the guard loses links, 2 false positives and 122 empty in both. Release check PASS (177 sources, 37 regular, 140 experimental, 202 public files), 19 guard tests and 6 domain-policy tests pass, preflight reports 0 failures. No device verification.

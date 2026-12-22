@@ -54,4 +54,9 @@ for directory, legacy in zip(('individual', 'experimental'), manifests[2:]):
     original = read(legacy)
     original['scrapers'] = [dict(item, filename='../' + item['filename']) for item in original['scrapers']]
     check(alias == original, f'{directory} manifest differs from {legacy}')
+import sys
+sys.path.insert(0, str(ROOT / 'tools'))
+import domain_policy
+domain_problems = domain_policy.validate_release_tree(ROOT)
+check(not domain_problems, 'blocked domain granted as a permission: ' + '; '.join(domain_problems[:5]))
 print(f'PASS: {len(catalog)} sources, {len(regular)} regular, {len(experimental)} experimental, {len(files)} public generated files, {len(manifests) + 2} manifests; provenance and membership verified.')

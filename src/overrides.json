@@ -4,7 +4,7 @@
   "yoru:vidnest-anime": {"postHosts": ["aesdec.nuvioapp.space", "graphql.anilist.co"]},
   "yoru:4khdhub": {
     "hosts": ["greenmotors.club", "greenmotors.cc", "hubcloud.mov", "hubcloud.cx", "hubdrive.blog", "gamerxyt.com"],
-    "playbackHostSuffixes": ["workers.dev"],
+    "playbackHostSuffixes": ["workers.dev", "r2.cloudflarestorage.com"],
     "limits": {"perSource": 32}
   },
   "cb:anikoto": {"hosts": ["megaplay.buzz"]},
