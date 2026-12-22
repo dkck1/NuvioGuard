@@ -12,6 +12,10 @@ REPOS=[
  ('phisherfork','phisher-nuvio-providers-main','https://github.com/TechEnthusiast47/phisher-nuvio-providers','38d2173c339307253c0c193d27ad4972326f84fb','GPL-3.0'),
  ('onrc','onrc-providers-main','https://github.com/onrcvndev/nuvio-providers','6d5e129ad4fcfeefeb328b728a3989cfe0e919f5','GPL-3.0'),
  ('ray','nuvio-plugins-main','https://github.com/hihihihihiiray/nuvio-plugins','94e77bd476a0cb08f6fef38df6561a3f549b7328','GPL-3.0'),
+ ('bebokurd','bebokurd-nuvio-plugins-main','https://github.com/bebokurd/nuvio-plugins','5a2f8a1c0b9b890ef00dba548cee4335a99baa2c','GPL-3.0'),
+ ('onrctr','onrcvndev-nuvio-plugin-tr-main','https://github.com/onrcvndev/nuvio-plugin-tr','3cccc1d570c1d97169fbd90ad4d4e2a01579366d','GPL-3.0'),
+ ('chriskey','Chriskey23-nuvio-german-selected-main','https://github.com/Chriskey23/nuvio-german-selected','d664339f8003b56aca9fafabf5118f1250b155c2','GPL-3.0'),
+ ('mkv9903','mkv9903-NuvioProviders-main','https://github.com/mkv9903/NuvioProviders','ad31f59123ef1cf4ad74757b03f729828342262e','GPL-3.0'),
 ]
 if (UP/'aio-local/manifest.json').exists() and (ROOT/'src/aio-local-policy.json').exists():
  REPOS.append(('aio-local','aio-local','https://github.com/NuvioPlugin/All-in-One-Nuvio','user-authorized-local','LOCAL ONLY; NOT REDISTRIBUTABLE'))
@@ -67,6 +71,9 @@ for repo,directory,homepage,commit,license in REPOS:
    hosts=set(override.get('hosts',[]));paths=set(override.get('configPaths',[]))
   else:
    hosts.update(override.get('hosts',[]));paths.update(override.get('configPaths',[]))
+  playback_hosts={h for h in override.get('playbackHosts',[]) if valid(h)}
+  playback_suffixes={h for h in override.get('playbackHostSuffixes',[]) if valid(h)}
+  host_suffixes={h for h in override.get('hostSuffixes',[]) if valid(h)}
   # POST capability limited to source-specific audited hosts; newly researched
   # providers only get approved public metadata APIs and explicit source APIs.
   post=set(q.get('postHosts',[]))&hosts
@@ -80,8 +87,18 @@ for repo,directory,homepage,commit,license in REPOS:
   if 'raw.githubusercontent.com' in hosts and not paths:hosts.remove('raw.githubusercontent.com')
   # Never allow hostnames resolving arbitrary IP literals via a public suffix.
   hosts={h for h in hosts if valid(h) and h not in deny}
+  playback_hosts={h for h in playback_hosts if h not in deny}
+  playback_suffixes={h for h in playback_suffixes if h not in deny}
+  host_suffixes={h for h in host_suffixes if h not in deny}
   name=p.get('name',pid)
   spec={'id':pid,'name':name,'repo':repo,'types':p.get('supportedTypes',['movie','tv']),'hosts':sorted(hosts),'configPaths':sorted(paths),'postHosts':sorted(post&hosts),'deniedHosts':sorted(deny),'priority':prefer.index(pid) if pid in prefer else 10,'disabled':False}
+  if playback_hosts:spec['playbackHosts']=sorted(playback_hosts)
+  if playback_suffixes:spec['playbackHostSuffixes']=sorted(playback_suffixes)
+  if host_suffixes:spec['hostSuffixes']=sorted(host_suffixes)
+  lim=override.get('limits')
+  if isinstance(lim,dict):
+   clean_lim={k:int(v) for k,v in lim.items() if k in ('perSource','maxResponse') and isinstance(v,(int,float)) and v>0}
+   if clean_lim:spec['limits']=clean_lim
   if not hosts:skipped.append({'id':pid,'repo':repo,'reason':'no explicit HTTPS hosts identified'});continue
   # Preserve source-aligned language/format info, omit upstream logos (tracking requests).
   item={'testStatus':quarantine.get(pid,'synthetic requests observed' if (ROOT/'docs/smoke-results.json').exists() and repo!='aio-local' else 'not yet verified'),'spec':spec,'source':file.relative_to(ROOT).as_posix(),'upstream':homepage,'commit':commit,'license':license,'sha256':hashlib.sha256(original.encode()).hexdigest(),'patchedSha256':hashlib.sha256(s.encode()).hexdigest(),'formats':p.get('formats',[]),'languages':p.get('contentLanguage',[]),'sourceCode':s}
@@ -104,6 +121,7 @@ factory_start="""function(fetch, require, module, exports, restricted) {
 'use strict';
 restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
 const globalThis=restricted, global=restricted, window=restricted, self=restricted;
+const Buffer=restricted.Buffer, TextEncoder=restricted.TextEncoder, TextDecoder=restricted.TextDecoder, setTimeout=restricted.setTimeout, clearTimeout=restricted.clearTimeout, AbortController=restricted.AbortController, Reflect=restricted.Reflect;
 const process=Object.freeze({env:Object.freeze({}),platform:'unknown'});
 const navigator=Object.freeze({userAgent:'NuvioGuard/1.0'});
 const console=Object.freeze({log(){},warn(){},error(){},info(){},debug(){}});
@@ -126,7 +144,8 @@ def emit(name,entries,mode,concurrency=None):
  # credentials. In-run limits/cache/health shared across all sources in pack.
  body=prefix+guard+'const entries=['+',\n'.join(packed)+'];\n'
  if concurrency is None:concurrency=2 if len(entries)>4 else 3
- limits={'outputMode':mode,'concurrency':concurrency,'maxRequests':min(96,max(12,len(entries)*12)),'perSource':12,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
+ if mode=='media-https':limits={'outputMode':mode,'concurrency':concurrency,'maxRequests':64,'perSource':24,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
+ else:limits={'outputMode':mode,'concurrency':concurrency,'maxRequests':min(96,max(12,len(entries)*12)),'perSource':12,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
  body+='let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:'+json.dumps(limits)+'});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};\n})();\n'
  path=ROOT/'providers'/name;path.write_bytes(body.encode('utf-8'))
  return path.relative_to(ROOT).as_posix()
@@ -153,9 +172,9 @@ for mode,manifest_name in [('strict','manifest.json'),('public-https','manifest-
  manifest('NuvioGuard '+('Strict' if mode=='strict' else 'Coverage (opt-in CDN URLs)'),items,manifest_name)
 individual=[];experimental=[];localOnly=[]
 for x in catalog:
- pid=x['spec']['id'];local=x['spec']['repo']=='aio-local';file=emit(('local-only-' if local else 'individual-')+pid+'.js',[x],'strict')
+ pid=x['spec']['id'];local=x['spec']['repo']=='aio-local';file=emit(('local-only-' if local else 'individual-')+pid+'.js',[x],'media-https')
  target=localOnly if local else (experimental if pid in quarantine else individual)
- target.append(entry('ng-individual-'+pid,'Guarded '+x['spec']['name'],'Least privilege; enable individually. '+x['spec']['repo']+'; '+x['testStatus'],file,False,[x]))
+ target.append(entry('ng-individual-'+pid,'Guarded '+x['spec']['name'],'Least privilege; enable individually; media-https playback output. '+x['spec']['repo']+'; '+x['testStatus'],file,False,[x]))
 manifest('NuvioGuard Individual (all off)',individual,'manifest-individual.json')
 manifest('NuvioGuard Experimental (all off)',experimental,'manifest-experimental.json')
 # NuvioTV expects repository URLs ending in /manifest.json. Keep the existing

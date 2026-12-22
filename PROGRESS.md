@@ -1,12 +1,11 @@
 # Project handoff
 
-Goal: Test and repair the existing NuvioGuard adapters. Do not build separate prototypes (user correction).
+Goal: Maximize working Nuvio providers on Fire TV without weakening privacy/safety (strict stays default for grouped manifests).
 Status:
-- Open Movies prototype was removed on purpose; its earlier LOG.md entry is historical.
-- QuickJS replay of 90 regular adapters (docs/BUILD-REPORT.md): 85 made synthetic requests on first pass, 4 of the other 5 passed on retry, FullAnime failed to load and is now experimental/disabled.
-- Release check passes (2026-12-22): 110 sources, 89 regular, 21 experimental.
-- Changes are uncommitted and unpublished.
-Next step: User to decide what to do next.
-Known issues: Live streams and Fire TV playback unverified. CineVibe, StreamFlix and FullAnime quarantines are local only, so the public repo still lacks them. Several source names suggest unlicensed sites (unverified).
-Key files: src/quarantine.json, src/guard.js, tools/build.py, docs/BUILD-REPORT.md.
-How to run/test: python -X utf8 tools/build.py; python tools/check_release.py; node --test tests/guard.test.js; node --expose-internals tests/preflight.js.
+- Done (uncommitted): media-https output policy for individual/experimental scripts, per-provider host/suffix overrides, crypto/axios facades, Origin/Referer fix, GET retry, cross-origin POST->GET redirect fix. 16 unit tests, release PASS (177 sources, 89 regular, 88 experimental), preflight 0 issues.
+- Live guarded check (2026-12-22): 29/39 previously blocked pairs accepted. 4khdhub, toonstream, streamflix, anikage, kurage, asyaanimeleri, movix, animeworld work; hdhub got hostSuffixes (workers.dev, r2.cloudflarestorage.com) but is NOT retested.
+- Imported 4 GPL repos (67 sources: bebokurd, onrctr, chriskey, mkv9903): 0 playable in live check (embed pages only, or sites unreachable) -> quarantined.
+Next step: with Google DNS 109/139 pairs, 36/40 providers (zero: 1jour1film, anime-sama, movix, dizibox). Investigate those 4, then real Fire TV test with Google DNS on the TV/router.
+Known issues: no real device/Nuvio runtime verification (crypto/axios/globals in QuickJS unverified). vidlink/trybox/yapgrid return page URLs (filtered). webflix wrong paths for movies (upstream). Nothing committed or published.
+Key files: src/guard.js, src/overrides.json, src/quarantine.json, tools/build.py, tests/guard.test.js, CHANGELOG.md.
+How to run/test: python -X utf8 tools/build.py; python tools/check_release.py; node --test tests/guard.test.js (needs NODE_PATH with crypto-js/cheerio); node --expose-internals tests/preflight.js (run WITHOUT NODE_PATH).

@@ -203,5 +203,45 @@
     "id": "vidlink",
     "repo": "ray",
     "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "animepahe",
+    "repo": "bebokurd",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "anineko",
+    "repo": "bebokurd",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "bollyflix",
+    "repo": "bebokurd",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "tokyoinsider",
+    "repo": "bebokurd",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "hdfilmcehennemi",
+    "repo": "onrctr",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "dizibox",
+    "repo": "onrctr",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "webdramaturkey",
+    "repo": "onrctr",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "asyaanimeleri",
+    "repo": "onrctr",
+    "reason": "duplicate; earlier licensed adapter preferred"
   }
 ]

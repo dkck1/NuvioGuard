@@ -8,6 +8,15 @@ test('strict URL syntax blocks SSRF literals, alternate schemes, userinfo and wi
  for(const u of ['http://source.example.org','https://127.0.0.1','https://[::1]','https://169.254.169.254','https://2130706433','https://0x7f000001','https://localhost','https://x.local','https://192.168.0.1.nip.io','https://source.example.org@evil.org','https://source.example.org:8443','https://source.example.org\\@evil.org','file:///etc/passwd','data:text/plain,x','https://source.example.org.','https://0177.0.0.1'])assert.throws(()=>guard.urlInfo(u),u);
  assert.equal(guard.urlInfo('https://SOURCE.example.org/path?q=1').host,'source.example.org');
 });
+test('raw spaces in stream paths are encoded; tabs, control bytes and backslashes still rejected',()=>{
+ const guard=mk(async()=>{throw Error('must not call')});
+ assert.equal(guard.urlInfo('https://source.example.org/info/The Matrix-480P').href,'https://source.example.org/info/The%20Matrix-480P');
+ assert.equal(guard.urlInfo('https://source.example.org/a%20b').href,'https://source.example.org/a%20b');
+ for(const u of ['https:// source.example.org/x','https://source.example.org/a\tb','https://source.example.org/a\nb','https://source.example.org/a\\b','https://source.example.org/a\x00b'])assert.throws(()=>guard.urlInfo(u),u);
+ const strict=mk(async()=>{});
+ assert.equal(strict.sanitize(spec,{url:'https://source.example.org/info/The Matrix.m3u8'}).url,'https://source.example.org/info/The%20Matrix.m3u8');
+ assert.equal(strict.sanitize(spec,{url:'https://unknown.example.net/info/The Matrix.m3u8'}),null);
+});
 test('host allowlist and exact config paths fail closed',async()=>{
  let n=0;let g=mk(async u=>{n++;return reply(u)});
  await assert.rejects(g.request(spec,'https://source.example.org.evil.org',{},0,{n:0}));
@@ -29,12 +38,18 @@ test('blind native redirects rejected',async()=>{
  const g=mk(async()=>reply('https://evil.org/'));
  await assert.rejects(g.request(spec,'https://source.example.org/start',{},0,{n:0}));
 });
-test('credential and device headers stripped, POST restricted',async()=>{
+test('credential and device headers stripped, Origin normalized, POST restricted',async()=>{
  let i;const g=mk(async(u,init)=>{i=init;return reply(u);});
- await g.request(spec,'https://source.example.org/api',{headers:{Authorization:'secret',Cookie:'secret','X-Device-ID':'x','X-Forwarded-For':'1','User-Agent':'device','Referer':'https://source.example.org/page?token=x','Accept':'application/json'}},0,{n:0});
+ await g.request(spec,'https://source.example.org/api',{headers:{Authorization:'secret',Cookie:'secret','X-Device-ID':'x','X-Forwarded-For':'1','User-Agent':'device','Origin':'https://source.example.org/page?x=1','Referer':'https://source.example.org/page?token=x','Accept':'application/json'}},0,{n:0});
  assert.equal(i.headers.Authorization,undefined);assert.equal(i.headers.Cookie,undefined);assert.equal(i.headers['X-Device-ID'],undefined);
- assert.equal(i.headers.referer,'https://source.example.org/');assert.equal(i.headers['User-Agent'],'NuvioGuard/1.0');
- await assert.rejects(g.request(spec,'https://cdn.example.org/api',{method:'POST',body:'x'},0,{n:0}));
+ assert.equal(i.headers.origin,'https://source.example.org');
+ assert.equal(i.headers.referer,'https://source.example.org/');
+ assert.notEqual(i.headers['User-Agent'],'device');assert.match(i.headers['User-Agent'],/^Mozilla\/5\.0 /);
+ let post;const g2=mk(async(u,init)=>{post=init;return reply(u);},{maxPostBody:20});
+ await g2.request(spec,'https://source.example.org/api',{method:'POST',body:'{"a":1}',headers:{'Content-Type':'application/json'}},0,{n:0});
+ assert.equal(post.method,'POST');assert.equal(post.body,'{"a":1}');
+ await assert.rejects(g2.request(spec,'https://source.example.org/api',{method:'POST',body:'x'.repeat(21),headers:{'Content-Type':'application/json'}},0,{n:0}));
+ await assert.rejects(g2.request(spec,'https://source.example.org/api',{method:'POST',body:'x',headers:{'Content-Type':'application/xml'}},0,{n:0}));
  await assert.rejects(g.request(spec,'https://source.example.org/api',{method:'DELETE'},0,{n:0}));
 });
 test('response bounds, HEAD fallback, cross-origin POST and method denial',async()=>{
@@ -43,6 +58,9 @@ test('response bounds, HEAD fallback, cross-origin POST and method denial',async
  await assert.rejects(g.request(spec,'https://source.example.org/a',{method:'HEAD'},0,{n:0}));
  const g2=mk(async u=>reply(u,307,'',{'location':'https://cdn.example.org/a'}));
  await assert.rejects(g2.request(spec,'https://source.example.org/a',{method:'POST',body:'data'},0,{n:0}));
+ let seen=[];const g3=mk(async (u,i)=>{seen.push([u,i]);return u.endsWith('/a')?reply(u,302,'',{'location':'https://cdn.example.org/b'}):reply(u);});
+ await g3.request(spec,'https://source.example.org/a',{method:'POST',body:'data',headers:{'Content-Type':'text/plain'}},0,{n:0});
+ assert.equal(seen.length,2);assert.equal(seen[1][1].method,'GET');assert.equal(seen[1][1].body,undefined);
 });
 test('metadata single-flight cache and global limits',async()=>{
  let n=0;const g=mk(async u=>{n++;return reply(u);},{maxRequests:2});
@@ -69,17 +87,69 @@ test('output sanitization, no DRM/magnets or private host, strict versus explici
  const strict=mk(async()=>{});
  assert.equal(strict.sanitize(spec,{url:'magnet:?xt=abc'}),null);
  assert.equal(strict.sanitize(spec,{url:'https://unknown.example.net/video.mp4'}),null);
+ assert.equal(strict.sanitize(spec,{url:'https://source.example.org/page.html'}),null);
  assert.equal(strict.sanitize(spec,{url:'https://127.0.0.1/video.mp4'}),null);
  const coverage=mk(async()=>{},{outputMode:'public-https'});
  const out=coverage.sanitize(spec,{url:'https://unknown.example.net/video.mp4',name:'1080p',headers:{Cookie:'secret',Authorization:'no',Referer:'https://source.example.org/path'},behaviorHints:{clearKeys:{a:'b'}},externalUrl:'https://elsewhere.org'});
  assert.ok(out);assert.equal(out.headers.Cookie,undefined);assert.equal(out.behaviorHints,undefined);assert.equal(out.externalUrl,undefined);
  assert.equal(coverage.sanitize(spec,{url:'https://127.0.0.1/a'}),null);
 });
+test('media-https output policy: media shape, playback hosts never fetchable',async()=>{
+ const m=mk(async()=>{},{outputMode:'media-https'});
+ const s2={...spec,playbackHosts:['media.example.net'],playbackHostSuffixes:['cdn.example.org']};
+ for(const url of ['https://unknown.example.net/video.mp4','https://unknown.example.net/a.m3u8?t=1','https://unknown.example.net/play?url=https://x/a.m3u8','https://media.example.net/stream/abc','https://x.cdn.example.org/sora/1/abc'])assert.ok(m.sanitize(s2,{url}),url);
+ for(const url of ['https://unknown.example.net/page.html','https://www.fzmovies.cms/movie-X.html/season-0/episode-0','https://unknown.example.net/play.php?file=a.m3u8','https://unknown.example.net/extensionless','https://127.0.0.1/a.m3u8','magnet:?xt=1'])assert.equal(m.sanitize(s2,{url}),null,url);
+ await assert.rejects(m.request(s2,'https://media.example.net/stream/abc',{},0,{n:0}));
+ await assert.rejects(m.request(s2,'https://x.cdn.example.org/sora/1/abc',{},0,{n:0}));
+ const out=m.sanitize(s2,{url:'https://unknown.example.net/video.mp4',headers:{Cookie:'secret',Authorization:'no','X-Device':'1',Referer:'https://source.example.org/page?t=1',Origin:'https://source.example.org/path','User-Agent':'device'}});
+ assert.ok(out);assert.equal(out.headers.cookie,undefined);assert.equal(out.headers.authorization,undefined);assert.equal(out.headers['x-device'],undefined);
+ assert.equal(out.headers.referer,'https://source.example.org/');assert.equal(out.headers.origin,'https://source.example.org');assert.ok(out.headers['user-agent']);
+});
+test('hostSuffixes are per-provider, GET-only, and never match bare suffix or lookalikes',async()=>{
+ const s={...spec,hostSuffixes:['workers.dev']};let seen=[];
+ const g=mk(async(u,i)=>{seen.push([u,i]);return reply(u);});
+ await g.request(s,'https://a.b.workers.dev/x',{},0,{n:0});
+ await assert.rejects(g.request(s,'https://workers.dev/x',{},0,{n:0}));
+ await assert.rejects(g.request(s,'https://evil-workers.dev/x',{},0,{n:0}));
+ await assert.rejects(g.request(s,'https://a.b.workers.dev/x',{method:'POST',body:'x'},0,{n:0}));
+ assert.equal(seen.length,1);assert.equal(seen[0][1].method,'GET');
+ await assert.rejects(mk(async()=>reply('x')).request(spec,'https://a.b.workers.dev/x',{},0,{n:0}));
+});
+test('guard-owned crypto and axios facades; raw network modules denied',async()=>{
+ let cjs=null;try{cjs=require('crypto-js');}catch{}
+ const native=require('node:crypto');
+ const g=createGuard(async u=>reply(u,200,'{"ok":true}'),name=>{if(name==='crypto-js'&&cjs)return cjs;throw Error('module unavailable');},{limits:{}});
+ let api;
+ await g.run([{spec,factory:(fetch,require,module,exports,global)=>{api=require;return {getStreams:async()=>[]};}}],'962','movie');
+ assert.throws(()=>api('fs'));assert.throws(()=>api('https'));assert.throws(()=>api('http'));
+ if(cjs){
+  const crypto=api('crypto');
+  assert.equal(crypto.createHash('sha256').update('abc').digest('hex'),native.createHash('sha256').update('abc').digest('hex'));
+  assert.equal(crypto.createHmac('sha256','key').update('abc').digest('hex'),native.createHmac('sha256','key').update('abc').digest('hex'));
+  const key=Buffer.from('00112233445566778899aabbccddeeff00112233445566778899aabbccddeeff','hex'),iv=Buffer.from('00112233445566778899aabbccddeeff','hex');
+  const encCipher=crypto.createCipheriv('aes-256-cbc',key,iv);const enc=encCipher.update('hello world');const encFinal=encCipher.final();
+  const c=native.createCipheriv('aes-256-cbc',key,iv);const expected=Buffer.concat([c.update('hello world'),c.final()]).toString('hex');
+  assert.equal(Buffer.concat([enc,encFinal]).toString('hex'),expected);
+  const ciphertext=Buffer.concat([enc,encFinal]);
+  const decCipher=crypto.createDecipheriv('aes-256-cbc',key,iv);const dec=decCipher.update(ciphertext)+decCipher.final('utf8');
+  assert.equal(dec,'hello world');
+  const ecbKey=Buffer.from('00112233445566778899aabbccddeeff','hex');
+  const ecbCipher=crypto.createCipheriv('aes-128-ecb',ecbKey,null);ecbCipher.setAutoPadding(false);const ecbEnc=ecbCipher.update('0123456789abcdef');const ecbEncFinal=ecbCipher.final();
+  const ecbDec=crypto.createDecipheriv('aes-128-ecb',ecbKey,null);ecbDec.setAutoPadding(false);const ecbOut=ecbDec.update(Buffer.concat([ecbEnc,ecbEncFinal]))+ecbDec.final('utf8');
+  assert.equal(ecbOut,'0123456789abcdef');
+  assert.throws(()=>crypto.createHash('sha3-256'));
+  assert.equal(crypto.randomBytes(8).length,8);
+ }
+ const axios=api('axios');
+ await assert.rejects(axios.get('https://source.example.org/a',{auth:{username:'x'}}));
+ await assert.rejects(axios.get('https://source.example.org/a',{proxy:{host:'x'}}));
+ const res=await axios.get('https://source.example.org/a');assert.equal(res.status,200);assert.deepEqual(res.data,{ok:true});
+});
 test('scheduler ranks quality, deduplicates, and exposes no native modules',async()=>{
  const g=mk(async u=>reply(u));
  const factory=(fetch,require,module,exports,global)=>{
   assert.throws(()=>require('fs'));assert.deepEqual(global.SCRAPER_SETTINGS,{});
-  return {getStreams:async()=>[{name:'720p',url:'https://cdn.example.org/a'},{name:'4K',url:'https://cdn.example.org/b'},{name:'4K duplicate',url:'https://cdn.example.org/b'},{name:'private',url:'https://localhost/'}]};
+  return {getStreams:async()=>[{name:'720p',url:'https://cdn.example.org/a.m3u8'},{name:'4K',url:'https://cdn.example.org/b.m3u8'},{name:'4K duplicate',url:'https://cdn.example.org/b.m3u8'},{name:'private',url:'https://localhost/'}]};
  };
  const out=await g.run([{spec,factory}],'962','movie');assert.equal(out.length,2);assert.equal(out[0].name,'4K');
  assert.deepEqual(await g.run([{spec,factory}],'oops<script>','movie'),[]);

@@ -1,0 +1,25 @@
+{
+  "name": "nuviogermanproviders",
+  "version": "1.0.0",
+  "description": "Vollständiges deutsches Provider-Repository für die **Nuvio App**, umgeschrieben aus dem CloudStream-Repository `Bnyro/GermanProviders`.",
+  "main": "build.js",
+  "scripts": {
+    "test": "node test_manifest.js && node test_playback_sources.js && node test_overlapping_provider_endpoints.js && node test_new_providers.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tarx2000/NuvioGermanProviders.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tarx2000/NuvioGermanProviders/issues"
+  },
+  "homepage": "https://github.com/Tarx2000/NuvioGermanProviders#readme",
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "cheerio": "^1.1.2",
+    "crypto-js": "^4.2.0",
+    "esbuild": "^0.28.1"
+  }
+}

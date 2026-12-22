@@ -6,7 +6,7 @@
     {
       "id": "ng-individual-4khdhub",
       "name": "Guarded 4KHDHub",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -26,7 +26,7 @@
     {
       "id": "ng-individual-animepahe",
       "name": "Guarded AnimePahe",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -46,7 +46,7 @@
     {
       "id": "ng-individual-uhdmovies",
       "name": "Guarded UHDMovies",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -66,7 +66,7 @@
     {
       "id": "ng-individual-moviesmod",
       "name": "Guarded MoviesMod",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -86,7 +86,7 @@
     {
       "id": "ng-individual-dahmermovies",
       "name": "Guarded DahmerMovies",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -106,7 +106,7 @@
     {
       "id": "ng-individual-netmirror",
       "name": "Guarded NetMirror",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -128,7 +128,7 @@
     {
       "id": "ng-individual-moviebox",
       "name": "Guarded MovieBox",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -152,7 +152,7 @@
     {
       "id": "ng-individual-vixsrc",
       "name": "Guarded Vixsrc",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -174,7 +174,7 @@
     {
       "id": "ng-individual-dvdplay",
       "name": "Guarded DVDPlay",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -196,7 +196,7 @@
     {
       "id": "ng-individual-yflix",
       "name": "Guarded YFlix",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -217,7 +217,7 @@
     {
       "id": "ng-individual-videasy",
       "name": "Guarded VIDEASY",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -245,7 +245,7 @@
     {
       "id": "ng-individual-mallumv",
       "name": "Guarded MalluMV",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -269,7 +269,7 @@
     {
       "id": "ng-individual-vidlink",
       "name": "Guarded Vidlink",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -290,7 +290,7 @@
     {
       "id": "ng-individual-vidnest",
       "name": "Guarded Vidnest",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -311,7 +311,7 @@
     {
       "id": "ng-individual-vidnest-anime",
       "name": "Guarded VidnestAnime",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -333,7 +333,7 @@
     {
       "id": "ng-individual-cinemacity",
       "name": "Guarded CinemaCity",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -359,7 +359,7 @@
     {
       "id": "ng-individual-castle",
       "name": "Guarded Castle",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -385,7 +385,7 @@
     {
       "id": "ng-individual-hdhub4u",
       "name": "Guarded HDHub4u",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -407,7 +407,7 @@
     {
       "id": "ng-individual-allmovieland",
       "name": "Guarded AllMovieLand",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -430,7 +430,7 @@
     {
       "id": "ng-individual-dooflix",
       "name": "Guarded DooFlix",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -451,7 +451,7 @@
     {
       "id": "ng-individual-movieblast",
       "name": "Guarded MovieBlast",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -474,7 +474,7 @@
     {
       "id": "ng-individual-mycima",
       "name": "Guarded MyCima",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -495,7 +495,7 @@
     {
       "id": "ng-individual-moviesdrive",
       "name": "Guarded MoviesDrive",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -517,7 +517,7 @@
     {
       "id": "ng-individual-hianime",
       "name": "Guarded HiAnime",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -537,7 +537,7 @@
     {
       "id": "ng-individual-kurage",
       "name": "Guarded Kurage",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -557,7 +557,7 @@
     {
       "id": "ng-individual-anizone",
       "name": "Guarded AniZone",
-      "description": "Least privilege; enable individually. yoru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -577,7 +577,7 @@
     {
       "id": "ng-individual-hexa",
       "name": "Guarded Hexa",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -597,7 +597,7 @@
     {
       "id": "ng-individual-vidzee",
       "name": "Guarded Vidzee",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -618,7 +618,7 @@
     {
       "id": "ng-individual-vidrock",
       "name": "Guarded Vidrock",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -639,7 +639,7 @@
     {
       "id": "ng-individual-vidfast",
       "name": "Guarded VidFast",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -660,7 +660,7 @@
     {
       "id": "ng-individual-vidcore",
       "name": "Guarded Vidcore",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -680,7 +680,7 @@
     {
       "id": "ng-individual-vaplayer",
       "name": "Guarded VaPlayer",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -700,7 +700,7 @@
     {
       "id": "ng-individual-primesrc",
       "name": "Guarded PrimeSrc",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -721,7 +721,7 @@
     {
       "id": "ng-individual-cinejoy",
       "name": "Guarded Cinejoy",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -742,7 +742,7 @@
     {
       "id": "ng-individual-hdhub",
       "name": "Guarded 4KHDHub",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -764,7 +764,7 @@
     {
       "id": "ng-individual-vegamovies",
       "name": "Guarded VegaMovies",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -786,7 +786,7 @@
     {
       "id": "ng-individual-rogmovies",
       "name": "Guarded RogMovies",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -808,7 +808,7 @@
     {
       "id": "ng-individual-bollyflix",
       "name": "Guarded Bollyflix",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -830,7 +830,7 @@
     {
       "id": "ng-individual-anidb",
       "name": "Guarded AniDB",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -852,7 +852,7 @@
     {
       "id": "ng-individual-just4anime",
       "name": "Guarded Just4Anime",
-      "description": "Least privilege; enable individually. streamline; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. streamline; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -873,7 +873,7 @@
     {
       "id": "ng-individual-1jour1film",
       "name": "Guarded 1jour1film",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -894,7 +894,7 @@
     {
       "id": "ng-individual-anime-ultime",
       "name": "Guarded Anime-Ultime",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -914,7 +914,7 @@
     {
       "id": "ng-individual-anime-sama",
       "name": "Guarded Anime-Sama",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -935,7 +935,7 @@
     {
       "id": "ng-individual-animesultra",
       "name": "Guarded AnimesUltra",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -956,7 +956,7 @@
     {
       "id": "ng-individual-animevostfr",
       "name": "Guarded AnimeVOSTFR",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -977,7 +977,7 @@
     {
       "id": "ng-individual-coflix",
       "name": "Guarded Coflix",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -998,7 +998,7 @@
     {
       "id": "ng-individual-dulourd",
       "name": "Guarded DuLourd",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1018,7 +1018,7 @@
     {
       "id": "ng-individual-flemmix",
       "name": "Guarded Flemmix",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1039,7 +1039,7 @@
     {
       "id": "ng-individual-fluneo",
       "name": "Guarded Fluneo",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1060,7 +1060,7 @@
     {
       "id": "ng-individual-voiranime-homes",
       "name": "Guarded VoirAnime.homes",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1081,7 +1081,7 @@
     {
       "id": "ng-individual-frenchstream",
       "name": "Guarded Frenchstream",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1103,7 +1103,7 @@
     {
       "id": "ng-individual-movix",
       "name": "Guarded Movix",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1125,7 +1125,7 @@
     {
       "id": "ng-individual-sekai",
       "name": "Guarded Sekai",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1146,7 +1146,7 @@
     {
       "id": "ng-individual-voiranime-be",
       "name": "Guarded VoiranimeBE",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1169,7 +1169,7 @@
     {
       "id": "ng-individual-jetanimes",
       "name": "Guarded Jetanimes",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1192,7 +1192,7 @@
     {
       "id": "ng-individual-senanimes",
       "name": "Guarded SenAnimes",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1215,7 +1215,7 @@
     {
       "id": "ng-individual-animesite",
       "name": "Guarded AnimeSite",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1238,7 +1238,7 @@
     {
       "id": "ng-individual-vostfree",
       "name": "Guarded Vostfree",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1259,7 +1259,7 @@
     {
       "id": "ng-individual-nakios",
       "name": "Guarded Nakios",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1280,7 +1280,7 @@
     {
       "id": "ng-individual-wookafr",
       "name": "Guarded Wookafr",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1301,7 +1301,7 @@
     {
       "id": "ng-individual-streamzo",
       "name": "Guarded StreamZo",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1321,7 +1321,7 @@
     {
       "id": "ng-individual-waveanime",
       "name": "Guarded WaveAnime",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1341,7 +1341,7 @@
     {
       "id": "ng-individual-neko-sama",
       "name": "Guarded Neko-Sama",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1362,7 +1362,7 @@
     {
       "id": "ng-individual-franime",
       "name": "Guarded Franime",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1383,7 +1383,7 @@
     {
       "id": "ng-individual-voirdrama",
       "name": "Guarded Voirdrama",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1404,7 +1404,7 @@
     {
       "id": "ng-individual-aniverse",
       "name": "Guarded Aniverse",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1425,7 +1425,7 @@
     {
       "id": "ng-individual-animevost-fr",
       "name": "Guarded AnimeVOST.fr",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1445,7 +1445,7 @@
     {
       "id": "ng-individual-webflix",
       "name": "Guarded Webflix",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1466,7 +1466,7 @@
     {
       "id": "ng-individual-flixvision",
       "name": "Guarded FlixVision",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1486,7 +1486,7 @@
     {
       "id": "ng-individual-dessinanime",
       "name": "Guarded DessinAnime",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1507,7 +1507,7 @@
     {
       "id": "ng-individual-toonanime",
       "name": "Guarded ToonAnime",
-      "description": "Least privilege; enable individually. gowaru; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1528,7 +1528,7 @@
     {
       "id": "ng-individual-dahmermovies-tv",
       "name": "Guarded Dahmermovies-TV",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1548,7 +1548,7 @@
     {
       "id": "ng-individual-reanime",
       "name": "Guarded Reanime",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1571,7 +1571,7 @@
     {
       "id": "ng-individual-animeworld",
       "name": "Guarded AnimeWorld",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1594,7 +1594,7 @@
     {
       "id": "ng-individual-animesalt",
       "name": "Guarded AnimeSalt",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1617,7 +1617,7 @@
     {
       "id": "ng-individual-anizen",
       "name": "Guarded AniZen",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1639,7 +1639,7 @@
     {
       "id": "ng-individual-anikage",
       "name": "Guarded AniKage",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1660,7 +1660,7 @@
     {
       "id": "ng-individual-toonstream",
       "name": "Guarded ToonStream",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1683,7 +1683,7 @@
     {
       "id": "ng-individual-gokuhd",
       "name": "Guarded GokuHD",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1706,7 +1706,7 @@
     {
       "id": "ng-individual-animesky",
       "name": "Guarded AnimeSky",
-      "description": "Least privilege; enable individually. cb; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1732,7 +1732,7 @@
     {
       "id": "ng-individual-xdmovies",
       "name": "Guarded XDMovies",
-      "description": "Least privilege; enable individually. phisherfork; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. phisherfork; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1753,7 +1753,7 @@
     {
       "id": "ng-individual-asyaanimeleri",
       "name": "Guarded CVN-AsyaAnimeleri",
-      "description": "Least privilege; enable individually. onrc; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. onrc; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1775,7 +1775,7 @@
     {
       "id": "ng-individual-hdfilmcehennemi",
       "name": "Guarded CVN-HDFilmCehennemi",
-      "description": "Least privilege; enable individually. onrc; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. onrc; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1797,7 +1797,7 @@
     {
       "id": "ng-individual-webdramaturkey",
       "name": "Guarded CVN-WebDramaTurkey",
-      "description": "Least privilege; enable individually. onrc; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. onrc; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1819,7 +1819,7 @@
     {
       "id": "ng-individual-airflix",
       "name": "Guarded Airflix",
-      "description": "Least privilege; enable individually. ray; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. ray; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1839,7 +1839,7 @@
     {
       "id": "ng-individual-anineko",
       "name": "Guarded AniNeko",
-      "description": "Least privilege; enable individually. ray; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. ray; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1860,7 +1860,7 @@
     {
       "id": "ng-individual-embed69",
       "name": "Guarded Embed69",
-      "description": "Least privilege; enable individually. ray; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. ray; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1882,7 +1882,7 @@
     {
       "id": "ng-individual-filmmodu",
       "name": "Guarded FilmModu",
-      "description": "Least privilege; enable individually. ray; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. ray; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -1903,7 +1903,7 @@
     {
       "id": "ng-individual-tokyoinsider",
       "name": "Guarded TokyoInsider",
-      "description": "Least privilege; enable individually. ray; synthetic requests observed",
+      "description": "Least privilege; enable individually; media-https playback output. ray; synthetic requests observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [

@@ -13,6 +13,12 @@
         "4khdhub.click",
         "4khdhub.lol",
         "api.themoviedb.org",
+        "gamerxyt.com",
+        "greenmotors.cc",
+        "greenmotors.club",
+        "hubcloud.cx",
+        "hubcloud.mov",
+        "hubdrive.blog",
         "raw.githubusercontent.com"
       ],
       "configPaths": [
@@ -21,7 +27,13 @@
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHostSuffixes": [
+        "workers.dev"
+      ],
+      "limits": {
+        "perSource": 32
+      }
     },
     "source": "upstream/nuvio-providers-main/providers/4khdhub.js",
     "upstream": "https://github.com/yoruix/nuvio-providers",
@@ -234,7 +246,10 @@
       "postHosts": [],
       "deniedHosts": [],
       "priority": 2,
-      "disabled": false
+      "disabled": false,
+      "limits": {
+        "maxResponse": 6291456
+      }
     },
     "source": "upstream/nuvio-providers-main/providers/streamflix.js",
     "upstream": "https://github.com/yoruix/nuvio-providers",
@@ -1018,7 +1033,10 @@
       ],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHosts": [
+        "kurage.live"
+      ]
     },
     "source": "upstream/nuvio-providers-main/providers/kurage.js",
     "upstream": "https://github.com/yoruix/nuvio-providers",
@@ -1375,12 +1393,20 @@
         "tv"
       ],
       "hosts": [
+        "4khdhub.lol",
         "api.gofile.io",
         "api.themoviedb.org",
+        "gamerxyt.com",
+        "greenmotors.cc",
+        "greenmotors.club",
+        "hubcloud.cx",
+        "hubcloud.mov",
+        "hubdrive.blog",
         "opensubtitles.stremio.homes",
         "raw.githubusercontent.com",
         "sub.wyzie.io",
-        "subsense.nepiraw.com"
+        "subsense.nepiraw.com",
+        "www.greenmotors.club"
       ],
       "configPaths": [
         "/SaurabhKaperwan/Utils/refs/heads/main/urls.json"
@@ -1388,7 +1414,21 @@
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHosts": [
+        "pixeldrain.dev"
+      ],
+      "playbackHostSuffixes": [
+        "r2.cloudflarestorage.com",
+        "workers.dev"
+      ],
+      "hostSuffixes": [
+        "r2.cloudflarestorage.com",
+        "workers.dev"
+      ],
+      "limits": {
+        "perSource": 48
+      }
     },
     "source": "upstream/Streamline-main/providers/hdhub.js",
     "upstream": "https://github.com/itsmeadarsh2008/Streamline",
@@ -1624,6 +1664,7 @@
       ],
       "hosts": [
         "1jour1film1226.cfd",
+        "1jour1film1226b.shop",
         "2captcha.com",
         "api.capsolver.com",
         "api.themoviedb.org",
@@ -1655,7 +1696,10 @@
       ],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "limits": {
+        "perSource": 48
+      }
     },
     "source": "upstream/gowaru-nuvio-providers-main/providers/1jour1film.js",
     "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
@@ -1745,6 +1789,7 @@
       ],
       "hosts": [
         "2captcha.com",
+        "animes-sama.fr",
         "api.capsolver.com",
         "api.themoviedb.org",
         "fsvid.lol",
@@ -1868,6 +1913,7 @@
       ],
       "hosts": [
         "2captcha.com",
+        "ansembed.net",
         "api.capsolver.com",
         "api.themoviedb.org",
         "fsvid.lol",
@@ -2051,11 +2097,13 @@
         "tv"
       ],
       "hosts": [
+        "1.multiup.us",
         "2captcha.com",
         "api.capsolver.com",
         "api.themoviedb.org",
         "coflix.gold",
         "coflix.wiki",
+        "flixeo.xyz",
         "fsvid.lol",
         "github.com",
         "graphql.anilist.co",
@@ -2071,6 +2119,11 @@
         "sendvid.com",
         "streamtape.com",
         "up4fun.top",
+        "uqload.bz",
+        "uqload.co",
+        "uqload.cx",
+        "uqload.to",
+        "uqload.vc",
         "video.sibnet.ru",
         "vidmoly.biz",
         "vidoza.net",
@@ -2113,11 +2166,13 @@
         "tv"
       ],
       "hosts": [
+        "1.multiup.us",
         "2captcha.com",
         "api.capsolver.com",
         "api.themoviedb.org",
         "coflix.gold",
         "coflix.wiki",
+        "flixeo.xyz",
         "french-anime.com",
         "fsvid.lol",
         "github.com",
@@ -2134,6 +2189,11 @@
         "sendvid.com",
         "streamtape.com",
         "up4fun.top",
+        "uqload.bz",
+        "uqload.co",
+        "uqload.cx",
+        "uqload.to",
+        "uqload.vc",
         "video.sibnet.ru",
         "vidmoly.biz",
         "vidoza.net",
@@ -2238,6 +2298,7 @@
       ],
       "hosts": [
         "2captcha.com",
+        "allisonargueworker.com",
         "api.capsolver.com",
         "api.themoviedb.org",
         "arm.haglund.dev",
@@ -2249,6 +2310,8 @@
         "lecteur2.xtremestream.xyz",
         "lecteurvideo.com",
         "lodash.com",
+        "lplaygo.com",
+        "luplaylu.com",
         "my.mail.ru",
         "npms.io",
         "ok.ru",
@@ -2261,8 +2324,10 @@
         "video.sibnet.ru",
         "vidmoly.biz",
         "vidoza.net",
+        "vidsrc.sh",
         "vidzy.live",
         "vk.com",
+        "voe.sx",
         "wookafr.center",
         "www.myvi.ru",
         "younetu.org"
@@ -2557,14 +2622,19 @@
       "hosts": [
         "2captcha.com",
         "api.capsolver.com",
+        "api.moviez.ac",
         "api.movix.fun",
         "api.movix.miami",
         "api.themoviedb.org",
+        "doply.net",
         "fsvid.lol",
         "github.com",
+        "hanerix.com",
         "lecteur2.xtremestream.xyz",
         "lecteurvideo.com",
         "lodash.com",
+        "lplaygo.com",
+        "morencius.com",
         "movix.fun",
         "my.mail.ru",
         "npms.io",
@@ -2573,13 +2643,26 @@
         "playmogo.com",
         "sendvid.com",
         "streamtape.com",
+        "trakx.lol",
         "up4fun.top",
+        "uqload.bz",
+        "uqload.co",
+        "uqload.cx",
+        "uqload.to",
+        "uqload.vc",
+        "vidara.to",
         "video.sibnet.ru",
         "vidmoly.biz",
+        "vidmoly.is",
+        "vidmoly.net",
+        "vidmoly.ru",
+        "vidmoly.to",
         "vidoza.net",
         "vidzy.live",
         "vk.com",
+        "voe.sx",
         "wookafr.center",
+        "www.fembed.com",
         "www.myvi.ru",
         "younetu.org"
       ],
@@ -2587,7 +2670,10 @@
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "limits": {
+        "perSource": 32
+      }
     },
     "source": "upstream/gowaru-nuvio-providers-main/providers/movix.js",
     "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
@@ -2616,8 +2702,10 @@
       ],
       "hosts": [
         "2captcha.com",
+        "ansembed.net",
         "api.capsolver.com",
         "api.themoviedb.org",
+        "caseyseemavoid.com",
         "fsvid.lol",
         "github.com",
         "graphql.anilist.co",
@@ -2625,6 +2713,7 @@
         "lecteur2.xtremestream.xyz",
         "lecteurvideo.com",
         "lodash.com",
+        "loritrainingstate.com",
         "my.mail.ru",
         "npms.io",
         "ok.ru",
@@ -2677,7 +2766,9 @@
         "tv"
       ],
       "hosts": [
+        "23.mugiwara.one",
         "2captcha.com",
+        "4.mugiwara.one",
         "api.capsolver.com",
         "api.themoviedb.org",
         "arm.haglund.dev",
@@ -2805,6 +2896,8 @@
       ],
       "hosts": [
         "2captcha.com",
+        "anisama.fr",
+        "ansembed.net",
         "api.capsolver.com",
         "api.themoviedb.org",
         "fsvid.lol",
@@ -3104,6 +3197,7 @@
       ],
       "hosts": [
         "2captcha.com",
+        "ansembed.net",
         "api.capsolver.com",
         "api.themoviedb.org",
         "arm.haglund.dev",
@@ -3193,7 +3287,12 @@
         "sendvid.com",
         "streamtape.com",
         "up4fun.top",
+        "uqload.bz",
+        "uqload.co",
+        "uqload.cx",
         "uqload.is",
+        "uqload.to",
+        "uqload.vc",
         "v3-cinemeta.strem.io",
         "video.sibnet.ru",
         "vidmoly.biz",
@@ -3240,12 +3339,15 @@
         "tv"
       ],
       "hosts": [
+        "1.multiup.us",
         "2captcha.com",
         "api.capsolver.com",
         "api.themoviedb.org",
+        "flixeo.xyz",
         "fsvid.lol",
         "github.com",
         "graphql.anilist.co",
+        "kakaflix.lol",
         "kitsu.io",
         "lecteur2.xtremestream.xyz",
         "lecteurvideo.com",
@@ -3259,6 +3361,9 @@
         "sendvid.com",
         "streamtape.com",
         "up4fun.top",
+        "uqload.co",
+        "uqload.cx",
+        "uqload.vc",
         "video.sibnet.ru",
         "vidmoly.biz",
         "vidoza.net",
@@ -3406,6 +3511,7 @@
       ],
       "hosts": [
         "2captcha.com",
+        "ansembed.net",
         "api.capsolver.com",
         "api.themoviedb.org",
         "fsvid.lol",
@@ -3528,6 +3634,10 @@
         "up4fun.top",
         "video.sibnet.ru",
         "vidmoly.biz",
+        "vidmoly.is",
+        "vidmoly.net",
+        "vidmoly.ru",
+        "vidmoly.to",
         "vidoza.net",
         "vidzy.live",
         "vk.com",
@@ -3541,7 +3651,10 @@
       ],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "limits": {
+        "perSource": 32
+      }
     },
     "source": "upstream/gowaru-nuvio-providers-main/providers/neko-sama.js",
     "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
@@ -3569,9 +3682,11 @@
       ],
       "hosts": [
         "2captcha.com",
+        "ansembed.net",
         "api.capsolver.com",
         "api.franime.fr",
         "api.themoviedb.org",
+        "bysedikamoum.com",
         "franime.fr",
         "fsvid.lol",
         "github.com",
@@ -3589,8 +3704,14 @@
         "sendvid.com",
         "streamtape.com",
         "up4fun.top",
+        "uqload.bz",
+        "uqload.co",
+        "uqload.cx",
+        "uqload.to",
+        "uqload.vc",
         "video.sibnet.ru",
         "vidmoly.biz",
+        "vidmoly.to",
         "vidoza.net",
         "vidzy.live",
         "vk.com",
@@ -3712,6 +3833,10 @@
         "up4fun.top",
         "video.sibnet.ru",
         "vidmoly.biz",
+        "vidmoly.is",
+        "vidmoly.net",
+        "vidmoly.ru",
+        "vidmoly.to",
         "vidoza.net",
         "vidzy.live",
         "vk.com",
@@ -3941,13 +4066,19 @@
       "hosts": [
         "api.wecollege.net",
         "db.wecollege.net",
+        "free.finepulfe.xyz",
+        "moon.goldenkite.top",
+        "sun2.warmsquare.top",
         "www.vidy.st"
       ],
       "configPaths": [],
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHosts": [
+        "moon.goldenkite.top"
+      ]
     },
     "source": "upstream/gowaru-nuvio-providers-main/providers/flixvision.js",
     "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
@@ -4110,7 +4241,10 @@
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "hostSuffixes": [
+        "workers.dev"
+      ]
     },
     "source": "upstream/cb-providers-main/providers/dahmermovies-4k.js",
     "upstream": "https://github.com/SA7ANI/cb-providers",
@@ -4140,6 +4274,7 @@
       "hosts": [
         "api.tmdb.org",
         "arm.haglund.dev",
+        "fetch8.flixcloud.cc",
         "flixcloud.cc",
         "graphql.anilist.co",
         "reanime.cz",
@@ -4153,7 +4288,10 @@
       ],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHosts": [
+        "fetch8.flixcloud.cc"
+      ]
     },
     "source": "upstream/cb-providers-main/providers/reanime.js",
     "upstream": "https://github.com/SA7ANI/cb-providers",
@@ -4239,7 +4377,10 @@
       ],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHostSuffixes": [
+        "sssrr.org"
+      ]
     },
     "source": "upstream/cb-providers-main/providers/animesalt.js",
     "upstream": "https://github.com/SA7ANI/cb-providers",
@@ -4270,7 +4411,9 @@
       "hosts": [
         "anikoto.net",
         "anizen-api.vgdz6n57j7.workers.dev",
-        "api.tmdb.org"
+        "api.tmdb.org",
+        "megaplay.buzz",
+        "vidtube.site"
       ],
       "configPaths": [],
       "postHosts": [],
@@ -4313,7 +4456,10 @@
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHosts": [
+        "og.bakayaro.live"
+      ]
     },
     "source": "upstream/cb-providers-main/providers/anikage.js",
     "upstream": "https://github.com/SA7ANI/cb-providers",
@@ -4344,6 +4490,7 @@
         "api.tmdb.org",
         "cdn.jsdelivr.net",
         "enc-dec.app",
+        "nuvorel.top",
         "playhydrax.com",
         "ravok.buzz",
         "rubystm.com",
@@ -4358,7 +4505,10 @@
       ],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHostSuffixes": [
+        "sssrr.org"
+      ]
     },
     "source": "upstream/cb-providers-main/providers/toonstream.js",
     "upstream": "https://github.com/SA7ANI/cb-providers",
@@ -4425,6 +4575,7 @@
       "hosts": [
         "anikoto.net",
         "api.tmdb.org",
+        "megaplay.buzz",
         "v3-cinemeta.strem.io"
       ],
       "configPaths": [],
@@ -4460,14 +4611,19 @@
       "hosts": [
         "api.tmdb.org",
         "cdn.jsdelivr.net",
+        "fastdl.beer",
         "gokuhd.my",
+        "nexdrive.beer",
         "pixeldrain.com"
       ],
       "configPaths": [],
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHosts": [
+        "video-downloads.googleusercontent.com"
+      ]
     },
     "source": "upstream/cb-providers-main/providers/gokuhd.js",
     "upstream": "https://github.com/SA7ANI/cb-providers",
@@ -4533,6 +4689,7 @@
         "tv"
       ],
       "hosts": [
+        "abyssplayer.com",
         "animesky.app",
         "api.tmdb.org",
         "enc-dec.app",
@@ -4547,7 +4704,10 @@
       ],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHostSuffixes": [
+        "sssrr.org"
+      ]
     },
     "source": "upstream/cb-providers-main/providers/animesky.js",
     "upstream": "https://github.com/SA7ANI/cb-providers",
@@ -4722,14 +4882,27 @@
       ],
       "hosts": [
         "api.themoviedb.org",
+        "asyaanim.upns.one",
         "asyaanimeleri.top",
-        "drive.usercontent.google.com"
+        "drive.google.com",
+        "drive.usercontent.google.com",
+        "geo.dailymotion.com",
+        "player.abyssplayer.com",
+        "rumble.com",
+        "vidmoly.biz",
+        "vkvideo.ru"
       ],
       "configPaths": [],
       "postHosts": [],
       "deniedHosts": [],
       "priority": 10,
-      "disabled": false
+      "disabled": false,
+      "playbackHosts": [
+        "drive.usercontent.google.com"
+      ],
+      "limits": {
+        "perSource": 32
+      }
     },
     "source": "upstream/onrc-providers-main/providers/asyaanimeleri.js",
     "upstream": "https://github.com/onrcvndev/nuvio-providers",
@@ -5060,6 +5233,2717 @@
     "languages": [
       "en",
       "ja"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "kurdsubtitle",
+      "name": "Kurdsubtitle",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.kurdsubtitle.net",
+        "api.themoviedb.org",
+        "kurdsubtitle.net",
+        "main.vstreamer.store",
+        "server.vstreamer.store",
+        "streamer.vstreamer.store"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/kurdsubtitle.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "134a47559d3e5b1ba53124791f8bc30075fc230588ad6f41dbdd6babe88f4685",
+    "patchedSha256": "134a47559d3e5b1ba53124791f8bc30075fc230588ad6f41dbdd6babe88f4685",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "awenafilm",
+      "name": "Awenafilm",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "awenafilm.com",
+        "cdn.video.krd"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/awenafilm.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "712a6c7de881ed76d4f1842db2546f0f2adea8c4564b90d2ab7dc8f6d7f14ee8",
+    "patchedSha256": "712a6c7de881ed76d4f1842db2546f0f2adea8c4564b90d2ab7dc8f6d7f14ee8",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "shafilm",
+      "name": "ShaFilm",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "shafilm.vip"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/shafilm.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "e764a46ff9689fc92ec354f84a787548a54260e941e2b492d7ff90c8d967484b",
+    "patchedSha256": "e764a46ff9689fc92ec354f84a787548a54260e941e2b492d7ff90c8d967484b",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "arabictoons",
+      "name": "ArabicToons",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "www.arabic-toons.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/arabictoons.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "0741b33eab1192aa9872680acf0e2ddf3a6a9f90fc1086fa35a16aba02ad7d61",
+    "patchedSha256": "0741b33eab1192aa9872680acf0e2ddf3a6a9f90fc1086fa35a16aba02ad7d61",
+    "formats": [
+      "mp4"
+    ],
+    "languages": [
+      "ar"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "cartoony",
+      "name": "Cartoony",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "carateen.tv",
+        "cartoony.net"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/cartoony.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "79fe7314b2f6d97df2857968847098ef03a2cb71e096cb5d03db370ba8bb23c4",
+    "patchedSha256": "79fe7314b2f6d97df2857968847098ef03a2cb71e096cb5d03db370ba8bb23c4",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "ar"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "carateen",
+      "name": "Carateen",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "carateen.tv"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/carateen.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "a54dffcd6127f34223e21a8474e07c0c6a7384949c3a4492d6dd142a3be5f6d0",
+    "patchedSha256": "a54dffcd6127f34223e21a8474e07c0c6a7384949c3a4492d6dd142a3be5f6d0",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "ar"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "wecima",
+      "name": "وى سيما | WeCima",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "wecima.cc",
+        "wecima.cx",
+        "wecima.live",
+        "wecima.show",
+        "wecima.video"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/wecima.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "11e17ec0b74cbcfdf8b6ff9badb53bd28e9d4dce5c105074b6d08245ae9a2c64",
+    "patchedSha256": "11e17ec0b74cbcfdf8b6ff9badb53bd28e9d4dce5c105074b6d08245ae9a2c64",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ar",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "kurdcinama",
+      "name": "کوردسینەما | KurdCinema",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "filelions.to",
+        "kurdcinama.com",
+        "obeywish.com",
+        "sendvid.com",
+        "vidmoly.org",
+        "voe.sx"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/kurdcinama.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "e1fd1ab9651fdfb05dc4bd1234f1c68c7f91b6f4d90a0fb3ee287878da51d45c",
+    "patchedSha256": "e1fd1ab9651fdfb05dc4bd1234f1c68c7f91b6f4d90a0fb3ee287878da51d45c",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "beenar",
+      "name": "بەنار | Beenar",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "beenar.net",
+        "drive.google.com",
+        "filelions.to",
+        "hlswish.com",
+        "mixdrop.to",
+        "obeywish.com",
+        "playerwish.com",
+        "sendvid.com",
+        "streamwish.to",
+        "strwish.com",
+        "swdyu.com",
+        "vidmoly.net",
+        "voe.sx"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/beenar.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "94780361b4523d6640c92253947e5aa4d418604439042c25e732600c3ba1c8a1",
+    "patchedSha256": "94780361b4523d6640c92253947e5aa4d418604439042c25e732600c3ba1c8a1",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+    "spec": {
+      "id": "doblaj",
+      "name": "دۆبلاژ | Doblaj",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "filelions.to",
+        "filemoon.to",
+        "hlswish.com",
+        "obeywish.com",
+        "ok.ru",
+        "playerwish.com",
+        "sendvid.com",
+        "streamtape.com",
+        "streamwish.to",
+        "strwish.com",
+        "swdyu.com",
+        "uqload.io",
+        "vidhidepre.com",
+        "vidhidevip.com",
+        "vkvideo.ru",
+        "www.kurd-movie.com",
+        "www.ok.ru",
+        "yourupload.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/doblaj.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "6dc91d5377d616110be8a8cef4b86b2c5ffcde78d7883ccb0a71d2af5efa3a62",
+    "patchedSha256": "6dc91d5377d616110be8a8cef4b86b2c5ffcde78d7883ccb0a71d2af5efa3a62",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "anipm",
+      "name": "AniPM",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "ani.pm",
+        "api.themoviedb.org",
+        "embed.settlar.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/anipm.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "c1c2c865c262256f3fd640933dfd7d3ebb8e6b33ad89cef88ded15d5cd4f92d0",
+    "patchedSha256": "c1c2c865c262256f3fd640933dfd7d3ebb8e6b33ad89cef88ded15d5cd4f92d0",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "ja",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "krdwatch",
+      "name": "KRD Watch",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "krd.watch"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/krdwatch.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "7ae8d92ec682a7c641a04a3171db17038848a30ae8117497d1575b7771823753",
+    "patchedSha256": "7ae8d92ec682a7c641a04a3171db17038848a30ae8117497d1575b7771823753",
+    "formats": [
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "chichicinema",
+      "name": "ChiChi Cinema",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.chichicinema.vip",
+        "api.themoviedb.org",
+        "web.chichicinema.vip"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/chichicinema.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "f89c497cae76f9eaf8c48dfd13d021ea08e5b19e832c95faaa4b275a72da0815",
+    "patchedSha256": "f89c497cae76f9eaf8c48dfd13d021ea08e5b19e832c95faaa4b275a72da0815",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "ku"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "kurdfilm",
+      "name": "کوردفیلم | KurdFilm",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "app.kurdfilm.krd",
+        "cornclick.com",
+        "kurdfilm.krd"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/kurdfilm.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "a1bf7af1f92c563dd717e6d6191395a7d30ca5438de22cd24684db62ab3dbe9c",
+    "patchedSha256": "a1bf7af1f92c563dd717e6d6191395a7d30ca5438de22cd24684db62ab3dbe9c",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "lala",
+      "name": " chya tv  |  ",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "bebokurd.github.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/lala.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "6dbdbbe52cd603626f84764b8f684141c7e35731d76683c35158a8c63b8ec37c",
+    "patchedSha256": "6dbdbbe52cd603626f84764b8f684141c7e35731d76683c35158a8c63b8ec37c",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "ku",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+    "spec": {
+      "id": "trybox",
+      "name": "TryBox",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "cinemaos.tech",
+        "mapple.rip",
+        "play.xpass.top",
+        "player.videasy.net",
+        "player.vidzee.wtf",
+        "trybox.app",
+        "vidbolt.xyz",
+        "vidfast.pro",
+        "vidlink.pro",
+        "vidnest.fun",
+        "vidrock.to",
+        "vidsrc.party",
+        "vidsrc.su",
+        "vsembed.ru",
+        "www.2embed.stream"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/trybox.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "4d36c0eac084696aa9b3bf75f396b52a95b2e18850ebb702438e4ef06c27a933",
+    "patchedSha256": "4d36c0eac084696aa9b3bf75f396b52a95b2e18850ebb702438e4ef06c27a933",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+    "spec": {
+      "id": "yapgrid",
+      "name": "YapGrid",
+      "repo": "bebokurd",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "embedwave.cc",
+        "yapgrid.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/bebokurd-nuvio-plugins-main/providers/yapgrid.js",
+    "upstream": "https://github.com/bebokurd/nuvio-plugins",
+    "commit": "5a2f8a1c0b9b890ef00dba548cee4335a99baa2c",
+    "license": "GPL-3.0",
+    "sha256": "160ccdea4c873380697b926db191f1131a1f2aa75c264d39d879b2d8edc7c38d",
+    "patchedSha256": "160ccdea4c873380697b926db191f1131a1f2aa75c264d39d879b2d8edc7c38d",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizipal",
+      "name": "Dizipal",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizipal.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "73f6e678cfb232c2bb292940eb45501ad997147693eba6be6fdd5086ea27d5fa",
+    "patchedSha256": "75f7587e38dacd82d5b172698bc02419c89ae03156acba75ad7d44d8ba105400",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizipal-alternatif",
+      "name": "Dizipal Alternatif",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "dizipal1.rest",
+        "feross.org",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "npms.io",
+        "openjsf.org",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizipal-alternatif.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "3952f3501427a9db4df539c89faa5d33a32024233c5eee0bad7a3bb6bd807a68",
+    "patchedSha256": "59717fa2765ab6436690f02ce7457e14a2903a722bfda920c5cef7135886e25e",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizipalhub",
+      "name": "DiziPalHub",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "ddizipal.biz",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizipalhub.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "f56de603c503ebe4f115d5ef6cd9282ea4f0d31b5673006970f7b83e86d29bce",
+    "patchedSha256": "f88f7f7aac6df1df9783bd9eaafe1c8c4a928982ca11eb173d8a5a8296c8efd5",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "filmmakinesi",
+      "name": "FilmMakinesi",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "filmmakinesi.to",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/filmmakinesi.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "d745a02cc8b246b18196a511e210327779f6545fca1c1547b9051bef5de19e20",
+    "patchedSha256": "442edb2152954a4ce036fe28885b4629ce1ae526b762c1ce457173ca52bda135",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizilla",
+      "name": "Dizilla",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizilla.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "9283e027eeeb0227211d2e50ed77116f5c28e9cc6ba911814d42286d21960a1f",
+    "patchedSha256": "e4abfece3119f0c6c9a839d654dac04f9886546ef7122be3b3cf9d8d4f613da5",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "webteizle",
+      "name": "WebteIzle",
+      "repo": "onrctr",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "webteizle.info",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/webteizle.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "247dd7ef326ba006be7a052fa7854b015fecd8deab372f1f26d8708361888566",
+    "patchedSha256": "e170052e9ba15f2d2f36820797e8dabfc2283a3ded91f63e18fc3a0af4125612",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizisol",
+      "name": "Dizisol",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizisol.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "b8fe33d55487ea805c1d7130627dd57fbd1a120d0b4bbf1214150bd44ac3f654",
+    "patchedSha256": "d282ccddb58c039a8696aab4321c460dec7f490716016177e199553e71bf2542",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "ddizi",
+      "name": "DDizi",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/ddizi.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "c486892496140e08b2fe57c1a7b93697045f07a24283f964f7d2dabf26aee74b",
+    "patchedSha256": "0016baeffedfb03002be39e82ff4a635e644c6013b5c1ff7919fedfce89ac180",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "diziyou",
+      "name": "DiziYou",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com",
+        "www.diziyou.love"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/diziyou.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "09975503b1fbadf6126fc66d81a30631ae6c3b2ecd643311bad0684e54eedd3c",
+    "patchedSha256": "fecd9813e8ed4f028be0a9361d82d789b9b1cd9da5899cd1d381d57242bbb8c5",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizibol",
+      "name": "DiziBol",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "dizibol.org",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizibol.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "121abccb0b7608b38af90c392f143df0819b2de528050face560f12db46031aa",
+    "patchedSha256": "3b994540e7a0adf66894cd73063a992e28e236e89c89cac9d9bf65edf56dc879",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizigom",
+      "name": "Dizigom",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizigom2.biz",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizigom.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "c475b02d63de704b8f736580fabcb1fe268b5537c5d642db0b33adf83cd45e9e",
+    "patchedSha256": "5aa11623453212bd3a61686860a5f0f2d9217b3d3e8f8a1c20cbfdfcf7403377",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizipod",
+      "name": "Dizipod",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizipod.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizipod.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "9242c25f3a0969e60bb8fe88f7aed379b9a1266b8e8e88fb62b0e9892b5cb697",
+    "patchedSha256": "84892985bd9ef0de9808e756ee63c1e99c6ff5133829528dcb7cf24f7e44f8ca",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "trdiziizle",
+      "name": "TrDiziİzle",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com",
+        "www.trdiziizle.tv"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/trdiziizle.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "e802a4357acb10f95b999fcf49a7608a5e40f9cd56bb83f7dbfeb55d8c931f98",
+    "patchedSha256": "049a9a84fd10224acf10626555f4bb96ebdbc7f5dfd3464fbd2954448a50670a",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "dizikorea",
+      "name": "DiziKorea",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizikorea3.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/dizikorea.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "88681e71b92428518c189c049ced8d6002b1894121d75c884efa75991e9c769c",
+    "patchedSha256": "750f0a18e425cbbf545e4547a1840fdbf6f6f9b072d971ab094a137156186825",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "diziasia",
+      "name": "DiziAsia",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziasia.com",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/diziasia.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "12a39fadb244c642e6f9383f6894ff6bef56fe1f0e61bbcf950c17ac046cbb58",
+    "patchedSha256": "8bccd4e9cf4ac5535cb47770b77a58dc6a0c4bc7fb48d1e3bcdbd9d9178c0bdb",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "asyawatch",
+      "name": "AsyaWatch",
+      "repo": "onrctr",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "asyawatch.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "schema.org",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/asyawatch.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "1872152383d9e5d759132e8041f4a2b26ab37a03c5389157f82d3724e4e6d5da",
+    "patchedSha256": "3cf15b4cc2823f386873d717567290dd1e6b738d0ad03a6852bee8ab6535c51c",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "animexe",
+      "name": "Animexe",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "animexe.com",
+        "anizium.co",
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/animexe.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "31bd39b7e7515e4531b5047c8a6cea4907511cda0327c3968886c0537ecc50ee",
+    "patchedSha256": "1d9d8b47ce840a325ffa30ac9f3763986907d5253a78bd02e08aec1f09e317ba",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "anizm",
+      "name": "Anizm",
+      "repo": "onrctr",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "anizm.com.tr",
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/anizm.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "6c848c8a72c66eb8d5b78d58865dcdc5f12ed566d1d574e40c7cad19a7b7fcef",
+    "patchedSha256": "81b218f29d427ecb3abfa17c9f5bcefc119003494b96c9f6eaa4f3614aa9a5c0",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "hdfilmizlebest",
+      "name": "HDFilmizleBest",
+      "repo": "onrctr",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com",
+        "www.hdfilmizle.best"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/hdfilmizlebest.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "6f8fd8910a79a68a1034480e2cc82ff9338e01006639f3db22c5afba7d9b2998",
+    "patchedSha256": "8a30f087b086c90673fa5c40579a35808fc676b33813eca7594f248d99c34996",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "powersinema",
+      "name": "PowerSinema",
+      "repo": "onrctr",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.tvmaze.com",
+        "ddizici.com",
+        "ddizici2.icu",
+        "diziboxizle.com",
+        "dizilla.la",
+        "dizipal1602.com",
+        "dizisol.com",
+        "feross.org",
+        "geo.dailymotion.com",
+        "github.com",
+        "ha.vixolity.com",
+        "kreosus.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "pilavyerplay.top",
+        "player.izlsene.shop",
+        "rumble.com",
+        "v3-cinemeta.strem.io",
+        "vidmody.com",
+        "vidmoly.biz",
+        "vk.com",
+        "www.dailymotion.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrcvndev-nuvio-plugin-tr-main/providers/powersinema.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-plugin-tr",
+    "commit": "3cccc1d570c1d97169fbd90ad4d4e2a01579366d",
+    "license": "GPL-3.0",
+    "sha256": "0fcb9d34c72a269df977e9cf521e36e945232f81e7c19aba9a192447bceaba79",
+    "patchedSha256": "98e3214b4871c2db57ccf4b9a1a4616ad793ee631779fb3504de82db18f0bd55",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "aniworld",
+      "name": "AniWorld",
+      "repo": "chriskey",
+      "types": [
+        "tv",
+        "movie"
+      ],
+      "hosts": [
+        "aniworld.to",
+        "api.themoviedb.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/aniworld.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "f4a304b2a9149bd3fefee28c503c4750a746608b6259b38ab730c0f6fcc8c65d",
+    "patchedSha256": "f4a304b2a9149bd3fefee28c503c4750a746608b6259b38ab730c0f6fcc8c65d",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "animeloads",
+      "name": "AnimeLoads",
+      "repo": "chriskey",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "www.anime-loads.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/animeloads.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "6ac0645c690e09fb4cbca22d0edeaffd4cafc4956d0f958a73464d75c743d186",
+    "patchedSha256": "6ac0645c690e09fb4cbca22d0edeaffd4cafc4956d0f958a73464d75c743d186",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "serienstream",
+      "name": "SerienStream",
+      "repo": "chriskey",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "serienstream.to"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/serienstream.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "518c02c3f9f0609cb80c39ca8b8a71c5e88f47da950606ab725a77f9320e6b50",
+    "patchedSha256": "518c02c3f9f0609cb80c39ca8b8a71c5e88f47da950606ab725a77f9320e6b50",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "animetoast",
+      "name": "AnimeToast",
+      "repo": "chriskey",
+      "types": [
+        "tv",
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "www.animetoast.cc"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/animetoast.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "91486a65a95e6a0096e79a162908c2b76ae8eecaf41be25973985347ad3c9338",
+    "patchedSha256": "91486a65a95e6a0096e79a162908c2b76ae8eecaf41be25973985347ad3c9338",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "animebase",
+      "name": "AnimeBase",
+      "repo": "chriskey",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "anime-base.net",
+        "api.themoviedb.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/animebase.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "31ef32382bb5e43a542eaf3e37c21359e736f71289faece0c7a0e99f5baa88cf",
+    "patchedSha256": "31ef32382bb5e43a542eaf3e37c21359e736f71289faece0c7a0e99f5baa88cf",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "burningseries",
+      "name": "BurningSeries",
+      "repo": "chriskey",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "bs.cine.to"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/burningseries.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "c243e03be2ca3e1f12f39eefc7789a7a5351663d56f9ba207d139bee2aa2dc26",
+    "patchedSha256": "c243e03be2ca3e1f12f39eefc7789a7a5351663d56f9ba207d139bee2aa2dc26",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "moflix",
+      "name": "Moflix",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "moflix-stream.xyz"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/moflix.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "b37659e1b02a4ad5b2ab0688999419138962e1a21e7d6541eaaea40bebd3bdd1",
+    "patchedSha256": "b37659e1b02a4ad5b2ab0688999419138962e1a21e7d6541eaaea40bebd3bdd1",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "kinoger",
+      "name": "KinoGer",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "kinoger.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/kinoger.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "4e783d3cdac5d469c988577472907c73e8260657f71c5e7ec7d25e0735932a77",
+    "patchedSha256": "4e783d3cdac5d469c988577472907c73e8260657f71c5e7ec7d25e0735932a77",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "movie2k",
+      "name": "Movie2k",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "movie2k.ch"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/movie2k.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "cc8e4cb3ab842292f09a12968946f323313f61775760cb3198c01d158f4186ba",
+    "patchedSha256": "cc8e4cb3ab842292f09a12968946f323313f61775760cb3198c01d158f4186ba",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "filmpalast",
+      "name": "FilmPalast",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "filmpalast.to"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/filmpalast.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "d254e1950076b34da0f98a3c950fe70b9903642d7c368e4a3c04dca5eaa011fa",
+    "patchedSha256": "d254e1950076b34da0f98a3c950fe70b9903642d7c368e4a3c04dca5eaa011fa",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "kinoking",
+      "name": "KinoKing",
+      "repo": "chriskey",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "kinoking.cc",
+        "meinecloud.click"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/kinoking.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "a4b2f828f031ac8bc992399cd96fc97ce9afe2d0eb6f2009c0e43d273d745ef3",
+    "patchedSha256": "a4b2f828f031ac8bc992399cd96fc97ce9afe2d0eb6f2009c0e43d273d745ef3",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "flixfilmplus",
+      "name": "FlixFilmPlus",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "www.flixfilmplus.de"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/flixfilmplus.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "3af4e1873860fb110aa85f0ad1082c01732083e397fee8a46e839f9e6e6dc4ca",
+    "patchedSha256": "3af4e1873860fb110aa85f0ad1082c01732083e397fee8a46e839f9e6e6dc4ca",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "filmo",
+      "name": "Filmo",
+      "repo": "chriskey",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "filmo.to"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/filmo.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "5efd286c98a0eb9649e48213c91483d0e2334508f2fc5cf22b9926d7fd4d699e",
+    "patchedSha256": "5efd286c98a0eb9649e48213c91483d0e2334508f2fc5cf22b9926d7fd4d699e",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "aether",
+      "name": "Aether",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "aether.ist",
+        "api.themoviedb.org",
+        "fast.aether.cx",
+        "link.aether.cx",
+        "lul.aether.cx",
+        "meridian.aether.cx",
+        "nebula.aether.cx",
+        "tiki.aether.cx",
+        "vidy.aether.cx"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/aether.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "ec5ef3d06a4fcff7926f88924db08c3ce2b43b854f095792a74e687bfdd84768",
+    "patchedSha256": "ec5ef3d06a4fcff7926f88924db08c3ce2b43b854f095792a74e687bfdd84768",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "megakino",
+      "name": "MegaKino",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "megakino4.to"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/megakino.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "d6d4b3e70e65bc915a287ebcce66b5fa898fa9a3171d5cfcba3abea57404016e",
+    "patchedSha256": "d6d4b3e70e65bc915a287ebcce66b5fa898fa9a3171d5cfcba3abea57404016e",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "streamkiste",
+      "name": "StreamKiste",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "streamkiste.blog"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/streamkiste.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "1bec9ab0549bb7373cf74295e819f45a9a8deabbddf4eb62ec698fcefde86d8f",
+    "patchedSha256": "1bec9ab0549bb7373cf74295e819f45a9a8deabbddf4eb62ec698fcefde86d8f",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "einschalten",
+      "name": "Einschalten",
+      "repo": "chriskey",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "einschalten.in"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/einschaltenin.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "03b3e8dfa8c2d277ce48b2f709a3a52820264a9d26fc626cbd88e4d6f1f5c3ea",
+    "patchedSha256": "03b3e8dfa8c2d277ce48b2f709a3a52820264a9d26fc626cbd88e4d6f1f5c3ea",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "cine",
+      "name": "Cine",
+      "repo": "chriskey",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "cine.to"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/cine.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "e6463a1bfaff504f1332bd02878fca8064bf3b22376f535f09ccfb15a01d131b",
+    "patchedSha256": "e6463a1bfaff504f1332bd02878fca8064bf3b22376f535f09ccfb15a01d131b",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "kkiste",
+      "name": "Kkiste",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "kkiste.eu"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/kkiste.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "80546e6caf1bba0cc1a8051f6a897a8e35735d420541c2f9c692e85b4d46cd5d",
+    "patchedSha256": "80546e6caf1bba0cc1a8051f6a897a8e35735d420541c2f9c692e85b4d46cd5d",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "xcine",
+      "name": "Xcine",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "xcine.ru"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/xcine.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "9fed3a7bbd05d40130d0d0b3a90c0c3641c748762fb17178fb289d1ee4560d9b",
+    "patchedSha256": "9fed3a7bbd05d40130d0d0b3a90c0c3641c748762fb17178fb289d1ee4560d9b",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "getmoviez",
+      "name": "GetMoviez",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "getmoviez.cc"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/getmoviez.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "31725e2e70737e9a70882c60a61bb59e7dc6ace11c2eaabbf3dc5808d8ed4c05",
+    "patchedSha256": "31725e2e70737e9a70882c60a61bb59e7dc6ace11c2eaabbf3dc5808d8ed4c05",
+    "formats": [],
+    "languages": []
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "filmfrei24",
+      "name": "FilmFrei24",
+      "repo": "chriskey",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "filmfrei24.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/filmfrei24.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "af3a64b7cdb8e012d957beb262d8271e7421118f4748467e15f28fe5e44888ba",
+    "patchedSha256": "af3a64b7cdb8e012d957beb262d8271e7421118f4748467e15f28fe5e44888ba",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "flixitv",
+      "name": "FlixiTV",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "flixitv-stream.eu"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/flixitv.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "290c5693d3c78788c520c1e632e44e4a7f3c70415032b8af38aef03a602ad7f6",
+    "patchedSha256": "290c5693d3c78788c520c1e632e44e4a7f3c70415032b8af38aef03a602ad7f6",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "hdfilme",
+      "name": "HDFilme",
+      "repo": "chriskey",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "hdfilme.ceo"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/hdfilme.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "0910423fad6d931a178390b54af074e5ed70134f66be8029ea78e205045e3d65",
+    "patchedSha256": "0910423fad6d931a178390b54af074e5ed70134f66be8029ea78e205045e3d65",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "huhuto",
+      "name": "HuhuTo",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv",
+        "live"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "huhu.to",
+        "mhub.mx"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/huhuto.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "8caf35db2803c2b2a836cd6c6c3e09f1868b13f2b761d915ddd2c76249b50e39",
+    "patchedSha256": "8caf35db2803c2b2a836cd6c6c3e09f1868b13f2b761d915ddd2c76249b50e39",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "iptvorg",
+      "name": "IPTV-Org",
+      "repo": "chriskey",
+      "types": [
+        "live",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "iptv-org.github.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/iptvorg.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "4b1c1e7e4f4ce3306c323d408e306dae6ffb6b9eca12e6196e25968397714848",
+    "patchedSha256": "4b1c1e7e4f4ce3306c323d408e306dae6ffb6b9eca12e6196e25968397714848",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "kellerkino",
+      "name": "KellerKino",
+      "repo": "chriskey",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "www.kellerkino.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/kellerkino.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "8835dcd588c63048db1f438cfe449bf03dd6b7dfa1c3f367f6772ca623d842a0",
+    "patchedSha256": "8835dcd588c63048db1f438cfe449bf03dd6b7dfa1c3f367f6772ca623d842a0",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "netzkino",
+      "name": "Netzkino",
+      "repo": "chriskey",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.netzkino.de.simplecache.net",
+        "api.themoviedb.org",
+        "pmd.netzkino-seite.netzkino.de",
+        "www.netzkino.de"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/netzkino.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "27410054d2c6d832a9163d586fb7e880aea13561338058d6d659cd98c3af4a9f",
+    "patchedSha256": "27410054d2c6d832a9163d586fb7e880aea13561338058d6d659cd98c3af4a9f",
+    "formats": [
+      "mp4"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "plutotv",
+      "name": "PlutoTV",
+      "repo": "chriskey",
+      "types": [
+        "movie",
+        "tv",
+        "live"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "boot.pluto.tv"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Chriskey23-nuvio-german-selected-main/providers/plutotv.js",
+    "upstream": "https://github.com/Chriskey23/nuvio-german-selected",
+    "commit": "d664339f8003b56aca9fafabf5118f1250b155c2",
+    "license": "GPL-3.0",
+    "sha256": "423d2810e3019a65c3fc9543b14040f55bbb665ffbdffb634b7a9eef9a93f2b9",
+    "patchedSha256": "423d2810e3019a65c3fc9543b14040f55bbb665ffbdffb634b7a9eef9a93f2b9",
+    "formats": [
+      "m3u8",
+      "mpd"
+    ],
+    "languages": [
+      "de"
+    ]
+  },
+  {
+    "testStatus": "2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+    "spec": {
+      "id": "flixindia",
+      "name": "FlixIndia",
+      "repo": "mkv9903",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "m.flixindia.xyz"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/mkv9903-NuvioProviders-main/providers/flixindia.js",
+    "upstream": "https://github.com/mkv9903/NuvioProviders",
+    "commit": "ad31f59123ef1cf4ad74757b03f729828342262e",
+    "license": "GPL-3.0",
+    "sha256": "6864d31c2c307d48bb97ea08a9339445759ef2211543fa6a5b7617e10a4361fe",
+    "patchedSha256": "6864d31c2c307d48bb97ea08a9339445759ef2211543fa6a5b7617e10a4361fe",
+    "formats": [
+      "mkv"
+    ],
+    "languages": [
+      "en"
     ]
   }
 ]

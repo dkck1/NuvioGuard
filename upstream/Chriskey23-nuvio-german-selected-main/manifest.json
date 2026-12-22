@@ -1,0 +1,271 @@
+{
+  "name": "Deutsche Film- und Serienanbieter",
+  "version": "1.0.1",
+  "description": "Deutsche Film- und Serienanbieter für Nuvio",
+  "author": "GermanProviders",
+  "icon": "https://raw.githubusercontent.com/Bnyro/GermanProviders/master/icon.png",
+  "scrapers": [
+    {
+      "id": "aniworld",
+      "name": "AniWorld",
+      "supportedTypes": ["tv", "movie"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/aniworld.js",
+      "src": "./providers/aniworld.js"
+    },
+    {
+      "id": "animeloads",
+      "name": "AnimeLoads",
+      "supportedTypes": ["tv"],
+      "version": "1.0.1",
+      "filename": "providers/animeloads.js",
+      "src": "./providers/animeloads.js"
+    },
+    {
+      "id": "serienstream",
+      "name": "SerienStream",
+      "supportedTypes": ["tv"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/serienstream.js",
+      "src": "./providers/serienstream.js"
+    },
+    {
+      "id": "animetoast",
+      "name": "AnimeToast",
+      "supportedTypes": ["tv", "movie"],
+      "version": "1.0.3",
+      "filename": "providers/animetoast.js",
+      "src": "./providers/animetoast.js"
+    },
+    {
+      "id": "animebase",
+      "name": "AnimeBase",
+      "supportedTypes": ["tv"],
+      "version": "1.0.1",
+      "filename": "providers/animebase.js",
+      "src": "./providers/animebase.js"
+    },
+    {
+      "id": "burningseries",
+      "name": "BurningSeries",
+      "supportedTypes": ["tv"],
+      "version": "1.0.2",
+      "filename": "providers/burningseries.js",
+      "src": "./providers/burningseries.js"
+    },
+    {
+      "id": "moflix",
+      "name": "Moflix",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.6",
+      "filename": "providers/moflix.js",
+      "src": "./providers/moflix.js"
+    },
+    {
+      "id": "kinoger",
+      "name": "KinoGer",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.0",
+      "filename": "providers/kinoger.js",
+      "src": "./providers/kinoger.js"
+    },
+    {
+      "id": "movie2k",
+      "name": "Movie2k",
+      "supportedTypes": ["movie", "tv"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/movie2k.js",
+      "src": "./providers/movie2k.js"
+    },
+    {
+      "id": "filmpalast",
+      "name": "FilmPalast",
+      "supportedTypes": ["movie", "tv"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/filmpalast.js",
+      "src": "./providers/filmpalast.js"
+    },
+    {
+      "id": "kinoking",
+      "name": "KinoKing",
+      "supportedTypes": ["tv"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/kinoking.js",
+      "src": "./providers/kinoking.js"
+    },
+    {
+      "id": "flixfilmplus",
+      "name": "FlixFilmPlus",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.1",
+      "filename": "providers/flixfilmplus.js",
+      "src": "./providers/flixfilmplus.js"
+    },
+    {
+      "id": "filmo",
+      "name": "Filmo",
+      "supportedTypes": ["movie"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/filmo.js",
+      "src": "./providers/filmo.js"
+    },
+    {
+      "id": "aether",
+      "name": "Aether",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.1",
+      "filename": "providers/aether.js",
+      "src": "./providers/aether.js"
+    },
+    {
+      "id": "megakino",
+      "name": "MegaKino",
+      "supportedTypes": ["movie", "tv"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/megakino.js",
+      "src": "./providers/megakino.js"
+    },
+    {
+      "id": "streamkiste",
+      "name": "StreamKiste",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.1",
+      "filename": "providers/streamkiste.js",
+      "src": "./providers/streamkiste.js"
+    },
+    {
+      "id": "einschalten",
+      "name": "Einschalten",
+      "supportedTypes": ["movie"],
+      "version": "1.0.1",
+      "filename": "providers/einschaltenin.js",
+      "src": "./providers/einschaltenin.js"
+    },
+    {
+      "id": "cine",
+      "name": "Cine",
+      "supportedTypes": ["movie"],
+      "version": "1.0.0",
+      "filename": "providers/cine.js",
+      "src": "./providers/cine.js"
+    },
+    {
+      "id": "kkiste",
+      "name": "Kkiste",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.1",
+      "filename": "providers/kkiste.js",
+      "src": "./providers/kkiste.js"
+    },
+    {
+      "id": "xcine",
+      "name": "Xcine",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.0",
+      "filename": "providers/xcine.js",
+      "src": "./providers/xcine.js"
+    },
+    {
+      "id": "getmoviez",
+      "name": "GetMoviez",
+      "supportedTypes": ["movie", "tv"],
+      "version": "1.0.1",
+      "filename": "providers/getmoviez.js",
+      "src": "./providers/getmoviez.js"
+    },
+    {
+      "id": "filmfrei24",
+      "name": "FilmFrei24",
+      "supportedTypes": ["movie"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/filmfrei24.js",
+      "src": "./providers/filmfrei24.js"
+    },
+    {
+      "id": "flixitv",
+      "name": "FlixiTV",
+      "supportedTypes": ["movie", "tv"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/flixitv.js",
+      "src": "./providers/flixitv.js"
+    },
+    {
+      "id": "hdfilme",
+      "name": "HDFilme",
+      "supportedTypes": ["movie"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/hdfilme.js",
+      "src": "./providers/hdfilme.js"
+    },
+    {
+      "id": "huhuto",
+      "name": "HuhuTo",
+      "supportedTypes": ["movie", "tv", "live"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/huhuto.js",
+      "src": "./providers/huhuto.js"
+    },
+    {
+      "id": "iptvorg",
+      "name": "IPTV-Org",
+      "supportedTypes": ["live", "tv"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/iptvorg.js",
+      "src": "./providers/iptvorg.js"
+    },
+    {
+      "id": "kellerkino",
+      "name": "KellerKino",
+      "supportedTypes": ["movie"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mp4"],
+      "version": "1.0.9",
+      "filename": "providers/kellerkino.js",
+      "src": "./providers/kellerkino.js"
+    },
+    {
+      "id": "netzkino",
+      "name": "Netzkino",
+      "supportedTypes": ["movie"],
+      "contentLanguage": ["de"],
+      "formats": ["mp4"],
+      "version": "1.0.9",
+      "filename": "providers/netzkino.js",
+      "src": "./providers/netzkino.js"
+    },
+    {
+      "id": "plutotv",
+      "name": "PlutoTV",
+      "supportedTypes": ["movie", "tv", "live"],
+      "contentLanguage": ["de"],
+      "formats": ["m3u8", "mpd"],
+      "version": "1.0.9",
+      "filename": "providers/plutotv.js",
+      "src": "./providers/plutotv.js"
+    }
+  ]
+}

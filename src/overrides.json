@@ -1,5 +1,63 @@
 {
-  "yoru:netmirror":{"hosts":["mobiledetects.com","mobiledetect.app","tv.imgcdn.kim"],"postHosts":[]},
-  "yoru:vidnest":{"postHosts":["aesdec.nuvioapp.space"]},
-  "yoru:vidnest-anime":{"postHosts":["aesdec.nuvioapp.space","graphql.anilist.co"]}
+  "yoru:netmirror": {"hosts": ["mobiledetects.com", "mobiledetect.app", "tv.imgcdn.kim"], "postHosts": []},
+  "yoru:vidnest": {"postHosts": ["aesdec.nuvioapp.space"]},
+  "yoru:vidnest-anime": {"postHosts": ["aesdec.nuvioapp.space", "graphql.anilist.co"]},
+  "yoru:4khdhub": {
+    "hosts": ["greenmotors.club", "greenmotors.cc", "hubcloud.mov", "hubcloud.cx", "hubdrive.blog", "gamerxyt.com"],
+    "playbackHostSuffixes": ["workers.dev"],
+    "limits": {"perSource": 32}
+  },
+  "cb:anikoto": {"hosts": ["megaplay.buzz"]},
+  "cb:anizen": {"hosts": ["megaplay.buzz", "vidtube.site"]},
+  "cb:anikage": {"playbackHosts": ["og.bakayaro.live"]},
+  "yoru:kurage": {"playbackHosts": ["kurage.live"]},
+  "yoru:streamflix": {"limits": {"maxResponse": 6291456}},
+  "onrc:asyaanimeleri": {
+    "hosts": ["rumble.com", "drive.google.com", "vkvideo.ru", "vidmoly.biz", "geo.dailymotion.com", "asyaanim.upns.one", "player.abyssplayer.com"],
+    "playbackHosts": ["drive.usercontent.google.com"],
+    "limits": {"perSource": 32}
+  },
+  "gowaru:anime-sama": {"hosts": ["animes-sama.fr"]},
+  "cb:animesky": {"hosts": ["abyssplayer.com"], "playbackHostSuffixes": ["sssrr.org"]},
+  "cb:dahmermovies-tv": {"hostSuffixes": ["workers.dev"]},
+  "gowaru:flemmix": {"hosts": ["voe.sx", "vidsrc.sh", "lplaygo.com", "allisonargueworker.com", "luplaylu.com"]},
+  "gowaru:flixvision": {
+    "hosts": ["moon.goldenkite.top", "free.finepulfe.xyz", "sun2.warmsquare.top"],
+    "playbackHosts": ["moon.goldenkite.top"]
+  },
+  "gowaru:nakios": {"hosts": ["uqload.cx", "uqload.co", "uqload.vc", "1.multiup.us", "flixeo.xyz", "kakaflix.lol"]},
+  "gowaru:1jour1film": {"hosts": ["1jour1film1226b.shop"], "limits": {"perSource": 48}},
+  "gowaru:fullanime": {"hosts": ["vidmoly.to", "vidmoly.net", "vidmoly.ru", "vidmoly.is"]},
+  "cb:gokuhd": {
+    "hosts": ["nexdrive.beer", "fastdl.beer"],
+    "playbackHosts": ["video-downloads.googleusercontent.com"]
+  },
+  "streamline:hdhub": {
+    "hosts": ["4khdhub.lol", "greenmotors.club", "www.greenmotors.club", "greenmotors.cc", "hubcloud.mov", "hubcloud.cx", "hubdrive.blog", "gamerxyt.com"],
+    "hostSuffixes": ["r2.cloudflarestorage.com", "workers.dev"],
+    "playbackHosts": ["pixeldrain.dev"],
+    "playbackHostSuffixes": ["r2.cloudflarestorage.com", "workers.dev"],
+    "limits": {"perSource": 48}
+  },
+  "gowaru:mugiwarastream": {"hosts": ["ansembed.net", "caseyseemavoid.com", "loritrainingstate.com"]},
+  "gowaru:neko-sama": {"hosts": ["vidmoly.to", "vidmoly.net", "vidmoly.ru", "vidmoly.is"], "limits": {"perSource": 32}},
+  "cb:reanime": {
+    "hosts": ["fetch8.flixcloud.cc"],
+    "playbackHosts": ["fetch8.flixcloud.cc"]
+  },
+  "gowaru:sekai": {"hosts": ["4.mugiwara.one", "23.mugiwara.one"]},
+  "gowaru:streamzo": {"hosts": ["ansembed.net"]},
+  "gowaru:voiranime-one": {"hosts": ["anisama.fr", "ansembed.net"]},
+  "gowaru:voiranime-rip": {"hosts": ["ansembed.net"]},
+  "gowaru:vostfree": {"hosts": ["uqload.co", "uqload.cx", "uqload.vc", "uqload.to", "uqload.bz"]},
+  "gowaru:animesultra": {"hosts": ["ansembed.net"]},
+  "gowaru:french-anime": {"hosts": ["uqload.co", "uqload.cx", "uqload.vc", "uqload.to", "uqload.bz", "1.multiup.us", "flixeo.xyz"]},
+  "gowaru:coflix": {"hosts": ["uqload.co", "uqload.cx", "uqload.vc", "uqload.to", "uqload.bz", "1.multiup.us", "flixeo.xyz"]},
+  "gowaru:franime": {"hosts": ["uqload.co", "uqload.cx", "uqload.vc", "uqload.to", "uqload.bz", "vidmoly.to", "bysedikamoum.com", "ansembed.net"]},
+  "gowaru:movix": {
+    "hosts": ["uqload.co", "uqload.cx", "uqload.vc", "uqload.to", "uqload.bz", "trakx.lol", "www.fembed.com", "api.moviez.ac", "voe.sx", "vidara.to", "lplaygo.com", "vidmoly.to", "vidmoly.net", "vidmoly.ru", "vidmoly.is", "morencius.com", "hanerix.com", "doply.net"],
+    "limits": {"perSource": 32}
+  },
+  "cb:animesalt": {"playbackHostSuffixes": ["sssrr.org"]},
+  "cb:toonstream": {"hosts": ["nuvorel.top"], "playbackHostSuffixes": ["sssrr.org"]}
 }

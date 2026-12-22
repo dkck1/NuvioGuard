@@ -6,7 +6,7 @@
     {
       "id": "ng-individual-streamflix",
       "name": "Guarded StreamFlix",
-      "description": "Least privilege; enable individually. yoru; catalog exceeds the strict response limit; bounded lookup and approved playback unverified",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; catalog exceeds the strict response limit; bounded lookup and approved playback unverified",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -27,7 +27,7 @@
     {
       "id": "ng-individual-cinevibe",
       "name": "Guarded Cinevibe",
-      "description": "Least privilege; enable individually. yoru; discovery host DNS SERVFAIL; awaiting verified upstream recovery",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; discovery host DNS SERVFAIL; awaiting verified upstream recovery",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -47,7 +47,7 @@
     {
       "id": "ng-individual-showbox",
       "name": "Guarded ShowBox",
-      "description": "Least privilege; enable individually. yoru; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. yoru; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -68,7 +68,7 @@
     {
       "id": "ng-individual-animesama-co",
       "name": "Guarded AnimeSama.co (DLE Mirror)",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -89,7 +89,7 @@
     {
       "id": "ng-individual-animoflix",
       "name": "Guarded AnimoFlix",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -110,7 +110,7 @@
     {
       "id": "ng-individual-french-anime",
       "name": "Guarded French-Anime",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -131,7 +131,7 @@
     {
       "id": "ng-individual-french-manga",
       "name": "Guarded French-Manga",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -152,7 +152,7 @@
     {
       "id": "ng-individual-mugiwarastream",
       "name": "Guarded Mugiwara-no-Streaming",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -174,7 +174,7 @@
     {
       "id": "ng-individual-voiranime",
       "name": "Guarded VoirAnime",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -196,7 +196,7 @@
     {
       "id": "ng-individual-voiranime-one",
       "name": "Guarded VoirAnime (Anisama)",
-      "description": "Least privilege; enable individually. gowaru; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -217,7 +217,7 @@
     {
       "id": "ng-individual-voiranime-rip",
       "name": "Guarded VoirAnime.rip",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -238,7 +238,7 @@
     {
       "id": "ng-individual-papadustream",
       "name": "Guarded Papadustream",
-      "description": "Least privilege; enable individually. gowaru; timeout",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -259,7 +259,7 @@
     {
       "id": "ng-individual-fullanime",
       "name": "Guarded FullAnime",
-      "description": "Least privilege; enable individually. gowaru; original and guarded scripts hit a QuickJS stack error during isolated adapter loading",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; original and guarded scripts hit a QuickJS stack error during isolated adapter loading",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -280,7 +280,7 @@
     {
       "id": "ng-individual-hdplay4u",
       "name": "Guarded HDPlay4u",
-      "description": "Least privilege; enable individually. cb; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -301,7 +301,7 @@
     {
       "id": "ng-individual-anikoto",
       "name": "Guarded Anikoto",
-      "description": "Least privilege; enable individually. cb; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -323,7 +323,7 @@
     {
       "id": "ng-individual-vegaplay",
       "name": "Guarded VegaPlay",
-      "description": "Least privilege; enable individually. cb; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -346,7 +346,7 @@
     {
       "id": "ng-individual-play4u",
       "name": "Guarded Play4u",
-      "description": "Least privilege; enable individually. cb; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -369,7 +369,7 @@
     {
       "id": "ng-individual-tungtube",
       "name": "Guarded TungTube",
-      "description": "Least privilege; enable individually. cb; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -391,7 +391,7 @@
     {
       "id": "ng-individual-flixtrz",
       "name": "Guarded Flixtrz",
-      "description": "Least privilege; enable individually. cb; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -411,7 +411,7 @@
     {
       "id": "ng-individual-dizibox",
       "name": "Guarded CVN-DiziBOX",
-      "description": "Least privilege; enable individually. onrc; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. onrc; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -432,7 +432,7 @@
     {
       "id": "ng-individual-animetr",
       "name": "Guarded CVN-AnimeTR",
-      "description": "Least privilege; enable individually. onrc; no request observed",
+      "description": "Least privilege; enable individually; media-https playback output. onrc; no request observed",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -448,6 +448,1412 @@
       ],
       "contentLanguage": [
         "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-kurdsubtitle",
+      "name": "Guarded Kurdsubtitle",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-kurdsubtitle.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-awenafilm",
+      "name": "Guarded Awenafilm",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-awenafilm.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-shafilm",
+      "name": "Guarded ShaFilm",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-shafilm.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-arabictoons",
+      "name": "Guarded ArabicToons",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-arabictoons.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+    {
+      "id": "ng-individual-cartoony",
+      "name": "Guarded Cartoony",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-cartoony.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+    {
+      "id": "ng-individual-carateen",
+      "name": "Guarded Carateen",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-carateen.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ar"
+      ]
+    },
+    {
+      "id": "ng-individual-wecima",
+      "name": "Guarded وى سيما | WeCima",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-wecima.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "ar",
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-kurdcinama",
+      "name": "Guarded کوردسینەما | KurdCinema",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-kurdcinama.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-beenar",
+      "name": "Guarded بەنار | Beenar",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-beenar.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-doblaj",
+      "name": "Guarded دۆبلاژ | Doblaj",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-doblaj.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-anipm",
+      "name": "Guarded AniPM",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-anipm.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-individual-krdwatch",
+      "name": "Guarded KRD Watch",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-krdwatch.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-chichicinema",
+      "name": "Guarded ChiChi Cinema",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-chichicinema.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-kurdfilm",
+      "name": "Guarded کوردفیلم | KurdFilm",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-kurdfilm.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-lala",
+      "name": "Guarded  chya tv  |  ",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-lala.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ku"
+      ]
+    },
+    {
+      "id": "ng-individual-trybox",
+      "name": "Guarded TryBox",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-trybox.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-yapgrid",
+      "name": "Guarded YapGrid",
+      "description": "Least privilege; enable individually; media-https playback output. bebokurd; 2026-12-22 live check: returns embed/page URLs only (dropped by media-shape filter); no playable stream",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-yapgrid.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-dizipal",
+      "name": "Guarded Dizipal",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-dizipal.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizipal-alternatif",
+      "name": "Guarded Dizipal Alternatif",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-dizipal-alternatif.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizipalhub",
+      "name": "Guarded DiziPalHub",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-dizipalhub.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-filmmakinesi",
+      "name": "Guarded FilmMakinesi",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-filmmakinesi.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizilla",
+      "name": "Guarded Dizilla",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-dizilla.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-webteizle",
+      "name": "Guarded WebteIzle",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-webteizle.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizisol",
+      "name": "Guarded Dizisol",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-dizisol.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-ddizi",
+      "name": "Guarded DDizi",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-ddizi.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-diziyou",
+      "name": "Guarded DiziYou",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-diziyou.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizibol",
+      "name": "Guarded DiziBol",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-dizibol.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizigom",
+      "name": "Guarded Dizigom",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-dizigom.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizipod",
+      "name": "Guarded Dizipod",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-dizipod.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-trdiziizle",
+      "name": "Guarded TrDiziİzle",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-trdiziizle.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-dizikorea",
+      "name": "Guarded DiziKorea",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-dizikorea.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-diziasia",
+      "name": "Guarded DiziAsia",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-diziasia.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-asyawatch",
+      "name": "Guarded AsyaWatch",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-asyawatch.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-animexe",
+      "name": "Guarded Animexe",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-animexe.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-anizm",
+      "name": "Guarded Anizm",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-anizm.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-hdfilmizlebest",
+      "name": "Guarded HDFilmizleBest",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-hdfilmizlebest.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-powersinema",
+      "name": "Guarded PowerSinema",
+      "description": "Least privilege; enable individually; media-https playback output. onrctr; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-powersinema.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-individual-aniworld",
+      "name": "Guarded AniWorld",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-aniworld.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-animeloads",
+      "name": "Guarded AnimeLoads",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-animeloads.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-serienstream",
+      "name": "Guarded SerienStream",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-serienstream.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-animetoast",
+      "name": "Guarded AnimeToast",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-animetoast.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-animebase",
+      "name": "Guarded AnimeBase",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-animebase.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-burningseries",
+      "name": "Guarded BurningSeries",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-burningseries.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-moflix",
+      "name": "Guarded Moflix",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-moflix.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-kinoger",
+      "name": "Guarded KinoGer",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-kinoger.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-movie2k",
+      "name": "Guarded Movie2k",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-movie2k.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-filmpalast",
+      "name": "Guarded FilmPalast",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-filmpalast.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-kinoking",
+      "name": "Guarded KinoKing",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "../providers/individual-kinoking.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-flixfilmplus",
+      "name": "Guarded FlixFilmPlus",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-flixfilmplus.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-filmo",
+      "name": "Guarded Filmo",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-filmo.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-aether",
+      "name": "Guarded Aether",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-aether.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-megakino",
+      "name": "Guarded MegaKino",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-megakino.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-streamkiste",
+      "name": "Guarded StreamKiste",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-streamkiste.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-einschalten",
+      "name": "Guarded Einschalten",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-einschalten.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-cine",
+      "name": "Guarded Cine",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-cine.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-kkiste",
+      "name": "Guarded Kkiste",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-kkiste.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-xcine",
+      "name": "Guarded Xcine",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-xcine.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-getmoviez",
+      "name": "Guarded GetMoviez",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-getmoviez.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-individual-filmfrei24",
+      "name": "Guarded FilmFrei24",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-filmfrei24.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-flixitv",
+      "name": "Guarded FlixiTV",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-flixitv.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-hdfilme",
+      "name": "Guarded HDFilme",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-hdfilme.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-huhuto",
+      "name": "Guarded HuhuTo",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "live",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-huhuto.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-iptvorg",
+      "name": "Guarded IPTV-Org",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "live",
+        "tv"
+      ],
+      "filename": "../providers/individual-iptvorg.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-kellerkino",
+      "name": "Guarded KellerKino",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-kellerkino.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-netzkino",
+      "name": "Guarded Netzkino",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "../providers/individual-netzkino.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-plutotv",
+      "name": "Guarded PlutoTV",
+      "description": "Least privilege; enable individually; media-https playback output. chriskey; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "live",
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-plutotv.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mpd"
+      ],
+      "contentLanguage": [
+        "de"
+      ]
+    },
+    {
+      "id": "ng-individual-flixindia",
+      "name": "Guarded FlixIndia",
+      "description": "Least privilege; enable individually; media-https playback output. mkv9903; 2026-12-22 live check (TMDB 550/1399): 0 accepted streams; site unreachable, blocked or no title match",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../providers/individual-flixindia.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
       ]
     }
   ]
