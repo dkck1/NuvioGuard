@@ -1,0 +1,8 @@
+{
+  "name": "nuvioguard",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "scripts": {"build":"python tools/build.py","test":"node --test tests/guard.test.js","preflight":"node --expose-internals tests/preflight.js"},
+  "devDependencies": {"acorn":"8.15.0","cheerio-without-node-native":"0.20.2","crypto-js":"4.2.0","esbuild":"0.25.12"}
+}

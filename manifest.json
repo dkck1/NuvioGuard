@@ -1,0 +1,509 @@
+{
+  "name": "NuvioGuard Strict",
+  "version": "1.0.0",
+  "description": "Local least-privilege wrappers. No user credentials; authorized media only.",
+  "scrapers": [
+    {
+      "id": "ng-strict-core",
+      "name": "NuvioGuard Core (6)",
+      "description": "Bounded discovery; StreamFlix, Vixsrc, DVDPlay, Cinevibe, CinemaCity, AniZone",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-core.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "ar",
+        "en",
+        "hi",
+        "hin",
+        "id",
+        "mal",
+        "pl",
+        "ta",
+        "tam",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-strict-yoru-1",
+      "name": "NuvioGuard Yoru-1 (6)",
+      "description": "Bounded discovery; 4KHDHub, AnimePahe, UHDMovies, MoviesMod, DahmerMovies, NetMirror",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-yoru-1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-strict-yoru-2",
+      "name": "NuvioGuard Yoru-2 (6)",
+      "description": "Bounded discovery; MovieBox, YFlix, VIDEASY, MalluMV, Vidlink, Vidnest",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-yoru-2.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4",
+        "mpd"
+      ],
+      "contentLanguage": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "hin",
+        "it",
+        "kn",
+        "ml",
+        "pt",
+        "ta",
+        "tam",
+        "te",
+        "tel"
+      ]
+    },
+    {
+      "id": "ng-strict-yoru-3",
+      "name": "NuvioGuard Yoru-3 (6)",
+      "description": "Bounded discovery; VidnestAnime, Castle, HDHub4u, AllMovieLand, DooFlix, MovieBlast",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-yoru-3.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "hin",
+        "ja",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-strict-yoru-4",
+      "name": "NuvioGuard Yoru-4 (4)",
+      "description": "Bounded discovery; MyCima, MoviesDrive, HiAnime, Kurage",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-yoru-4.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "ar",
+        "en",
+        "hin"
+      ]
+    },
+    {
+      "id": "ng-strict-streamline-1",
+      "name": "NuvioGuard Streamline-1 (6)",
+      "description": "Bounded discovery; Hexa, Vidzee, Vidrock, VidFast, Vidcore, VaPlayer",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-streamline-1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ng-strict-streamline-2",
+      "name": "NuvioGuard Streamline-2 (6)",
+      "description": "Bounded discovery; PrimeSrc, Cinejoy, 4KHDHub, VegaMovies, RogMovies, Bollyflix",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-streamline-2.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-strict-streamline-3",
+      "name": "NuvioGuard Streamline-3 (2)",
+      "description": "Bounded discovery; AniDB, Just4Anime",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-streamline-3.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-1",
+      "name": "NuvioGuard Gowaru-1 (4)",
+      "description": "Bounded discovery; 1jour1film, Anime-Ultime, Anime-Sama, AnimesUltra",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-2",
+      "name": "NuvioGuard Gowaru-2 (4)",
+      "description": "Bounded discovery; AnimeVOSTFR, Coflix, DuLourd, Flemmix",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-2.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-3",
+      "name": "NuvioGuard Gowaru-3 (4)",
+      "description": "Bounded discovery; Fluneo, VoirAnime.homes, Frenchstream, Movix",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-3.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-4",
+      "name": "NuvioGuard Gowaru-4 (4)",
+      "description": "Bounded discovery; Sekai, VoiranimeBE, Jetanimes, SenAnimes",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-4.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-5",
+      "name": "NuvioGuard Gowaru-5 (4)",
+      "description": "Bounded discovery; AnimeSite, Vostfree, Nakios, Wookafr",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-5.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "fr",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-6",
+      "name": "NuvioGuard Gowaru-6 (4)",
+      "description": "Bounded discovery; StreamZo, WaveAnime, Neko-Sama, Franime",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-6.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "dash",
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-7",
+      "name": "NuvioGuard Gowaru-7 (4)",
+      "description": "Bounded discovery; Voirdrama, FullAnime, Aniverse, AnimeVOST.fr",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-7.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-strict-gowaru-8",
+      "name": "NuvioGuard Gowaru-8 (4)",
+      "description": "Bounded discovery; Webflix, FlixVision, DessinAnime, ToonAnime",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-gowaru-8.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ng-strict-cb-1",
+      "name": "NuvioGuard Cb-1 (6)",
+      "description": "Bounded discovery; Dahmermovies-TV, Reanime, AnimeWorld, AnimeSalt, AniZen, AniKage",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-cb-1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-strict-cb-2",
+      "name": "NuvioGuard Cb-2 (3)",
+      "description": "Bounded discovery; ToonStream, GokuHD, AnimeSky",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-cb-2.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja",
+        "ml",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "ng-strict-phisherfork-1",
+      "name": "NuvioGuard Phisherfork-1 (1)",
+      "description": "Bounded discovery; XDMovies",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-phisherfork-1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi"
+      ]
+    },
+    {
+      "id": "ng-strict-onrc-1",
+      "name": "NuvioGuard Onrc-1 (3)",
+      "description": "Bounded discovery; CVN-AsyaAnimeleri, CVN-HDFilmCehennemi, CVN-WebDramaTurkey",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-onrc-1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ng-strict-ray-1",
+      "name": "NuvioGuard Ray-1 (5)",
+      "description": "Bounded discovery; Airflix, AniNeko, Embed69, FilmModu, TokyoInsider",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/strict-ray-1.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "es",
+        "ja",
+        "tr"
+      ]
+    }
+  ]
+}

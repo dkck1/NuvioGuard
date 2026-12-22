@@ -1,0 +1,30 @@
+# NuvioGuard: agent and maintainer instructions
+
+## Mission
+Maintain a security-first, locally executing Nuvio plugin collection with wide authorized-source coverage, conservative network capabilities, and predictable performance. The user prioritizes privacy and security over silent compatibility workarounds. Do not weaken strict mode merely to increase results.
+
+## Start here
+1. Read README.md, SECURITY.md, docs/ARCHITECTURE.md, docs/DEVELOPMENT.md and docs/ROADMAP.md.
+2. Inspect docs/BUILD-REPORT.md and the dated JSON test results. They are historical observations, not proof of current availability.
+3. Check src/guard.js and tools/build.py before making implementation claims.
+4. Run the offline baseline (from repository root):
+   - `python tools/check_release.py`
+   - `node --test tests/guard.test.js`
+   - `node --expose-internals tests/preflight.js`
+   - `python tools/build.py`, then rerun checks.
+5. Check the intended diff. Do not publish, modify a router, or install anything on a user device without authorization.
+
+## Repository conventions
+- src/guard.js is hand-maintained runtime policy; tools/build.py generates providers/*.js and public manifests. Never manually patch generated JS.
+- src/build-config.json holds quality preference. src/overrides.json, audit-hosts.json and quarantine.json hold source-specific policy. Keep host capabilities as narrow as practicable.
+- upstream/ contains pinned licensed upstream snapshots. Preserve author notices, license files, and commit provenance. Do not auto-fetch or execute upstream installers.
+- docs/source-catalog.json and docs/excluded.json are generated. Smoke results and build reports are evidence, not guarantees.
+- Do not add unlicensed code, user credentials, API tokens, private proxy configurations, or telemetry. Keep authorized local AIO imports ignored by Git and out of public releases.
+- Keep strict, coverage, individual, and experimental manifests visibly distinct. Only the intended core is enabled by default in grouped manifests.
+- Never claim true sandboxing, anonymous IP addresses, completed Android testing or working streams unless independently verified. The native app/player and DNS/VPN layers are outside this wrapper.
+
+## Safe development
+Run source code only in a dedicated, network-isolated test process with no user credentials. Node VM is not an OS security boundary. Never run unreviewed providers against personal accounts or unrestricted LANs. Use controlled fixtures or authorized media. If static or dynamic checks fail, quarantine the provider and document why. Do not grant direct native bridge access, eval, arbitrary imports, arbitrary hosts, P2P, or forwarded identity headers.
+
+## Acceptance for a change
+Add a regression test, rebuild, pass unit/preflight/release checks, inspect static permission and provenance changes, and update the changelog and relevant docs. An actual playback claim additionally requires real Nuvio-device testing with authorized content. Separate known failures from untested behavior. For a new source, follow docs/PROVIDERS.md.

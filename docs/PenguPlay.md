@@ -1,0 +1,4 @@
+# PenguPlay integration
+PenguPlay is a separate server-side Stremio-protocol addon, not a public local scraper repository. Its author documents sign-in/token-based access and explicitly added authentication to discourage unauthorized scraping. No private service code, tokens, or authentication bypasses are included.
+Use the authorized addon directly through its official configuration page, https://pengu.uk/, then install the generated manifest in Nuvio **Addons**, not Plugins. Do not commit the generated manifest URL or token to this project or share it. It can run alongside Guarded plugins. Its servers process title queries and can see connection information; disable it if you do not accept that separate trust relationship.
+Research: https://stremio-addons.net/addons/penguplay and https://www.reddit.com/r/Nuvio/comments/1v7qb88/penguplay_faq_updates/ ; https://www.reddit.com/r/Nuvio/comments/1un12cf/penguplay_good_and_bad_news_mostly_good/.

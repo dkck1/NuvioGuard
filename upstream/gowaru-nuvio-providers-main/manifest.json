@@ -1,0 +1,1022 @@
+{
+  "name": "Gowaru's Repo",
+  "version": "1.2.4",
+  "scrapers": [
+    {
+      "id": "1jour1film",
+      "name": "1jour1film",
+      "description": "Films et séries VF sur 1jour1film1226.cfd (master HLS du lecteur SPlayer, audio français + sous-titres FR/EN, numérotation TMDB).",
+      "version": "0.1.0",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/1jour1film.js",
+      "enabled": true,
+      "logo": "https://1jour1film1226.cfd/wp-content/uploads/2024/10/1J1F.jpg",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "anime-ultime",
+      "name": "Anime-Ultime",
+      "description": "Animes VOSTFR et VF en streaming sur v5.anime-ultime.net (séries licenciées exclues par le site).",
+      "version": "0.0.6",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anime-ultime.js",
+      "enabled": true,
+      "logo": "https://v5.anime-ultime.net/static/favicon/android-icon-192x192.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "anime-sama",
+      "name": "Anime-Sama",
+      "description": "Un des plus gros catalogues français, très actif, sorties du jour (animes-sama.fr : lecteurs signés côté serveur, VOSTFR/VF/VF1/VA…).",
+      "version": "1.2.1",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anime-sama.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/Anime-Sama/IMG/img/autres/logo.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "animesama-co",
+      "name": "AnimeSama.co (DLE Mirror)",
+      "description": "⚠ Désactivé 2026-11 : les pages saison/épisode d'animesama.co sont défacemées par un attaquant (toutes les fiches renvoient une image « pwned », 168 octets) → 0 flux. Le provider repart automatiquement quand le site est restauré.",
+      "version": "1.0.16",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animesama-co.js",
+      "enabled": false,
+      "logo": "https://raw.githubusercontent.com/Anime-Sama/IMG/img/autres/logo.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "animesultra",
+      "name": "AnimesUltra",
+      "description": "Animes VF et VOSTFR sur le nouveau site AnimesUltra (ww.animesultra.space). Le provider interroge l'API GraphQL du site, relie la saison TMDB à la bonne fiche et résout les lecteurs (Ansembed, Uqload, myTV, mail.ru…) en flux HLS/MP4 directs.",
+      "version": "2.0.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animesultra.js",
+      "enabled": true,
+      "logo": "https://ww.animesultra.space/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "animevostfr",
+      "name": "AnimeVOSTFR",
+      "description": "Animes VF et VOSTFR en streaming gratuit sur AnimeVOSTFR.",
+      "version": "1.1.55",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animevostfr.js",
+      "enabled": true,
+      "logo": "https://animevostfr.org/wp-content/uploads/luffy-icon.jpg",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "animoflix",
+      "name": "AnimoFlix",
+      "description": "Regarder des animes VF et VOSTFR gratuitement sur AnimoFlix.",
+      "version": "1.0.20",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animoflix.js",
+      "enabled": true,
+      "logo": "https://animoflix.to/img/logo.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "coflix",
+      "name": "Coflix",
+      "description": "Films et séries VF/VOSTFR de Coflix (domaine résolu à l'exécution : coflix.gold, repli coflix.wiki ; API AJAX suggest/list-episode/player, lecteurs Vidzy/Uqload/Byse, filtrage du CDN tnmr.org en 403).",
+      "version": "2.2.1",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/coflix.js",
+      "enabled": true,
+      "logo": "https://coflix.gold/images/favicon-coflix.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "supportsExternalPlayer": false,
+      "hasSettings": true
+    },
+    {
+      "id": "french-anime",
+      "name": "French-Anime",
+      "description": "Catalogue anime VF/VOSTFR de french-anime (canal direct DLE + backend coflix.gold : domaine résolu dynamiquement, lecteurs Vidzy/Uqload/Byse, filtrage du CDN tnmr.org qui répond 403, gardes film/saison pour ne jamais servir un autre épisode, repli titres FR TMDB).",
+      "version": "0.3.1",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/french-anime.js",
+      "enabled": true,
+      "logo": "https://www.french-anime.fr/fav/favicon-32x32.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false,
+      "hasSettings": true
+    },
+    {
+      "id": "dulourd",
+      "name": "DuLourd",
+      "description": "Séries, animes et cartoons en streaming VF et VOSTFR.",
+      "version": "1.0.14",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dulourd.js",
+      "enabled": true,
+      "logo": "https://www.dulourd.hair/templates/dulourd2/icon/favicon.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "flemmix",
+      "name": "Flemmix",
+      "description": "Films et séries en streaming VF/VOSTFR sur Flemmix (serveurs signés multi-sources, recherche bilingue FR/EN).",
+      "version": "1.0.14",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/flemmix.js",
+      "enabled": true,
+      "logo": "https://flemmix.me/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "fluneo",
+      "name": "Fluneo",
+      "description": "Anime VF et VOSTFR sur myfluneo.eu. Le site est entièrement protégé par Cloudflare : lecture via un lecteur web (r.jina.ai) par défaut, ou cookie cf_clearance optionnel. Saisons, VF/VOSTFR et lecteurs (vidmoly/VOE/streamtape) lus dans le payload RSC.",
+      "version": "1.1.0",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fluneo.js",
+      "enabled": true,
+      "logo": "https://myfluneo.eu/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "french-manga",
+      "name": "French-Manga",
+      "description": "Animes VF et VOSTFR en streaming sur French-Manga.net",
+      "version": "1.0.16",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/french-manga.js",
+      "enabled": true,
+      "logo": "https://w16.french-manga.net/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "voiranime-homes",
+      "name": "VoirAnime.homes",
+      "description": "Animes VF et VOSTFR sur voiranime.homes (moteur DLE, miroir French-Manga) : recherche AJAX paginée avec repli titres FR TMDB, gardes saison/film, lecteurs Vidzy/Uqload, fusion des doublons VF/VOSTFR en un flux multi, filtrage des CDN morts (vidhsareup sans DNS, tnmr.org en 403).",
+      "version": "0.3.2",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/voiranime-homes.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://voiranime.homes/img/icon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "frenchstream",
+      "name": "Frenchstream",
+      "description": "Films, séries et animes en VF et VOSTFR (recherche exacte par tag TMDB, réglages langue/hosts — Mobile uniquement).",
+      "version": "2.0.24",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/frenchstream.js",
+      "enabled": true,
+      "logo": "https://french-stream.one/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "movix",
+      "name": "Movix",
+      "description": "Films, Séries et Animes en VF et VOSTFR.",
+      "version": "0.1.6",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movix.js",
+      "enabled": true,
+      "logo": "https://movix.fun/movix.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "mugiwarastream",
+      "name": "Mugiwara-no-Streaming",
+      "description": "Streaming gratuit d'animes et scans en bonne qualite via API Next.js.",
+      "version": "1.0.21",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/mugiwarastream.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/NOUSSS/mugiwara-no-streaming-images/main/Logo.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "sekai",
+      "name": "Sekai",
+      "description": "Gros animes en VOSTFR. Streams directs (MP4) très rapides, sans iFrame.",
+      "version": "1.0.27",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/sekai.js",
+      "enabled": true,
+      "logo": "https://sekai.one/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [
+        "tv"
+      ],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "voiranime",
+      "name": "VoirAnime",
+      "description": "Un des plus gros catalogues français d'animes (VF et VOSTFR) sur voiranime.cx.",
+      "version": "1.3.2",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/voiranime.js",
+      "enabled": true,
+      "logo": "https://lh3.googleusercontent.com/728eE_dzDC7HWN9Cs2eGkQg4Vlk1CqCJj3T8aAQs50srttRUl6pVmmD0O4t1Zxn4fdiVpPzcoPAzNS2EuUre29Dulw=s60",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [
+        "tv"
+      ],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "voiranime-one",
+      "name": "VoirAnime (Anisama)",
+      "description": "Animes et films VF/VOSTFR du moteur Anisama (anisama.fr) — recherche /recherche/?q=, fiches /catalogue/{slug}/ (saisons, sagas à numérotation absolue, films), lecteurs ansembed (HLS) ; leurres dood/EarnVids filtrés.",
+      "version": "0.2.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/voiranime-one.js",
+      "enabled": true,
+      "logo": "https://anisama.fr/assets/img/favicon/favicon-32x32.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "catalogs": [],
+      "stremioAddonsConfig": {
+        "addonCatalogs": []
+      }
+    },
+    {
+      "id": "voiranime-be",
+      "name": "VoiranimeBE",
+      "description": "Simulcast anime VOSTFR ultra-frais sur voiranime.be (One Piece, Bleach TYBW, Mushoku S3) — catalogue piloté par sitemap, lecteurs m3u8, repli VF, films.",
+      "version": "0.1.2",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/voiranime-be.js",
+      "enabled": true,
+      "logo": "https://voiranime.be/wp-content/uploads/2024/01/favicon.png",
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ],
+      "categories": [
+        "anime",
+        "tv",
+        "movies"
+      ]
+    },
+    {
+      "id": "jetanimes",
+      "name": "Jetanimes",
+      "description": "Animes, films et séries sur Jetanimes (gros catalogue, ~25 000 épisodes ; VOSTFR et VF quand disponible ; lecteurs VidHide et Byse avec captcha PoW résolus nativement).",
+      "version": "0.3.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/jetanimes.js",
+      "enabled": true,
+      "logo": "https://on.jetanimes.com/wp-content/uploads/2023/11/cropped-favicon-32x32-1.png",
+      "contentLanguage": [
+        "ja",
+        "fr"
+      ],
+      "categories": [
+        "anime",
+        "tv",
+        "movies"
+      ]
+    },
+    {
+      "id": "senanimes",
+      "name": "SenAnimes",
+      "description": "Animes VF et VOSTFR sur SenAnimes (Next.js, 150 titres : séries multi-saisons + films, sources HLS/MP4 CDN maison, mapping des saisons via JSON-LD). Depuis 2026-10 le site exige une vérification Cloudflare Turnstile côté serveur : plus aucune source n'est résolvable hors navigateur (le provider détecte le portail et sort immédiatement).",
+      "version": "0.1.3",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/senanimes.js",
+      "enabled": true,
+      "logo": "https://senanimes.com/icon.svg",
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ],
+      "categories": [
+        "anime",
+        "tv",
+        "movies"
+      ]
+    },
+    {
+      "id": "animesite",
+      "name": "AnimeSite",
+      "description": "Animes et films VF et VOSTFR sur AnimeSite (Next.js/RSC, API /api/stream/token sérialisée pour éviter le rate-limit IP, jusqu'à 10 lecteurs par épisode dont Byse HLS, Sendvid, Sibnet, Ansembed, Uqload, Vidmoly ; langue lue sur le titre de chaque embed, numérotation absolue (One Piece) mappée via JSON-LD + TMDB, validation saison/épisode, catalogue complet via sitemap, repli titre FR via TMDB).",
+      "version": "0.3.1",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animesite.js",
+      "enabled": true,
+      "logo": "https://animesite.fr/anime-site-icon.ico",
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ],
+      "categories": [
+        "anime",
+        "tv",
+        "movies"
+      ]
+    },
+    {
+      "id": "voiranime-rip",
+      "name": "VoirAnime.rip",
+      "description": "Animes VF et VOSTFR en streaming sur VoirAnime.rip (site DLE).",
+      "version": "1.0.18",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/voiranime-rip.js",
+      "enabled": true,
+      "logo": "https://voiranime.rip/img/icon.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "vostfree",
+      "name": "Vostfree",
+      "description": "Animes VF et VOSTFR : catalogue complet (sitemap) et tous les lecteurs de chaque épisode résolus en direct.",
+      "version": "1.3.2",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vostfree.js",
+      "enabled": true,
+      "logo": "https://vostfree.ws/templates/Animix/images/logo.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "nakios",
+      "name": "Nakios",
+      "description": "Films et séries VF/VOSTFR sur nakios.live : toutes les sources de chaque version (vidzy, uqload…) résolues en direct.",
+      "version": "1.1.1",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nakios.js",
+      "enabled": true,
+      "logo": "https://nakios.store/favicon.png",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "papadustream",
+      "name": "Papadustream",
+      "description": "Films et séries en streaming HLS via papadustream.club (multi-qualité 360p-1080p, multi-langue).",
+      "version": "1.1.2",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/papadustream.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/Gowaru/gowaru-nuvio-providers/main/assets/papadustream.png",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "wookafr",
+      "name": "Wookafr",
+      "description": "Films et séries en streaming VF/VOSTFR sur Wookafr (multi-serveurs via lecteurvideo, uqload, vidmoly…).",
+      "version": "1.0.15",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/wookafr.js",
+      "enabled": true,
+      "logo": "https://wookafr.center/wp-content/uploads/2023/08/icon-192x192-1.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "streamzo",
+      "name": "StreamZo",
+      "description": "Films et séries en streaming VF/VOSTFR sur Streamzo.fr (recherche par suggestion, langues multi-sources).",
+      "version": "1.0.7",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/streamzo.js",
+      "enabled": true,
+      "logo": "https://streamzo.fr/static/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "waveanime",
+      "name": "WaveAnime",
+      "description": "Animes en DASH (MPD) via waveanime.fr — un seul flux [VF/VOSTFR] (multi) car le manifest porte les deux pistes audio ; lecture native ExoPlayer/Media3 (Android), non supporté par AVPlayer (iOS).",
+      "version": "0.0.12",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/waveanime.js",
+      "enabled": true,
+      "logo": "https://waveanime.fr/assets/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "dash"
+      ],
+      "limited": true,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "neko-sama",
+      "name": "Neko-Sama",
+      "description": "Anime VF et VOSTFR en streaming sur animes-sama.su (catalogue sitemap, multi-hébergeurs, arcs One Piece en numérotation absolue).",
+      "version": "0.0.6",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/neko-sama.js",
+      "enabled": true,
+      "logo": "https://animes-sama.su/wp-content/uploads/2026/04/Anime-sama-logo-icon.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "franime",
+      "name": "Franime",
+      "description": "Anime VF et VOSTFR en streaming sur franime.fr (catalogue indexé Kitsu, décodage des liens watch2, numérotation absolue des saisons, résolution des lecteurs Byse et externes).",
+      "version": "0.1.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/franime.js",
+      "enabled": true,
+      "logo": "https://franime.fr/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "voirdrama",
+      "name": "Voirdrama",
+      "description": "Dramas VF et VOSTFR en streaming sur voirdrama.to (lecteurs VidMoly, mail.ru, VOE).",
+      "version": "0.0.4",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/voirdrama.js",
+      "enabled": true,
+      "logo": "https://voirdrama.to/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "fullanime",
+      "name": "FullAnime",
+      "description": "Anime VOSTFR en streaming sur fullanime.fr. Catalogue large, jusqu'à 4 hébergeurs par épisode.",
+      "version": "0.0.5",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullanime.js",
+      "enabled": true,
+      "logo": "https://www.fullanime.fr/assets/img/MeteorLogo.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "aniverse",
+      "name": "Aniverse",
+      "description": "Animes VF et VOSTFR sur aniverse.fr (Next.js, HLS AES-128 CDN onefy, sous-titres FR VTT absolus, sub+dub interrogés en parallèle, anti-décalage épisodes : validation numérique + mapping par titres TMDB pour specials/OVA S0 et numérotations absolues type One Piece).",
+      "version": "0.3.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/aniverse.js",
+      "enabled": true,
+      "logo": "https://aniverse.fr/assets/icons/logo.png",
+      "contentLanguage": [
+        "fr",
+        "ja"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "animevost-fr",
+      "name": "AnimeVOST.fr",
+      "description": "Anime VOSTFR en streaming via animevost.fr (sitemap + HLS gupload, catalogue en croissance).",
+      "version": "0.2.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animevost-fr.js",
+      "enabled": true,
+      "logo": "https://animevost.fr/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "webflix",
+      "name": "Webflix",
+      "description": "Films et séries VF/VOSTFR via webflix.art (MP4 directs FastFlux + lecteurs Frembed/Zenix).",
+      "version": "0.1.4",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/webflix.js",
+      "enabled": true,
+      "logo": "https://webflix.art/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "Films et séries en VF, VOSTFR et VA sur moviebox01.com (catalogue FR, pistes audio multiples, MP4 1080p).",
+      "version": "0.1.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/moviebox.js",
+      "enabled": true,
+      "logo": "https://moviebox01.com/favicon.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "flixvision",
+      "name": "FlixVision",
+      "description": "Films et séries VF/VO via flixvision.xyz → API du lecteur Vidy (serveur Paris en français, Miami en VO, 480p→2160p).",
+      "version": "0.1.0",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/flixvision.js",
+      "enabled": true,
+      "logo": "https://flixvision.xyz/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "dessinanime",
+      "name": "DessinAnime",
+      "description": "Dessins animés, films et séries d'animation en VF/VOSTFR sur dessinanime.cc (Next.js, catalogue TMDB, flux relay mp4/HLS).",
+      "version": "0.1.0",
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dessinanime.js",
+      "enabled": true,
+      "logo": "https://dessinanime.cc/icon.svg",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "toonanime",
+      "name": "ToonAnime",
+      "description": "Anime VF et VOSTFR sur v3.toonanimetv.com (catalogue AniList, lecteurs voembed/my.mail.ru + flux HLS avec sous-titres français).",
+      "version": "0.1.0",
+      "hasSettings": true,
+      "author": "Gowaru",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/toonanime.js",
+      "enabled": true,
+      "logo": "https://v3.toonanimetv.com/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    }
+  ]
+}

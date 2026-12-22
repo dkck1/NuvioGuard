@@ -1,0 +1,8036 @@
+[
+  {
+    "id": "1jour1film",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "1jour1film": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 18,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "fr.splayer.site": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "1jour1film1226.cfd": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "1jour1film": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "fr.splayer.site": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "4khdhub",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "4khdhub": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 13,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "4khdhub.click": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "4khdhub": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "4khdhub.click": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "airflix",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "airflix": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 4,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "streamdata.vaplayer.ru": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "airflix": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "streamdata.vaplayer.ru": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "allmovieland",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "allmovieland": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 12,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "allmovieland.one": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "allmovieland": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "allmovieland.one": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "anidb",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anidb": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 33,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "anidb.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anidb": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 3,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "anidb.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "anikage",
+    "status": "synthetic requests observed",
+    "requests": 16,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anikage": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 20,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "worker.zendax.me": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "api.tmdb.org": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anikage": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "worker.zendax.me": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "api.tmdb.org": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "anikoto",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anikoto": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anikoto": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "anime-sama",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 4,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anime-sama": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 533,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "host not approved: animes-sama.fr": 3
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 4,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anime-sama": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 525,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "host not approved: animes-sama.fr": 3
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "anime-ultime",
+    "status": "synthetic requests observed",
+    "requests": 11,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 2,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anime-ultime": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 767,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "v5.anime-ultime.net": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 6,
+          "blocked": 2,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anime-ultime": {
+              "attempted": 6,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 653,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "v5.anime-ultime.net": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animepahe",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animepahe": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "animepaheproxy.phisheranimepahe.workers.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animepahe": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "id-mapping-api-malid.hf.space": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animesalt",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesalt": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesalt": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animesama-co",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "animesite",
+    "status": "synthetic requests observed",
+    "requests": 24,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 12,
+          "blocked": 3,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesite": {
+              "attempted": 12,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 190,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 5,
+              "success": 5,
+              "error": 0
+            },
+            "animesite.fr": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "request budget": 2
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 12,
+          "blocked": 4,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesite": {
+              "attempted": 12,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 24,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "animesite.fr": {
+              "requests": 9,
+              "success": 9,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "request budget": 3
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animesky",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesky": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesky": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animesultra",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 2,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesultra": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 50,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 4,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animesultra": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 17,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 3
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animetr",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animetr": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animevost-fr",
+    "status": "synthetic requests observed",
+    "requests": 12,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 12,
+          "blocked": 2,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animevost-fr": {
+              "attempted": 12,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1676,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "animevost.fr": {
+              "requests": 8,
+              "success": 8,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "request budget": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animevostfr",
+    "status": "synthetic requests observed",
+    "requests": 9,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animevostfr": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 87,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "animevostfr.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animevostfr": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 34,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "animevostfr.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animeworld",
+    "status": "synthetic requests observed",
+    "requests": 2,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animeworld": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 8,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "animeworld": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "animoflix",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "anineko",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anineko": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "anineko.to": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anineko": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "anineko.to": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "aniverse",
+    "status": "synthetic requests observed",
+    "requests": 10,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "aniverse": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 25,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "aniverse.fr": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 6,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "aniverse": {
+              "attempted": 6,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "aniverse.fr": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "anizen",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anizen": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anizen": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "anizone",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anizone": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 39,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "anizone.to": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "anizone": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "id-mapping-api-malid.hf.space": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "asyaanimeleri",
+    "status": "synthetic requests observed",
+    "requests": 14,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "asyaanimeleri": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 11,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            },
+            "asyaanimeleri.top": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "asyaanimeleri": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            },
+            "asyaanimeleri.top": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "bollyflix",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "bollyflix": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 13,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "bollyflix": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "castle",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "castle": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 4,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.hlowb.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "castle": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.hlowb.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "cinejoy",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "cinejoy": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 16,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.shegu.st": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "cinejoy": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.shegu.st": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "cinemacity",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "cinemacity": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 16,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "cinemacity.cc": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "cinemacity": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "cinemacity.cc": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "cinevibe",
+    "status": "synthetic requests observed",
+    "requests": 2,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "cinevibe": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "cinevibe.asia": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "coflix",
+    "status": "synthetic requests observed",
+    "requests": 18,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "coflix": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 435,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "coflix.gold": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 11,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "coflix": {
+              "attempted": 11,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1360,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "coflix.gold": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "dahmermovies",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dahmermovies": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 14,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "a.111477.xyz": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dahmermovies": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "a.111477.xyz": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "dahmermovies-tv",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 4,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dahmermovies-tv": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 8,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 4
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "dessinanime",
+    "status": "synthetic requests observed",
+    "requests": 10,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dessinanime": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 175,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "dessinanime.cc": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dessinanime": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 64,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "dessinanime.cc": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "dizibox",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dizibox": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "dooflix",
+    "status": "synthetic requests observed",
+    "requests": 2,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dooflix": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 11,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "panel.watchkaroabhi.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dooflix": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "panel.watchkaroabhi.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "dulourd",
+    "status": "synthetic requests observed",
+    "requests": 12,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 12,
+          "blocked": 21,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dulourd": {
+              "attempted": 12,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 3163,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "www.dulourd.hair": {
+              "requests": 9,
+              "success": 9,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "request budget": 20
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "dvdplay",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dvdplay": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 7,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "dvdplay.cv": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "dvdplay": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "dvdplay.cv": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "embed69",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "embed69": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 7,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "embed69.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "embed69": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 3,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "embed69.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "filmmodu",
+    "status": "synthetic requests observed",
+    "requests": 2,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "filmmodu": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 12,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "www.filmmodu.one": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "flemmix",
+    "status": "synthetic requests observed",
+    "requests": 13,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 6,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "flemmix": {
+              "attempted": 6,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 43,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "flemmix.me": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "flemmix": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 15,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "flemmix.me": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "flixtrz",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "flixtrz": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "flixtrz": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "flixvision",
+    "status": "synthetic requests observed",
+    "requests": 14,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "flixvision": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 624,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.wecollege.net": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "flixvision": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 618,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.wecollege.net": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "fluneo",
+    "status": "synthetic requests observed",
+    "requests": 9,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "fluneo": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 102,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "r.jina.ai": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "fluneo": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 34,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "r.jina.ai": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "franime",
+    "status": "synthetic requests observed",
+    "requests": 11,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "franime": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 74,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "kitsu.io": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "franime": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 23,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "kitsu.io": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "french-anime",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "french-manga",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "frenchstream",
+    "status": "synthetic requests observed",
+    "requests": 15,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 9,
+          "blocked": 3,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "frenchstream": {
+              "attempted": 9,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1537,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "french-stream.net": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 2
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 6,
+          "blocked": 5,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "frenchstream": {
+              "attempted": 6,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1054,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "french-stream.net": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 4
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "fullanime",
+    "status": "synthetic requests observed",
+    "requests": 19,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 10,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "fullanime": {
+              "attempted": 10,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1394,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "www.fullanime.fr": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 9,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "fullanime": {
+              "attempted": 9,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 986,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "www.fullanime.fr": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "gokuhd",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "gokuhd": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "cdn.jsdelivr.net": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "gokuhd": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "cdn.jsdelivr.net": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "hdfilmcehennemi",
+    "status": "synthetic requests observed",
+    "requests": 14,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdfilmcehennemi": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 14,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            },
+            "www.hdfilmcehennemi.now": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdfilmcehennemi": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            },
+            "www.hdfilmcehennemi.now": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "hdhub",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdhub": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 10,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdhub": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "hdhub4u",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdhub4u": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 15,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "search.hdhub4u.glass": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdhub4u": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "search.hdhub4u.glass": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "hdplay4u",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdplay4u": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hdplay4u": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "hexa",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hexa": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "enc-dec.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hexa": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "enc-dec.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "hianime",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hianime": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 4,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "api.jikan.moe": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "hianime": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "id-mapping-api-malid.hf.space": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "jetanimes",
+    "status": "synthetic requests observed",
+    "requests": 18,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "jetanimes": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 464,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "on.jetanimes.com": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "jetanimes.com": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 11,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "jetanimes": {
+              "attempted": 11,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 623,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "on.jetanimes.com": {
+              "requests": 5,
+              "success": 5,
+              "error": 0
+            },
+            "jetanimes.com": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "just4anime",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "just4anime": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 7,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "graphql.anilist.co": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "just4anime": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "graphql.anilist.co": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "kurage",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 1,
+          "redirects": 0,
+          "providers": {
+            "kurage": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 11,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "v3-cinemeta.strem.io": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "graphql.anilist.co": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "kurage": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "v3-cinemeta.strem.io": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "mallumv",
+    "status": "synthetic requests observed",
+    "requests": 1,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "mallumv": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 21,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {},
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "movieblast",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "movieblast": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 12,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "app.cloud-mb.xyz": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "movieblast": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "app.cloud-mb.xyz": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "moviebox",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "moviebox": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 8,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api3.aoneroom.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "moviebox": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api3.aoneroom.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "moviesdrive",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "moviesdrive": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 23,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "new3.moviesdrives.my": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "moviesdrive": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "new3.moviesdrives.my": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "moviesmod",
+    "status": "synthetic requests observed",
+    "requests": 5,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "moviesmod": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 12,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "moviesmod.cc": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "moviesmod": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "movix",
+    "status": "synthetic requests observed",
+    "requests": 16,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 9,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "movix": {
+              "attempted": 9,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 120,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.movix.fun": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "api.movix.miami": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "movix": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 68,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.movix.fun": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "api.movix.miami": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "mugiwarastream",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "mycima",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "mycima": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 35,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "mycima.red": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "mycima": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 4,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "mycima.red": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "nakios",
+    "status": "synthetic requests observed",
+    "requests": 13,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "nakios": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 275,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "nakios.live": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "nakios": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1297,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "nakios.live": {
+              "requests": 5,
+              "success": 5,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "neko-sama",
+    "status": "synthetic requests observed",
+    "requests": 16,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "neko-sama": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 764,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "neko-sama.fr": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "animes-sama.su": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "neko-sama": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2019,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "neko-sama.fr": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "animes-sama.su": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "netmirror",
+    "status": "synthetic requests observed",
+    "requests": 18,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 9,
+          "blocked": 88,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "netmirror": {
+              "attempted": 9,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 17,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "mobiledetects.com": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "mobiledetect.app": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "host not approved: mobidetect.art": 4,
+            "host not approved: mobidetect.cc": 4,
+            "host not approved: mobidetect.click": 4,
+            "host not approved: mobidetect.ink": 4,
+            "host not approved: mobidetect.live": 4,
+            "host not approved: mobidetect.pro": 4,
+            "host not approved: mobidetect.shop": 4,
+            "host not approved: mobidetect.site": 4,
+            "host not approved: mobidetect.space": 4,
+            "host not approved: mobidetect.store": 4,
+            "host not approved: mobidetect.vip": 4,
+            "host not approved: mobidetect.wiki": 4,
+            "host not approved: mobidetect.xyz": 4,
+            "host not approved: mobidetects.art": 4,
+            "host not approved: mobidetects.cc": 4,
+            "host not approved: mobidetects.info": 4,
+            "host not approved: mobidetects.ink": 4,
+            "host not approved: mobidetects.live": 4,
+            "host not approved: mobidetects.pro": 4,
+            "host not approved: mobidetects.store": 4,
+            "host not approved: mobidetects.top": 4,
+            "host not approved: mobidetects.xyz": 4
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 9,
+          "blocked": 88,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "netmirror": {
+              "attempted": 9,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "mobiledetects.com": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "mobiledetect.app": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "host not approved: mobidetect.art": 4,
+            "host not approved: mobidetect.cc": 4,
+            "host not approved: mobidetect.click": 4,
+            "host not approved: mobidetect.ink": 4,
+            "host not approved: mobidetect.live": 4,
+            "host not approved: mobidetect.pro": 4,
+            "host not approved: mobidetect.shop": 4,
+            "host not approved: mobidetect.site": 4,
+            "host not approved: mobidetect.space": 4,
+            "host not approved: mobidetect.store": 4,
+            "host not approved: mobidetect.vip": 4,
+            "host not approved: mobidetect.wiki": 4,
+            "host not approved: mobidetect.xyz": 4,
+            "host not approved: mobidetects.art": 4,
+            "host not approved: mobidetects.cc": 4,
+            "host not approved: mobidetects.info": 4,
+            "host not approved: mobidetects.ink": 4,
+            "host not approved: mobidetects.live": 4,
+            "host not approved: mobidetects.pro": 4,
+            "host not approved: mobidetects.store": 4,
+            "host not approved: mobidetects.top": 4,
+            "host not approved: mobidetects.xyz": 4
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "papadustream",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "play4u",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "play4u": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 3,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "play4u": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "primesrc",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "primesrc": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 19,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "primesrc.me": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "primesrc": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "primesrc.me": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "reanime",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "reanime": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 9,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "reanime": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.tmdb.org": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "rogmovies",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "rogmovies": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "rogmovies": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "sekai",
+    "status": "synthetic requests observed",
+    "requests": 9,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "sekai": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 125,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "sekai.one": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "sekai": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 32,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "sekai.one": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "senanimes",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "senanimes": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 71,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "senanimes.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "senanimes": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 29,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "senanimes.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "showbox",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "showbox": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "showbox": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "streamflix",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "streamflix": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.streamflix.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "streamflix": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.streamflix.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "streamzo",
+    "status": "synthetic requests observed",
+    "requests": 16,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "streamzo": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 389,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "streamzo.fr": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 11,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "streamzo": {
+              "attempted": 11,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1490,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "streamzo.fr": {
+              "requests": 8,
+              "success": 8,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "tokyoinsider",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "tokyoinsider": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 7,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "graphql.anilist.co": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "www.tokyoinsider.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "tokyoinsider": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "graphql.anilist.co": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "www.tokyoinsider.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "toonanime",
+    "status": "synthetic requests observed",
+    "requests": 9,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "toonanime": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 63,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "v3.toonanimetv.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "toonanime": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 19,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "v3.toonanimetv.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "toonstream",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 3,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "toonstream": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "cdn.jsdelivr.net": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 3
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 3,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "toonstream": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "cdn.jsdelivr.net": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.tmdb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 3
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "tungtube",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "tungtube": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "tungtube": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "uhdmovies",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "uhdmovies": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 17,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "uhdmovies.pink": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "uhdmovies": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "uhdmovies.pink": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vaplayer",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vaplayer": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 7,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "streamdata.vaplayer.ru": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vaplayer": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "streamdata.vaplayer.ru": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vegamovies",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vegamovies": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vegamovies": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "raw.githubusercontent.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vegaplay",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vegaplay": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vegaplay": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vidcore",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidcore": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 8,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vidcore.io": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidcore": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vidcore.io": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "videasy",
+    "status": "synthetic requests observed",
+    "requests": 24,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 12,
+          "blocked": 15,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "videasy": {
+              "attempted": 12,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 15,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.videasy.net": {
+              "requests": 8,
+              "success": 8,
+              "error": 0
+            },
+            "enc-dec.app": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "request budget": 15
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 12,
+          "blocked": 13,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "videasy": {
+              "attempted": 12,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "api.videasy.net": {
+              "requests": 8,
+              "success": 8,
+              "error": 0
+            },
+            "enc-dec.app": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "request budget": 13
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vidfast",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidfast": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 6,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vidfast.vc": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidfast": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vidfast.vc": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vidlink",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidlink": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "enc-dec.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidlink": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "enc-dec.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vidnest",
+    "status": "synthetic requests observed",
+    "requests": 14,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidnest": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "first.vidnest.fun": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidnest": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "first.vidnest.fun": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vidnest-anime",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidnest-anime": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 10,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "graphql.anilist.co": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidnest-anime": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "graphql.anilist.co": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vidrock",
+    "status": "synthetic requests observed",
+    "requests": 8,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidrock": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 8,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vidrock.ru": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidrock": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vidrock.ru": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "opensubtitles.stremio.homes": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "subsense.nepiraw.com": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vidzee",
+    "status": "synthetic requests observed",
+    "requests": 16,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidzee": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 14,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "player.vidzee.wtf": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vidzee": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "player.vidzee.wtf": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vixsrc",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vixsrc": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vixsrc.to": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vixsrc": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "vixsrc.to": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "voiranime",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "voiranime-be",
+    "status": "synthetic requests observed",
+    "requests": 14,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voiranime-be": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2445,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "voiranime.be": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voiranime-be": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 2162,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "voiranime.be": {
+              "requests": 7,
+              "success": 7,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "voiranime-homes",
+    "status": "synthetic requests observed",
+    "requests": 9,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 2,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voiranime-homes": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 134,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 3,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voiranime-homes": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 817,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 2
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "voiranime-one",
+    "status": "no request observed",
+    "requests": 0,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 3,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voiranime-one": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 99,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {
+            "module denied": 1,
+            "host not approved: anisama.fr": 2
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 0,
+          "blocked": 3,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voiranime-one": {
+              "attempted": 0,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 52,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {},
+          "blockedReasons": {
+            "module denied": 1,
+            "host not approved: anisama.fr": 2
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "voiranime-rip",
+    "status": "timeout",
+    "requests": 0,
+    "results": [],
+    "fatal": "Error: Script execution timed out after 5000ms",
+    "errors": []
+  },
+  {
+    "id": "voirdrama",
+    "status": "synthetic requests observed",
+    "requests": 6,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 2,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voirdrama": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 93,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 3,
+          "blocked": 4,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "voirdrama": {
+              "attempted": 3,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 607,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 3
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "vostfree",
+    "status": "synthetic requests observed",
+    "requests": 9,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 4,
+          "blocked": 2,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vostfree": {
+              "attempted": 4,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 337,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "ipv4.vostfree.ws": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 5,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "vostfree": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 913,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "ipv4.vostfree.ws": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1,
+            "POST capability not approved": 4
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "waveanime",
+    "status": "synthetic requests observed",
+    "requests": 12,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 5,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "waveanime": {
+              "attempted": 5,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 348,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "waveanime.fr": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "waveanime": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 937,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "waveanime.fr": {
+              "requests": 4,
+              "success": 4,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "webdramaturkey",
+    "status": "synthetic requests observed",
+    "requests": 16,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "webdramaturkey": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 9,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            },
+            "webdramaturkey2.com": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "webdramaturkey": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 6,
+              "success": 6,
+              "error": 0
+            },
+            "webdramaturkey2.com": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "webflix",
+    "status": "synthetic requests observed",
+    "requests": 22,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 11,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "webflix": {
+              "attempted": 11,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 553,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "webflix.art": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "frembed.best": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "frembed.cyou": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "fluxora.sbs": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "heiwastream.fr": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "wwembed.wavewatch.cc": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 11,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "webflix": {
+              "attempted": 11,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 626,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "webflix.art": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "frembed.best": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "fluxora.sbs": {
+              "requests": 2,
+              "success": 2,
+              "error": 0
+            },
+            "heiwastream.fr": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "wwembed.wavewatch.cc": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "wookafr",
+    "status": "synthetic requests observed",
+    "requests": 15,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 7,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "wookafr": {
+              "attempted": 7,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 481,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "wookafr.boston": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "wookafr.center": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 8,
+          "blocked": 1,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "wookafr": {
+              "attempted": 8,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 401,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "arm.haglund.dev": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "wookafr.boston": {
+              "requests": 3,
+              "success": 3,
+              "error": 0
+            },
+            "wookafr.center": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {
+            "module denied": 1
+          }
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "xdmovies",
+    "status": "synthetic requests observed",
+    "requests": 4,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "xdmovies": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 5,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "new.xdmovies.wtf": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 2,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "xdmovies": {
+              "attempted": 2,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 1,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "api.themoviedb.org": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            },
+            "new.xdmovies.wtf": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  },
+  {
+    "id": "yflix",
+    "status": "synthetic requests observed",
+    "requests": 2,
+    "results": [
+      {
+        "type": "movie",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "yflix": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 7,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "enc-dec.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      },
+      {
+        "type": "tv",
+        "array": true,
+        "count": 0,
+        "diagnostics": {
+          "requests": 1,
+          "blocked": 0,
+          "cached": 0,
+          "redirects": 0,
+          "providers": {
+            "yflix": {
+              "attempted": 1,
+              "returned": 0,
+              "accepted": 0,
+              "elapsedMs": 0,
+              "error": false,
+              "stage": "getStreams"
+            }
+          },
+          "hosts": {
+            "enc-dec.app": {
+              "requests": 1,
+              "success": 1,
+              "error": 0
+            }
+          },
+          "blockedReasons": {}
+        }
+      }
+    ],
+    "fatal": null,
+    "errors": []
+  }
+]

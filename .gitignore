@@ -1,0 +1,8 @@
+node_modules/
+upstream/aio-local/
+src/aio-local-policy.json
+providers/*aio-local*
+*.local.json
+.DS_Store
+manifest-local-only.json
+providers/local-only-*.js

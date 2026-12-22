@@ -1,0 +1,254 @@
+{
+  "yoru:mallumv": {
+    "hosts": [
+      "api.themoviedb.org"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:dvdplay": {
+    "hosts": [
+      "api.themoviedb.org",
+      "dvdplay.cv"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:cinemacity": {
+    "hosts": [
+      "api.themoviedb.org",
+      "cinemacity.cc"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:netmirror": {
+    "hosts": [
+      "api.themoviedb.org",
+      "mobiledetects.com",
+      "tv.imgcdn.kim"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:vidnest-anime": {
+    "hosts": [
+      "api.themoviedb.org",
+      "graphql.anilist.co"
+    ],
+    "postHosts": [
+      "graphql.anilist.co"
+    ],
+    "paths": []
+  },
+  "yoru:streamflix": {
+    "hosts": [
+      "api.streamflix.app",
+      "api.themoviedb.org"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:cinevibe": {
+    "hosts": [
+      "api.themoviedb.org",
+      "cinevibe.asia"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:vidnest": {
+    "hosts": [
+      "api.themoviedb.org",
+      "first.vidnest.fun"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:moviebox": {
+    "hosts": [
+      "api.themoviedb.org",
+      "api3.aoneroom.com"
+    ],
+    "postHosts": [
+      "api3.aoneroom.com"
+    ],
+    "paths": []
+  },
+  "yoru:animepahe": {
+    "hosts": [
+      "animepaheproxy.phisheranimepahe.workers.dev",
+      "api.themoviedb.org",
+      "id-mapping-api-malid.hf.space"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:vixsrc": {
+    "hosts": [
+      "api.themoviedb.org",
+      "vixsrc.to"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:4khdhub": {
+    "hosts": [
+      "4khdhub.lol",
+      "api.themoviedb.org",
+      "raw.githubusercontent.com"
+    ],
+    "postHosts": [],
+    "paths": [
+      "/phisher98/TVVVV/refs/heads/main/domains.json"
+    ]
+  },
+  "yoru:moviesmod": {
+    "hosts": [
+      "api.themoviedb.org",
+      "moviesmod.ceo",
+      "raw.githubusercontent.com"
+    ],
+    "postHosts": [],
+    "paths": [
+      "/phisher98/TVVVV/refs/heads/main/domains.json"
+    ]
+  },
+  "yoru:videasy": {
+    "hosts": [
+      "api.themoviedb.org",
+      "api.videasy.net",
+      "enc-dec.app"
+    ],
+    "postHosts": [
+      "enc-dec.app"
+    ],
+    "paths": []
+  },
+  "yoru:castle": {
+    "hosts": [
+      "api.hlowb.com",
+      "api.themoviedb.org"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:yflix": {
+    "hosts": [
+      "enc-dec.app"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:vidlink": {
+    "hosts": [
+      "api.themoviedb.org",
+      "enc-dec.app"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:uhdmovies": {
+    "hosts": [
+      "api.themoviedb.org",
+      "raw.githubusercontent.com",
+      "uhdmovies.forum"
+    ],
+    "postHosts": [],
+    "paths": [
+      "/phisher98/TVVVV/refs/heads/main/domains.json"
+    ]
+  },
+  "yoru:showbox": {
+    "hosts": [],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:movieblast": {
+    "hosts": [
+      "api.themoviedb.org",
+      "app.cloud-mb.xyz"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:dahmermovies": {
+    "hosts": [
+      "a.111477.xyz",
+      "api.themoviedb.org"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:mycima": {
+    "hosts": [
+      "api.themoviedb.org",
+      "mycima.red"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:anizone": {
+    "hosts": [
+      "anizone.to",
+      "api.themoviedb.org",
+      "id-mapping-api-malid.hf.space"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:allmovieland": {
+    "hosts": [
+      "allmovieland.one",
+      "api.themoviedb.org"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:hianime": {
+    "hosts": [
+      "api.jikan.moe",
+      "api.themoviedb.org",
+      "id-mapping-api-malid.hf.space"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:dooflix": {
+    "hosts": [
+      "panel.watchkaroabhi.com"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:hdhub4u": {
+    "hosts": [
+      "api.themoviedb.org",
+      "search.hdhub4u.glass"
+    ],
+    "postHosts": [],
+    "paths": []
+  },
+  "yoru:kurage": {
+    "hosts": [
+      "api.themoviedb.org",
+      "graphql.anilist.co",
+      "v3-cinemeta.strem.io"
+    ],
+    "postHosts": [
+      "graphql.anilist.co"
+    ],
+    "paths": []
+  },
+  "yoru:moviesdrive": {
+    "hosts": [
+      "api.themoviedb.org",
+      "new7.moviesdrive.cyou",
+      "raw.githubusercontent.com"
+    ],
+    "postHosts": [],
+    "paths": [
+      "/phisher98/TVVVV/refs/heads/main/domains.json"
+    ]
+  }
+}

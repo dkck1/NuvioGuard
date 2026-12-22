@@ -1,0 +1,20 @@
+✔ strict URL syntax blocks SSRF literals, alternate schemes, userinfo and wildcard suffixes (5.93021ms)
+✔ host allowlist and exact config paths fail closed (2.103637ms)
+✔ manual redirect is validated before the next request (1.329326ms)
+✔ approved relative redirect follows without credentials (1.22688ms)
+✔ blind native redirects rejected (0.354089ms)
+✔ credential and device headers stripped, POST restricted (0.719879ms)
+✔ response bounds, HEAD fallback, cross-origin POST and method denial (0.905802ms)
+✔ metadata single-flight cache and global limits (0.692217ms)
+✔ per-source cap and cooldown (0.789858ms)
+✔ global concurrency limit (24.096293ms)
+✔ output sanitization, no DRM/magnets or private host, strict versus explicit coverage (0.605614ms)
+✔ scheduler ranks quality, deduplicates, and exposes no native modules (1.103141ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 271.028536

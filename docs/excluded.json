@@ -1,0 +1,207 @@
+[
+  {
+    "id": "vidlink",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "videasy",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "showbox",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "moviebox",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "allmovieland",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "hdhub4u",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "uhdmovies",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "moviesmod",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "moviesdrive",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "anizone",
+    "repo": "streamline",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "torrents",
+    "repo": "streamline",
+    "reason": "P2P/magnet disabled by design"
+  },
+  {
+    "id": "moviebox",
+    "repo": "gowaru",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "moviesdrive",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "4khdhub",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "hdhub4u",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "vegamovies",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "castle",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "anizone",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "desiflix",
+    "repo": "cb",
+    "reason": "opaque obfuscation requires manual review"
+  },
+  {
+    "id": "dahmermovies",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "moviebox",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "movix-vf",
+    "repo": "cb",
+    "reason": "opaque obfuscation requires manual review"
+  },
+  {
+    "id": "topcartoons",
+    "repo": "cb",
+    "reason": "opaque obfuscation requires manual review"
+  },
+  {
+    "id": "torrentio",
+    "repo": "cb",
+    "reason": "P2P/magnet disabled by design"
+  },
+  {
+    "id": "vidrock",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "rogmovies",
+    "repo": "cb",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "moviesdrive",
+    "repo": "phisherfork",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "hianime",
+    "repo": "phisherfork",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "4khdhub",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "animepahe",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "bollyflix",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "dahmermovies",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "faselhd",
+    "repo": "ray",
+    "reason": "no explicit HTTPS hosts identified"
+  },
+  {
+    "id": "hdhub4u",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "movieblast",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "movix",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "showbox",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "uhdmovies",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "videasy",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "vidfast",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  },
+  {
+    "id": "vidlink",
+    "repo": "ray",
+    "reason": "duplicate; earlier licensed adapter preferred"
+  }
+]

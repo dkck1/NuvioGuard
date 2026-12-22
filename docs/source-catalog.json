@@ -1,0 +1,5065 @@
+[
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "4khdhub.click",
+        "4khdhub.lol",
+        "api.themoviedb.org",
+        "raw.githubusercontent.com"
+      ],
+      "configPaths": [
+        "/phisher98/TVVVV/refs/heads/main/domains.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/4khdhub.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "65e7dabe9629f1185c046e156941f6cf05312e9c52996c70c24a6b6ddc075a9c",
+    "patchedSha256": "65e7dabe9629f1185c046e156941f6cf05312e9c52996c70c24a6b6ddc075a9c",
+    "formats": [
+      "mkv"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animepahe",
+      "name": "AnimePahe",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "animepahe.com",
+        "animepahe.org",
+        "animepahe.pw",
+        "animepaheproxy.phisheranimepahe.workers.dev",
+        "api.jikan.moe",
+        "api.themoviedb.org",
+        "id-mapping-api-malid.hf.space",
+        "kwik.cx",
+        "pahe.win"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/animepahe.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "3b567b1e8e83d64777b617ee9323f411dab1474c700864058c4444e4f52cf842",
+    "patchedSha256": "3b567b1e8e83d64777b617ee9323f411dab1474c700864058c4444e4f52cf842",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "uhdmovies",
+      "name": "UHDMovies",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "raw.githubusercontent.com",
+        "uhdmovies.forum",
+        "uhdmovies.pink"
+      ],
+      "configPaths": [
+        "/phisher98/TVVVV/refs/heads/main/domains.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/uhdmovies.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "910588acb9a44abb569391dc61643aead09fef349f00887740bb9fa5889bd36e",
+    "patchedSha256": "910588acb9a44abb569391dc61643aead09fef349f00887740bb9fa5889bd36e",
+    "formats": [
+      "mkv"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "moviesmod.cc",
+        "moviesmod.ceo",
+        "raw.githubusercontent.com"
+      ],
+      "configPaths": [
+        "/phisher98/TVVVV/refs/heads/main/domains.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/moviesmod.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "98aeea26aa4511affc468b897dc050ca1d481684fcf712693fb8b1928f7135f8",
+    "patchedSha256": "98aeea26aa4511affc468b897dc050ca1d481684fcf712693fb8b1928f7135f8",
+    "formats": [
+      "mkv"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "dahmermovies",
+      "name": "DahmerMovies",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "a.111477.xyz",
+        "api.themoviedb.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/dahmermovies.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "469a6a06dc8af06013adc7ad966e0082429ad776d4f0dba4e57ec815e3e88bb5",
+    "patchedSha256": "469a6a06dc8af06013adc7ad966e0082429ad776d4f0dba4e57ec815e3e88bb5",
+    "formats": [
+      "mkv"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "mobiledetect.app",
+        "mobiledetects.com",
+        "tv.imgcdn.kim"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/netmirror.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "30c207564c1b85bc0fd01bfc9a4741727593c535b9b13c2702b2c0453326b8f8",
+    "patchedSha256": "30c207564c1b85bc0fd01bfc9a4741727593c535b9b13c2702b2c0453326b8f8",
+    "formats": [],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "streamflix",
+      "name": "StreamFlix",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.streamflix.app",
+        "api.themoviedb.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 2,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/streamflix.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "a9e7deb56fd5b3c93458e01fe7d32a764ee1defe3e88759dcb68f448006ded31",
+    "patchedSha256": "a9e7deb56fd5b3c93458e01fe7d32a764ee1defe3e88759dcb68f448006ded31",
+    "formats": [
+      "mkv"
+    ],
+    "languages": [
+      "en",
+      "hin"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api3.aoneroom.com"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "api3.aoneroom.com"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/moviebox.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "5b3d2c649dc4b5c223e70dd0e0d74fb544f15f99019864d44502dded2c6928d4",
+    "patchedSha256": "5b3d2c649dc4b5c223e70dd0e0d74fb544f15f99019864d44502dded2c6928d4",
+    "formats": [
+      "mp4",
+      "mpd"
+    ],
+    "languages": [
+      "en",
+      "hin",
+      "tam",
+      "tel"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vixsrc",
+      "name": "Vixsrc",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "sub.wyzie.ru",
+        "vixsrc.to"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 3,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/vixsrc.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "c91c43aedb5b489c07a030766fd22550cf8773fce6845f21f4a20c7398efeb94",
+    "patchedSha256": "c91c43aedb5b489c07a030766fd22550cf8773fce6845f21f4a20c7398efeb94",
+    "formats": [],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "dvdplay",
+      "name": "DVDPlay",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "dvdplay.cv",
+        "pixeldrain.net"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 4,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/dvdplay.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "d67399b8f3d221dea530132cbaafc95777469e1f12fed665b7c2d90f5823e195",
+    "patchedSha256": "d67399b8f3d221dea530132cbaafc95777469e1f12fed665b7c2d90f5823e195",
+    "formats": [
+      "mkv"
+    ],
+    "languages": [
+      "mal",
+      "tam",
+      "hin"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "yflix",
+      "name": "YFlix",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "1moviesz.to",
+        "enc-dec.app"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/yflix.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "ca1223b5ee78c12b0cbca6f208e977a14ab78d699893f6225aac04f8b60f8a94",
+    "patchedSha256": "ca1223b5ee78c12b0cbca6f208e977a14ab78d699893f6225aac04f8b60f8a94",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "videasy",
+      "name": "VIDEASY",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "api.videasy.net",
+        "enc-dec.app",
+        "image.tmdb.org",
+        "player.videasy.net"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/videasy.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "3e554771641bd6208cd763c6ee6aa12a06ad858a52d7430cd43571fa9cde068d",
+    "patchedSha256": "3e554771641bd6208cd763c6ee6aa12a06ad858a52d7430cd43571fa9cde068d",
+    "formats": [
+      "m3u8",
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "en",
+      "de",
+      "it",
+      "fr",
+      "hi",
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "mallumv",
+      "name": "MalluMV",
+      "repo": "yoru",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "mallumv.gay",
+        "pixeldrain.net"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/mallumv.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "bd2eb51b581fbc1ff781565964f2b0c6246dec4f80f8033e251b00910ecf6677",
+    "patchedSha256": "bd2eb51b581fbc1ff781565964f2b0c6246dec4f80f8033e251b00910ecf6677",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "ta",
+      "te",
+      "hi",
+      "ml",
+      "kn"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vidlink",
+      "name": "Vidlink",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "enc-dec.app",
+        "vidlink.pro"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/vidlink.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "00389aa68899e4924186a24741e3b0a00cebb12486bf3e91fda6ff47311ae8ea",
+    "patchedSha256": "00389aa68899e4924186a24741e3b0a00cebb12486bf3e91fda6ff47311ae8ea",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vidnest",
+      "name": "Vidnest",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "aesdec.nuvioapp.space",
+        "api.themoviedb.org",
+        "first.vidnest.fun",
+        "flashstream.cc",
+        "lethe399key.com",
+        "vidnest.animanga.fun",
+        "vidnest.fun"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "aesdec.nuvioapp.space"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/vidnest.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "25135c174b05435d6dc8fe5216eb78b836150646ed15a7da65e8e85d70bd1c98",
+    "patchedSha256": "25135c174b05435d6dc8fe5216eb78b836150646ed15a7da65e8e85d70bd1c98",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vidnest-anime",
+      "name": "VidnestAnime",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "aesdec.nuvioapp.space",
+        "api.ani.zip",
+        "api.themoviedb.org",
+        "backend.vidnest.fun",
+        "graphql.anilist.co",
+        "vidnest.fun"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "aesdec.nuvioapp.space",
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/vidnest-anime.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "7613343c5da60daeafe3be8882b3a7636c0ff4db3e62f22831a715f0d01e7b27",
+    "patchedSha256": "7613343c5da60daeafe3be8882b3a7636c0ff4db3e62f22831a715f0d01e7b27",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "cinevibe",
+      "name": "Cinevibe",
+      "repo": "yoru",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "cinevibe.asia"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 0,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/cinevibe.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "e1549e3093c7b378c12ea2227c07090f6a50376e139979446e2a96f27e3e119a",
+    "patchedSha256": "e1549e3093c7b378c12ea2227c07090f6a50376e139979446e2a96f27e3e119a",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "cinemacity",
+      "name": "CinemaCity",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "cinemacity.cc"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 1,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/cinemacity.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "e3a5ca37785b04610a23a44a509dabf134c9154a35dd91d3070f3766029b5792",
+    "patchedSha256": "e3a5ca37785b04610a23a44a509dabf134c9154a35dd91d3070f3766029b5792",
+    "formats": [
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ta",
+      "te",
+      "id",
+      "pl",
+      "ar"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "castle",
+      "name": "Castle",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.hlowb.com",
+        "api.themoviedb.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/castle.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "43c70c0cad61e4f16fe3d114a87045d6aeb71047dda1d104f31d055a129ce135",
+    "patchedSha256": "43c70c0cad61e4f16fe3d114a87045d6aeb71047dda1d104f31d055a129ce135",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ta",
+      "te",
+      "ml",
+      "kn"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "showbox",
+      "name": "ShowBox",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "id-mapping-api-showbox-proxy.hf.space",
+        "www.febbox.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/showbox.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "95a080c30f77d7dd9f7bd151d0d4f976164328cd1ce61cecad330199e91c2683",
+    "patchedSha256": "95a080c30f77d7dd9f7bd151d0d4f976164328cd1ce61cecad330199e91c2683",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "new6.hdhub4u.fo",
+        "raw.githubusercontent.com",
+        "search.hdhub4u.glass"
+      ],
+      "configPaths": [
+        "/phisher98/TVVVV/refs/heads/main/domains.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/hdhub4u.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "9c1149723e462761700eb5f67d19271225bbf29d2c4670d60314b77361a98c21",
+    "patchedSha256": "9c1149723e462761700eb5f67d19271225bbf29d2c4670d60314b77361a98c21",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hin"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "allmovieland",
+      "name": "AllMovieLand",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "allmovieland.one",
+        "api.themoviedb.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/allmovieland.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "d1b156dffd03425f57e3ac042ddadf05edc56d834be0134a013abf8e54b9bf9b",
+    "patchedSha256": "d1b156dffd03425f57e3ac042ddadf05edc56d834be0134a013abf8e54b9bf9b",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ta",
+      "te"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "dooflix",
+      "name": "DooFlix",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "molop.art",
+        "panel.watchkaroabhi.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/dooflix.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "0e8ad342ffe970ea100695f521f10bdf880d869aa9228713a0848a20dc9bd412",
+    "patchedSha256": "0e8ad342ffe970ea100695f521f10bdf880d869aa9228713a0848a20dc9bd412",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "app.cloud-mb.xyz"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/movieblast.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "8fc6c9c3b021df2df2430dbd2559aece034cea02c5f0f9d4d514eebbb394584c",
+    "patchedSha256": "8fc6c9c3b021df2df2430dbd2559aece034cea02c5f0f9d4d514eebbb394584c",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "te",
+      "hi",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "mycima",
+      "name": "MyCima",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "dood.re",
+        "mycima.red"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/mycima.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "d2b77225d84c2929f5a4f1c90f1de3b43f45628c70543df2451f21d7c87cc6bd",
+    "patchedSha256": "d2b77225d84c2929f5a4f1c90f1de3b43f45628c70543df2451f21d7c87cc6bd",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "ar"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "new3.moviesdrives.my",
+        "new7.moviesdrive.cyou",
+        "raw.githubusercontent.com"
+      ],
+      "configPaths": [
+        "/phisher98/TVVVV/refs/heads/main/domains.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/moviesdrive.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "73098d13964fbeca2b19a3c80782a27b08129898b8da5a82f9b8088f37168d68",
+    "patchedSha256": "73098d13964fbeca2b19a3c80782a27b08129898b8da5a82f9b8088f37168d68",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hin"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "hianime",
+      "name": "HiAnime",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.jikan.moe",
+        "api.themoviedb.org",
+        "id-mapping-api-malid.hf.space",
+        "megacloud.bloggy.click",
+        "megaplay.buzz",
+        "vidwish.live"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/hianime.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "d6b79c8d8e8e19d4362d33cdd8a9107e425ce1eeefb55b56f8ec8b961126e09f",
+    "patchedSha256": "d6b79c8d8e8e19d4362d33cdd8a9107e425ce1eeefb55b56f8ec8b961126e09f",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "kurage",
+      "name": "Kurage",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "graphql.anilist.co",
+        "kurage.live",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/kurage.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "87bbb1d8359caec9c7b98f22c9a88a9045c8bb1b5c0780a0e04842ab62bbabdb",
+    "patchedSha256": "87bbb1d8359caec9c7b98f22c9a88a9045c8bb1b5c0780a0e04842ab62bbabdb",
+    "formats": [
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "anizone",
+      "name": "AniZone",
+      "repo": "yoru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "anizone.to",
+        "api.jikan.moe",
+        "api.themoviedb.org",
+        "id-mapping-api-malid.hf.space"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 5,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-providers-main/providers/anizone.js",
+    "upstream": "https://github.com/yoruix/nuvio-providers",
+    "commit": "ed38d1aee0024f56479369c9423fefb278e0b62a",
+    "license": "GPL-3.0",
+    "sha256": "0dbdc78b24804babc29f0674da00a46e7b7915ebb5278d58790439d4ba03690b",
+    "patchedSha256": "0dbdc78b24804babc29f0674da00a46e7b7915ebb5278d58790439d4ba03690b",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "hexa",
+      "name": "Hexa",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "enc-dec.app",
+        "hexa.su",
+        "opensubtitles.stremio.homes",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com",
+        "theemoviedb.hexa.su"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/hexa.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "45e697954f982022a0ed7207548b016e0e714cbf1ff28630df02d0bb7ffdcb0a",
+    "patchedSha256": "45e697954f982022a0ed7207548b016e0e714cbf1ff28630df02d0bb7ffdcb0a",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vidzee",
+      "name": "Vidzee",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "player.vidzee.wtf"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/vidzee.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "0ecaf7a28dfe788c729d6724370cd1b8d838a0bae4bf4541c3bcf21085c20b94",
+    "patchedSha256": "0ecaf7a28dfe788c729d6724370cd1b8d838a0bae4bf4541c3bcf21085c20b94",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vidrock",
+      "name": "Vidrock",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "opensubtitles.stremio.homes",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com",
+        "vidrock.ru"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/vidrock.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "5b7461afbc954ad93ddb10c94e14ea696b031bf3c6f732797220ac3095a82912",
+    "patchedSha256": "5b7461afbc954ad93ddb10c94e14ea696b031bf3c6f732797220ac3095a82912",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vidfast",
+      "name": "VidFast",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "enc-dec.app",
+        "vidfast.vc"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/vidfast.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "72283c6d1b7392634f226fd7e237940b42b1a9b5f6bdf2eaa220e5cb8b5489a8",
+    "patchedSha256": "72283c6d1b7392634f226fd7e237940b42b1a9b5f6bdf2eaa220e5cb8b5489a8",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vidcore",
+      "name": "Vidcore",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "enc-dec.app",
+        "vidcore.io"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/vidcore.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "ab6b055b61e8df67dbc1ee64eb574309198529f5394208d4ac2f4e4975d0889a",
+    "patchedSha256": "ab6b055b61e8df67dbc1ee64eb574309198529f5394208d4ac2f4e4975d0889a",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vaplayer",
+      "name": "VaPlayer",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "nextgencloudfabric.com",
+        "streamdata.vaplayer.ru"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/vaplayer.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "a66735a81a12ea3b5d312d620fa7005e1d35c0c49fba32ff46573c00f835fc42",
+    "patchedSha256": "a66735a81a12ea3b5d312d620fa7005e1d35c0c49fba32ff46573c00f835fc42",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "primesrc",
+      "name": "PrimeSrc",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "opensubtitles.stremio.homes",
+        "primesrc.me",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/primesrc.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "4c0b6d4929c91b6b422f61041312fc12678f87b98cd2d01782a8c9b5be3f8fa3",
+    "patchedSha256": "4c0b6d4929c91b6b422f61041312fc12678f87b98cd2d01782a8c9b5be3f8fa3",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "cinejoy",
+      "name": "Cinejoy",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.shegu.st",
+        "api.themoviedb.org",
+        "cinejoy.to",
+        "enc-dec.app",
+        "opensubtitles.stremio.homes",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/cinejoy.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "0f40ac27cbe32616f0bc5e73102380673d86976053be30f4817fb446f375ae89",
+    "patchedSha256": "0f40ac27cbe32616f0bc5e73102380673d86976053be30f4817fb446f375ae89",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "hdhub",
+      "name": "4KHDHub",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.gofile.io",
+        "api.themoviedb.org",
+        "opensubtitles.stremio.homes",
+        "raw.githubusercontent.com",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com"
+      ],
+      "configPaths": [
+        "/SaurabhKaperwan/Utils/refs/heads/main/urls.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/hdhub.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "57e75c1046e8f18e47c8698ce769870b05154f03cd952c736bf8f666231c584e",
+    "patchedSha256": "57e75c1046e8f18e47c8698ce769870b05154f03cd952c736bf8f666231c584e",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vegamovies",
+      "name": "VegaMovies",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.gofile.io",
+        "api.themoviedb.org",
+        "opensubtitles.stremio.homes",
+        "raw.githubusercontent.com",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com"
+      ],
+      "configPaths": [
+        "/SaurabhKaperwan/Utils/refs/heads/main/urls.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/vegamovies.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "6fb703a2349429fcf7b004c4864d12afb4e65f8aa9555069b4c07a747b92ed19",
+    "patchedSha256": "6fb703a2349429fcf7b004c4864d12afb4e65f8aa9555069b4c07a747b92ed19",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "rogmovies",
+      "name": "RogMovies",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.gofile.io",
+        "api.themoviedb.org",
+        "opensubtitles.stremio.homes",
+        "raw.githubusercontent.com",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com"
+      ],
+      "configPaths": [
+        "/SaurabhKaperwan/Utils/refs/heads/main/urls.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/rogmovies.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "6d7be04c1e56e54e549179bdb89994ad52b660008bcfde5291b6fe69b2f0095c",
+    "patchedSha256": "6d7be04c1e56e54e549179bdb89994ad52b660008bcfde5291b6fe69b2f0095c",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "bollyflix",
+      "name": "Bollyflix",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.gofile.io",
+        "api.themoviedb.org",
+        "opensubtitles.stremio.homes",
+        "raw.githubusercontent.com",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com",
+        "web.sidexfee.com"
+      ],
+      "configPaths": [
+        "/SaurabhKaperwan/Utils/refs/heads/main/urls.json"
+      ],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/bollyflix.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "16dbe2406804d2ab4cc4fc35f2291d820110b1cd41d1e227fd2a4a7c7bd105be",
+    "patchedSha256": "16dbe2406804d2ab4cc4fc35f2291d820110b1cd41d1e227fd2a4a7c7bd105be",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "anidb",
+      "name": "AniDB",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "anidb.app",
+        "api.themoviedb.org",
+        "opensubtitles.stremio.homes",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/anidb.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "f1b35d3054afdfd5ff668215b710725f185ff6ec2574fb2dbd8c7a8968f04aff",
+    "patchedSha256": "f1b35d3054afdfd5ff668215b710725f185ff6ec2574fb2dbd8c7a8968f04aff",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "ja",
+      "ko"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "just4anime",
+      "name": "Just4Anime",
+      "repo": "streamline",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.gofile.io",
+        "api.just4anime.online",
+        "api.themoviedb.org",
+        "graphql.anilist.co",
+        "just4anime.online",
+        "opensubtitles.stremio.homes",
+        "raw.githubusercontent.com",
+        "sub.wyzie.io",
+        "subsense.nepiraw.com"
+      ],
+      "configPaths": [
+        "/SaurabhKaperwan/Utils/refs/heads/main/urls.json"
+      ],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/Streamline-main/providers/just4anime.js",
+    "upstream": "https://github.com/itsmeadarsh2008/Streamline",
+    "commit": "27c2cb2c864a056003241c48a26ede5a7cff037a",
+    "license": "AGPL-3.0",
+    "sha256": "8e375c90d37b001e393bee388d43aef0d6179c37f5e4b4f6c5875af97a4c0ac5",
+    "patchedSha256": "8e375c90d37b001e393bee388d43aef0d6179c37f5e4b4f6c5875af97a4c0ac5",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "1jour1film",
+      "name": "1jour1film",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "1jour1film1226.cfd",
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "cetaitmieuxavant.website",
+        "fr.splayer.site",
+        "fsvid.lol",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "my.mail.ru",
+        "ok.ru",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/1jour1film.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "31a2997d7315ca89851915e81487b85b108f28f2f5bdda31682cd14667f809fe",
+    "patchedSha256": "31a2997d7315ca89851915e81487b85b108f28f2f5bdda31682cd14667f809fe",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "anime-ultime",
+      "name": "Anime-Ultime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "v5.anime-ultime.net",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/anime-ultime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "b4034ef5e6e95ae004f7ca59a18d55d7e5d9d883ce88d9d8f7f65e9241e8d410",
+    "patchedSha256": "f9d151f05b20e826358405f1386b573f4aa8f8590f1163d9b879a1ce93e92c70",
+    "formats": [
+      "mp4"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "anime-sama",
+      "name": "Anime-Sama",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/anime-sama.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "edc57c9263dc15bcaeca3299fc99c344016cebf36e5bcbf1051de62ebc8f8862",
+    "patchedSha256": "e1584f2014b747b64165f59492348f9ba161166be1d9fe046eaf66af5eacdf96",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "animesama-co",
+      "name": "AnimeSama.co (DLE Mirror)",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "animesama.co",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/animesama-co.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "25e76dee0f3839d3f43f49bda07b97f6974c9dbaa1eb5ea8b85205aa086c2412",
+    "patchedSha256": "20fed7874edf149bb32626e5ed273979d2cd3e8d9bf2bcd6691f67335fdde210",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animesultra",
+      "name": "AnimesUltra",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "my.mail.ru",
+        "ok.ru",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "ww.animesultra.space",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/animesultra.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "560536f3c138afa870f4e100b76a74f818099968e8f2316112e4145758ab3157",
+    "patchedSha256": "560536f3c138afa870f4e100b76a74f818099968e8f2316112e4145758ab3157",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animevostfr",
+      "name": "AnimeVOSTFR",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "animevostfr.org",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "secured.lol",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/animevostfr.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "4622b01fe37b7b11f53ba9cbf8846704f328a048f452cbd66d3712d071a8a5e8",
+    "patchedSha256": "a963a3c6888c63fa69e41cce6c394192e40e69eaeaba0526a8db52bfe5a36abe",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "animoflix",
+      "name": "AnimoFlix",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "animoflix.to",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/animoflix.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "bcdee4f91a21ab7a9b95d0dd306bd4f15e6cd75c7c4fd1b4a8471e6a857b33d2",
+    "patchedSha256": "51b6588e5b804d83d15474c245c9f126db4cad6a00687c884631306e5f249de7",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "coflix",
+      "name": "Coflix",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "coflix.gold",
+        "coflix.wiki",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/coflix.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "d0a00be0bfec3bf00ca3d22b510cf25622d65a0dba03c38e2486334d1b5e2ac3",
+    "patchedSha256": "0c41efe93fc9267db03a6a4083073e1a94144885d01b21ad91801c84982f6bdf",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "french-anime",
+      "name": "French-Anime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "coflix.gold",
+        "coflix.wiki",
+        "french-anime.com",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/french-anime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "3071e973b129ea5c823464229174a5b6c61e51abeac0df692dfe039aeb145cb3",
+    "patchedSha256": "75cd032eae1429338d3f18af34353d6f1daf0a996f3c9cf3c8ea2544d5dcc6b2",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "dulourd",
+      "name": "DuLourd",
+      "repo": "gowaru",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.dulourd.hair",
+        "www.dulourd.net",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/dulourd.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "2898d7a506fcde99edc09ff6827bfd9747595e32f96bd043406a86dfb0976e16",
+    "patchedSha256": "54ba6e287462e2004a5ba14d02aac94ac068f9f48f5afae330de7c58a91b421a",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "flemmix",
+      "name": "Flemmix",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "flemmix.me",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/flemmix.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "cf20b705fb03f8097d41c220236dec844b7e06806aea935f254cc214092404eb",
+    "patchedSha256": "de9e65aaf4b828547ab75ead8a8a004cd3c387638b440268eaf76df995fa3345",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "fluneo",
+      "name": "Fluneo",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "myfluneo.eu",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "r.jina.ai",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/fluneo.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "5e6b8822dc7b5df15400b629540e4248b96e94ebcfb160df6c825e02a9cd9ad7",
+    "patchedSha256": "acab554bc567fe0104487f5c49e5e2cfabcb70d98f815d0ad82e36215e2c8188",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "french-manga",
+      "name": "French-Manga",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "w16.french-manga.net",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/french-manga.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "692f2bc49c6d783a2136a6589a0233e3f792d84a8c1f56c2bf1f90622d3b7f40",
+    "patchedSha256": "3a4a6a6570fe7d4a81031d37eb57747022a49000a70f558dcacd6bc8138c4a0c",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "voiranime-homes",
+      "name": "VoirAnime.homes",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "voiranime.homes",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/voiranime-homes.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "c4b3a2e20d3e9ae3e6e85da5b8c0a3a36a128851c0771c114ac59107f5193896",
+    "patchedSha256": "d12b7fc7833ffb9560a8ef6f213d4f55d28aca75f1e252f2c08eaea02f28cd39",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "frenchstream",
+      "name": "Frenchstream",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "french-stream.net",
+        "french-stream.one",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/frenchstream.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "379e728e10ec4cc04718f139e3614e1219407178586758610cdd03a4085c9901",
+    "patchedSha256": "4deb116621b556d9489de23821584e8ec2fe0e2a8e617f681f297b2c1d8870eb",
+    "formats": [
+      "mp4",
+      "mkv",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "movix",
+      "name": "Movix",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.movix.fun",
+        "api.movix.miami",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "movix.fun",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/movix.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "30a4756dc9efc573837126bdb75a03e54eccdf280b2af8f1804880e581e66487",
+    "patchedSha256": "1fa0e86672a270cded3f244ce5469d5fe2cf386d5f4eef744b71ecbaac9578fc",
+    "formats": [
+      "mp4",
+      "mkv",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "mugiwarastream",
+      "name": "Mugiwara-no-Streaming",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.mugiwara-no-streaming.com",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/mugiwarastream.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "ab9961a1f89aa86171ef5028a9c0bc8f8c5824d0ae77f31e4e443a82075122d0",
+    "patchedSha256": "d9b9761f4cc5522eee4f381b28c31e2b87934599fa76ff5d4647c0971dc45b6f",
+    "formats": [
+      "mp4",
+      "mkv",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "sekai",
+      "name": "Sekai",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sekai.one",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/sekai.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "34fd4e95f047fbd62b0025848a15b851fb345421fcad4ee089bc4e5873b7bd54",
+    "patchedSha256": "603e2da2d099ad26a70a5d60d6078afa7df7e584ad2e765065098eff318637ac",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "voiranime",
+      "name": "VoirAnime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "voiranime.cx",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/voiranime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "a50d6c6d036dcbb805e23f3a6fd45e7c3858985a143df6c7a73b8ccfac862833",
+    "patchedSha256": "c8536a19e9cbb2067e2b6505f80b08d992e6eed8a9d0c66b6e10edf95c545a5e",
+    "formats": [
+      "mp4",
+      "mkv",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "voiranime-one",
+      "name": "VoirAnime (Anisama)",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/voiranime-one.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "8784f22faddcd7924914c54cfc4a9a0194222d817ca3b367a97568bbaa85fc75",
+    "patchedSha256": "66b7c9437525974a2019818097b7479d86dc20c4951dd96ef5b6bbabd5776ff7",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "voiranime-be",
+      "name": "VoiranimeBE",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "voiranime.be",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/voiranime-be.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "a2828a677ca836d9953702e5dd896efca2024d317765c503ce0b1c26c7c66caf",
+    "patchedSha256": "4e55f48657360dac2f3fa9f6d22ad5113ec962e151a4c70b1927ceaa4cd590be",
+    "formats": [],
+    "languages": [
+      "fr",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "jetanimes",
+      "name": "Jetanimes",
+      "repo": "gowaru",
+      "types": [
+        "tv",
+        "movie"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "jetanimes.com",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "on.jetanimes.com",
+        "openjsf.org",
+        "playmogo.com",
+        "secured.lol",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/jetanimes.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "c7a3b6f700c17fceeedfccdba930233b59668f943b1bf3c4ca906577f1acda50",
+    "patchedSha256": "cd3facec9e4bb17a21d098ab623880318fe5a50f0932dbdb4c2bee63139f3302",
+    "formats": [],
+    "languages": [
+      "ja",
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "senanimes",
+      "name": "SenAnimes",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "senanimes.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/senanimes.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "c9b9f9b8f3783854aaee1ca7c779f27766d338adbba229cb0603981d32b2bbe7",
+    "patchedSha256": "f21430b9aa525b626d49b2454cc0e7a7819571decf61b8f84940a71fee544d83",
+    "formats": [],
+    "languages": [
+      "fr",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animesite",
+      "name": "AnimeSite",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "animesite.fr",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "secured.lol",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/animesite.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "45050dcc024f50479d1a97b721b378f2208ad837b551e4e3687f4f5a3bafc818",
+    "patchedSha256": "a0c8c4117848d52f1ebd452f9743a83673a8b72e4adbd66a8b41e49aca564c7e",
+    "formats": [],
+    "languages": [
+      "fr",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "voiranime-rip",
+      "name": "VoirAnime.rip",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "voiranime.rip",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/voiranime-rip.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "8281e7a17c3c56db6949154cfc13675ae416158db13b5e37a45570f6a796376f",
+    "patchedSha256": "72c81e6f892df70abac9aeef6fad03d9698797048de3734aca5a6e5915fd828e",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "vostfree",
+      "name": "Vostfree",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "dood.to",
+        "fembed.com",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "iframedream.com",
+        "ipv4.vostfree.ws",
+        "kaztube.kz",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "myvi.ru",
+        "npms.io",
+        "ok.ru",
+        "oneupload.to",
+        "openjsf.org",
+        "playmogo.com",
+        "rutube.ru",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "uqload.is",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidmoly.to",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "voe.sx",
+        "wookafr.center",
+        "www.myvi.ru",
+        "www.myvi.tv",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/vostfree.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "9fe0b36267a28627ec9fca8bae65601737950b4b9bbeb95dbc01dbe59d3157e4",
+    "patchedSha256": "7ec3b4bd7b5fff9b67b41ec07a97adcb7ef857268852a5ff0347abcf50be27de",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "nakios",
+      "name": "Nakios",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "nakios.live",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/nakios.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "7a45ae6dadcb8534a55d457af4b294f504e2f4d66d38335a5c36ccd54f8448f4",
+    "patchedSha256": "c3576a6b40d3cb9af1e6a301b47d5e147c130d704e5dbf63837b50028fef91b0",
+    "formats": [
+      "mp4"
+    ],
+    "languages": [
+      "fr",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "timeout",
+    "spec": {
+      "id": "papadustream",
+      "name": "Papadustream",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "github.com",
+        "lodash.com",
+        "npms.io",
+        "openjsf.org",
+        "papadustream.club",
+        "v3-cinemeta.strem.io",
+        "www.papadustream.club"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/papadustream.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "1e76be06cc8ebe0725b0d9d04939aa892a125ec947089f3fe5ce4659f028437c",
+    "patchedSha256": "29ab64c2e00b62ba41ffe79e12d0709d189a8fc4ba306085b1ac3ce1d52809e9",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "fr",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "wookafr",
+      "name": "Wookafr",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.boston",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/wookafr.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "199460d06b46266e1f30fae196f568d48490219466e6bf3d452f060312543377",
+    "patchedSha256": "b3a516e3045b67c3d33505eac99a132fe5941e0c6ea475d3430ebc30adfdb252",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "streamzo",
+      "name": "StreamZo",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "streamzo.fr",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/streamzo.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "902fd4fd5a0bcc79c457d7b38c391dbd6bcb6284fc2b629531081f593debdb52",
+    "patchedSha256": "c14aed51bea3d0114156f2534304739835d9d65d4b4cc3969ddc588cb4310b85",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "waveanime",
+      "name": "WaveAnime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lodash.com",
+        "npms.io",
+        "openjsf.org",
+        "waveanime.fr"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/waveanime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "723f8759198d65786082d927bef34fc2ed8ef694f6525d7b183d5f3368297d50",
+    "patchedSha256": "a5e297f43d334fd5bf9c545565f0318b2a8a70222ff9dd92ca1b1526d787e718",
+    "formats": [
+      "dash"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "neko-sama",
+      "name": "Neko-Sama",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "animes-sama.su",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "neko-sama.fr",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/neko-sama.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "583d4de87b4be1379947e09e3615f46ce465d4855879630de5d871a3aaba19d4",
+    "patchedSha256": "1cc490b10ad2579a31e8dfa96d72e8bcf6b762253214a245894a5c451868338d",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "franime",
+      "name": "Franime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.franime.fr",
+        "api.themoviedb.org",
+        "franime.fr",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "secured.lol",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/franime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "02a5f1576323490d98b4ca4289a23b86b750d1ee82a0b690af56c6acf487ec09",
+    "patchedSha256": "4a664360368bd66fa98a7326ca81402c0fcbe047b78b141b601cfe38996ab655",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "voirdrama",
+      "name": "Voirdrama",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "voirdrama.to",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/voirdrama.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "d5c6cb400aae45edc0600a0b2c72506b2dc5328b1fa7b3a2f184d893adbd38f9",
+    "patchedSha256": "9432326c1beeccacb2315d4d60b1f0718e09eec06d059a0b61fbcfc5a01b46b1",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "fullanime",
+      "name": "FullAnime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.fullanime.fr",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/fullanime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "ffb067934eb870771d9edd50b67453ab7eeed09d89c5e47c3a3ab781f200ab10",
+    "patchedSha256": "b276ed131e8949ba995ee2f3358d36d6108754aa9acdfc8f39b026797dead4ea",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "aniverse",
+      "name": "Aniverse",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "aniverse.fr",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fsvid.lol",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "my.mail.ru",
+        "ok.ru",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/aniverse.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "9bb7880020fd07f2dafb239af84210a96022d196f24e1cd8500b61741c2bdc2e",
+    "patchedSha256": "9bb7880020fd07f2dafb239af84210a96022d196f24e1cd8500b61741c2bdc2e",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "fr",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animevost-fr",
+      "name": "AnimeVOST.fr",
+      "repo": "gowaru",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "animevost.fr",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "gupload.site",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/animevost-fr.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "f672a2a4a6194275d8c432ff05d33e7c7fb10c7930139a46c157b190f3105b1b",
+    "patchedSha256": "33b89ae43287967320cf37eac74440d2528b0c3bb5ff5593a56a8f3d7c422872",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "webflix",
+      "name": "Webflix",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "fluxora.sbs",
+        "frembed.best",
+        "frembed.cyou",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "heiwastream.fr",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "webflix.art",
+        "wookafr.center",
+        "wwembed.wavewatch.cc",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/webflix.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "5f726ee14b748e4317a82667d3059efe566b97c52a265d3e900970a3ed537f79",
+    "patchedSha256": "49f572988524f2a7ddf6b284c1df086b4651a4dbda7d29e2c55a4feafbcca5d2",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "flixvision",
+      "name": "FlixVision",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.wecollege.net",
+        "db.wecollege.net",
+        "www.vidy.st"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/flixvision.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "111b46ee4e9dde1c5f38d1c0fa12663d939a51f6238ac3ed038ba299edc8ab79",
+    "patchedSha256": "111b46ee4e9dde1c5f38d1c0fa12663d939a51f6238ac3ed038ba299edc8ab79",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "dessinanime",
+      "name": "DessinAnime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "dessinanime.cc",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "relay.dessinanime.cc",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/dessinanime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "3f06b0fca87a24a089dfb52c0a0b66f6451714968e11d4337b37fdbe18361271",
+    "patchedSha256": "8039916d23dd16f076ba74e067305558d61b54dd58a0edaee9f425ccb4327f0f",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "toonanime",
+      "name": "ToonAnime",
+      "repo": "gowaru",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "2captcha.com",
+        "animes-api-production.up.railway.app",
+        "api.capsolver.com",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "fsvid.lol",
+        "github.com",
+        "graphql.anilist.co",
+        "kitsu.io",
+        "lecteur2.xtremestream.xyz",
+        "lecteurvideo.com",
+        "lodash.com",
+        "megaplay.buzz",
+        "my.mail.ru",
+        "npms.io",
+        "ok.ru",
+        "openjsf.org",
+        "playmogo.com",
+        "r.jina.ai",
+        "sendvid.com",
+        "streamtape.com",
+        "up4fun.top",
+        "v3-cinemeta.strem.io",
+        "v3.toonanimetv.com",
+        "video.sibnet.ru",
+        "vidmoly.biz",
+        "vidoza.net",
+        "vidzy.live",
+        "vk.com",
+        "wookafr.center",
+        "www.myvi.ru",
+        "younetu.org"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/gowaru-nuvio-providers-main/providers/toonanime.js",
+    "upstream": "https://github.com/Gowaru/gowaru-nuvio-providers",
+    "commit": "923e587748910a9f8e077783338ea4da7b2c4686",
+    "license": "GPL-3.0",
+    "sha256": "31f473ea84a13e988ca3a5ee92176bc8731ea889ba297b8938a2c0438fc9581f",
+    "patchedSha256": "433dbfafa3b64ed74cb4ba763dc1e52ad9cd5ced69c033ec6e41b2f06568b8cb",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "fr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "dahmermovies-tv",
+      "name": "Dahmermovies-TV",
+      "repo": "cb",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "st.111477.xyz",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/dahmermovies-4k.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "dd6b49a736e9322989957b0ad444335cef3798fb8126b5bb4f4a639531343548",
+    "patchedSha256": "dd6b49a736e9322989957b0ad444335cef3798fb8126b5bb4f4a639531343548",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "reanime",
+      "name": "Reanime",
+      "repo": "cb",
+      "types": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "arm.haglund.dev",
+        "flixcloud.cc",
+        "graphql.anilist.co",
+        "reanime.cz",
+        "reanime.to",
+        "reanime.wtf",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/reanime.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "401bffc0b71993dd8f651c1972be19211d4cf3d758460cb2ab73e77fe6ae5fb6",
+    "patchedSha256": "401bffc0b71993dd8f651c1972be19211d4cf3d758460cb2ab73e77fe6ae5fb6",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "ja",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animeworld",
+      "name": "AnimeWorld",
+      "repo": "cb",
+      "types": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "enc-dec.app",
+        "play.zephyrix.org",
+        "player.abyssplayer.com",
+        "playhydrax.com",
+        "short.icu",
+        "watchanimeworld.one"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/animeworld.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "c5210177b7d5d028138fe6d0a42907b93f84c466d202f4c602e596e68441e90b",
+    "patchedSha256": "c5210177b7d5d028138fe6d0a42907b93f84c466d202f4c602e596e68441e90b",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "ja",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "repo": "cb",
+      "types": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "animesalt.cx",
+        "api.tmdb.org",
+        "enc-dec.app",
+        "player.abyssplayer.com",
+        "playhydrax.com",
+        "short.icu",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/animesalt.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "091344f44c07fcb6451a59fc254d4be9d7f90259ebd7ccef90650cf123878e23",
+    "patchedSha256": "091344f44c07fcb6451a59fc254d4be9d7f90259ebd7ccef90650cf123878e23",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "ja",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "anizen",
+      "name": "AniZen",
+      "repo": "cb",
+      "types": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "anikoto.net",
+        "anizen-api.vgdz6n57j7.workers.dev",
+        "api.tmdb.org"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/anizen.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "b0b4686c01336cc01eaa68b53e3628589676aff5f1b5001642af2c38f1d39c52",
+    "patchedSha256": "b0b4686c01336cc01eaa68b53e3628589676aff5f1b5001642af2c38f1d39c52",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "ja",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "anikage",
+      "name": "AniKage",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "anikage.cc",
+        "api.tmdb.org",
+        "og.bakayaro.live",
+        "v3-cinemeta.strem.io",
+        "worker.zendax.me"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/anikage.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "f0ba364ba76e0b126f68358256a569d6822635a6ab294efbe01815511df3da89",
+    "patchedSha256": "f0ba364ba76e0b126f68358256a569d6822635a6ab294efbe01815511df3da89",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "toonstream",
+      "name": "ToonStream",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "abyssplayer.com",
+        "api.tmdb.org",
+        "cdn.jsdelivr.net",
+        "enc-dec.app",
+        "playhydrax.com",
+        "ravok.buzz",
+        "rubystm.com",
+        "short.icu",
+        "tooniboy.xyz",
+        "toonstream.us",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/toonstream.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "e01eda45ca5eabc410a8b3e1f7e56d6519c381916034386263c5e61ed303f921",
+    "patchedSha256": "e01eda45ca5eabc410a8b3e1f7e56d6519c381916034386263c5e61ed303f921",
+    "formats": [
+      "m3u8",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "hdplay4u",
+      "name": "HDPlay4u",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "hdplay4u.tv",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/hdplay4u.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "d1ff09368289a030702c3f7c3e38f3d0593b5730e88f153576c6174a88051821",
+    "patchedSha256": "d1ff09368289a030702c3f7c3e38f3d0593b5730e88f153576c6174a88051821",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "anikoto",
+      "name": "Anikoto",
+      "repo": "cb",
+      "types": [
+        "anime",
+        "tv",
+        "movie"
+      ],
+      "hosts": [
+        "anikoto.net",
+        "api.tmdb.org",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/anikoto.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "4b4cc5f348553a615a22395cb890dee75830a77c11a7fb8a03386c6c44b050f8",
+    "patchedSha256": "4b4cc5f348553a615a22395cb890dee75830a77c11a7fb8a03386c6c44b050f8",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "ja",
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "gokuhd",
+      "name": "GokuHD",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "cdn.jsdelivr.net",
+        "gokuhd.my",
+        "pixeldrain.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/gokuhd.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "97ae686901300785d76226bdb78f0f453d8775537b4656f45c81630152daebe1",
+    "patchedSha256": "97ae686901300785d76226bdb78f0f453d8775537b4656f45c81630152daebe1",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "hi",
+      "en",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "vegaplay",
+      "name": "VegaPlay",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "v3-cinemeta.strem.io",
+        "vegaplay.im"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/vegaplay.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "a85bb42daa5dfc73b0808160d9347dbcbca7b6099c4bf6cba809a2b7e84ef336",
+    "patchedSha256": "a85bb42daa5dfc73b0808160d9347dbcbca7b6099c4bf6cba809a2b7e84ef336",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ta",
+      "te"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "animesky",
+      "name": "AnimeSky",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "animesky.app",
+        "api.tmdb.org",
+        "enc-dec.app",
+        "player.abyssplayer.com",
+        "playhydrax.com",
+        "short.icu",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "enc-dec.app"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/animesky.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "d5b308fd6cbc32f007b7b2faaaff39518b43dd35da73b814bfbb8e3d4ae74609",
+    "patchedSha256": "d5b308fd6cbc32f007b7b2faaaff39518b43dd35da73b814bfbb8e3d4ae74609",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "hi",
+      "ta",
+      "te",
+      "ml",
+      "en",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "play4u",
+      "name": "Play4u",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "play4u.org",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/play4u.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "7837b627ffd27902314fe348e24230549167f884bf44c236bd2ac632dd27b383",
+    "patchedSha256": "7837b627ffd27902314fe348e24230549167f884bf44c236bd2ac632dd27b383",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ta",
+      "te"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "tungtube",
+      "name": "TungTube",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "media.tung.download",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/tungtube.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "a31d0e8156d3a6d4b24a9d2ab3a01620da479cd654cf2c027c718d5b4ce21818",
+    "patchedSha256": "a31d0e8156d3a6d4b24a9d2ab3a01620da479cd654cf2c027c718d5b4ce21818",
+    "formats": [
+      "mkv",
+      "mp4"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "flixtrz",
+      "name": "Flixtrz",
+      "repo": "cb",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.tmdb.org",
+        "flixtrz.com",
+        "v3-cinemeta.strem.io"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/cb-providers-main/providers/flixtrz.js",
+    "upstream": "https://github.com/SA7ANI/cb-providers",
+    "commit": "0d196491036f51c5246185c37fc1a0c76bb1c9e1",
+    "license": "GPL-3.0",
+    "sha256": "ea74171f9785bde308175cf6ccb14c563b501eab7ee6d24ea0c78f0879f42fe8",
+    "patchedSha256": "ea74171f9785bde308175cf6ccb14c563b501eab7ee6d24ea0c78f0879f42fe8",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "xdmovies",
+      "name": "XDMovies",
+      "repo": "phisherfork",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "new.xdmovies.wtf",
+        "pixeldrain.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/phisher-nuvio-providers-main/src/providers/xdmovies.js",
+    "upstream": "https://github.com/TechEnthusiast47/phisher-nuvio-providers",
+    "commit": "38d2173c339307253c0c193d27ad4972326f84fb",
+    "license": "GPL-3.0",
+    "sha256": "79c39a524a78ebed963c5326eef1cecdd73013ab5fcdd8157f9ffcd92b4447bd",
+    "patchedSha256": "79c39a524a78ebed963c5326eef1cecdd73013ab5fcdd8157f9ffcd92b4447bd",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "hi"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "asyaanimeleri",
+      "name": "CVN-AsyaAnimeleri",
+      "repo": "onrc",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "asyaanimeleri.top",
+        "drive.usercontent.google.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrc-providers-main/providers/asyaanimeleri.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-providers",
+    "commit": "6d5e129ad4fcfeefeb328b728a3989cfe0e919f5",
+    "license": "GPL-3.0",
+    "sha256": "ba0e34b8a950b90ba9b0fe16c9f78b585f0bf2de07db40edd75b438196146c23",
+    "patchedSha256": "ba0e34b8a950b90ba9b0fe16c9f78b585f0bf2de07db40edd75b438196146c23",
+    "formats": [
+      "mp4",
+      "hls",
+      "m3u8"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "dizibox",
+      "name": "CVN-DiziBOX",
+      "repo": "onrc",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "api.allorigins.win",
+        "api.themoviedb.org",
+        "corsproxy.io",
+        "r.jina.ai",
+        "www.dizibox.live"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrc-providers-main/providers/dizibox.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-providers",
+    "commit": "6d5e129ad4fcfeefeb328b728a3989cfe0e919f5",
+    "license": "GPL-3.0",
+    "sha256": "450726e486d6d08458d2afb1edbe2eee6b13b2b119fbbe55cf4722e3db088af1",
+    "patchedSha256": "450726e486d6d08458d2afb1edbe2eee6b13b2b119fbbe55cf4722e3db088af1",
+    "formats": [
+      "mp4",
+      "hls",
+      "m3u8"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "hdfilmcehennemi",
+      "name": "CVN-HDFilmCehennemi",
+      "repo": "onrc",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "www.hdfilmcehennemi.now"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrc-providers-main/providers/hdfilmcehennemi.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-providers",
+    "commit": "6d5e129ad4fcfeefeb328b728a3989cfe0e919f5",
+    "license": "GPL-3.0",
+    "sha256": "04b55a0a4f1626b0aa7b527fa0f5d99a0223e9e4b5ec88d3765e7c54e41bb565",
+    "patchedSha256": "04b55a0a4f1626b0aa7b527fa0f5d99a0223e9e4b5ec88d3765e7c54e41bb565",
+    "formats": [
+      "mp4",
+      "hls",
+      "m3u8"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "webdramaturkey",
+      "name": "CVN-WebDramaTurkey",
+      "repo": "onrc",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "webdramaturkey2.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrc-providers-main/providers/webdramaturkey.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-providers",
+    "commit": "6d5e129ad4fcfeefeb328b728a3989cfe0e919f5",
+    "license": "GPL-3.0",
+    "sha256": "da8fa85ccb61a5357033a59b988a8b85e1f7c80cedc7156b37f029f4dc30fdbb",
+    "patchedSha256": "da8fa85ccb61a5357033a59b988a8b85e1f7c80cedc7156b37f029f4dc30fdbb",
+    "formats": [
+      "mp4",
+      "hls",
+      "m3u8"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "no request observed",
+    "spec": {
+      "id": "animetr",
+      "name": "CVN-AnimeTR",
+      "repo": "onrc",
+      "types": [
+        "tv"
+      ],
+      "hosts": [
+        "animetr.co",
+        "api.themoviedb.org",
+        "drive.usercontent.google.com"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/onrc-providers-main/providers/animetr.js",
+    "upstream": "https://github.com/onrcvndev/nuvio-providers",
+    "commit": "6d5e129ad4fcfeefeb328b728a3989cfe0e919f5",
+    "license": "GPL-3.0",
+    "sha256": "d9cbc4981c19367d64ace961463847178eaea9571f2297dd20ceb604936fd0af",
+    "patchedSha256": "d9cbc4981c19367d64ace961463847178eaea9571f2297dd20ceb604936fd0af",
+    "formats": [
+      "mp4",
+      "hls",
+      "m3u8"
+    ],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "airflix",
+      "name": "Airflix",
+      "repo": "ray",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "streamdata.vaplayer.ru"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-plugins-main/providers/airflix.js",
+    "upstream": "https://github.com/hihihihihiiray/nuvio-plugins",
+    "commit": "94e77bd476a0cb08f6fef38df6561a3f549b7328",
+    "license": "GPL-3.0",
+    "sha256": "c668e68aa1ba9cba919c96059501091b6ce3bb33e4a97d11b878fdd8ee6af343",
+    "patchedSha256": "c668e68aa1ba9cba919c96059501091b6ce3bb33e4a97d11b878fdd8ee6af343",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "anineko",
+      "name": "AniNeko",
+      "repo": "ray",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "anineko.to",
+        "api.themoviedb.org",
+        "vibeplayer.site"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-plugins-main/providers/anineko.js",
+    "upstream": "https://github.com/hihihihihiiray/nuvio-plugins",
+    "commit": "94e77bd476a0cb08f6fef38df6561a3f549b7328",
+    "license": "GPL-3.0",
+    "sha256": "56de6ffc7cd88ea499d210c0ca564df4c7ce4019eda59df333db18e97e1032a6",
+    "patchedSha256": "56de6ffc7cd88ea499d210c0ca564df4c7ce4019eda59df333db18e97e1032a6",
+    "formats": [
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "ja"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "embed69",
+      "name": "Embed69",
+      "repo": "ray",
+      "types": [
+        "movie",
+        "tv"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "embed69.org",
+        "hlswish.com",
+        "sololatino.net"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-plugins-main/providers/embed69.js",
+    "upstream": "https://github.com/hihihihihiiray/nuvio-plugins",
+    "commit": "94e77bd476a0cb08f6fef38df6561a3f549b7328",
+    "license": "GPL-3.0",
+    "sha256": "94ea104a13c296ce07d19856c38077672498d0397af92cbd114db3db4af151e8",
+    "patchedSha256": "94ea104a13c296ce07d19856c38077672498d0397af92cbd114db3db4af151e8",
+    "formats": [
+      "mp4",
+      "m3u8"
+    ],
+    "languages": [
+      "en",
+      "es"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "filmmodu",
+      "name": "FilmModu",
+      "repo": "ray",
+      "types": [
+        "movie"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "www.filmmodu.one"
+      ],
+      "configPaths": [],
+      "postHosts": [],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-plugins-main/providers/filmmodu.js",
+    "upstream": "https://github.com/hihihihihiiray/nuvio-plugins",
+    "commit": "94e77bd476a0cb08f6fef38df6561a3f549b7328",
+    "license": "GPL-3.0",
+    "sha256": "c832d86cd5ad6f740b097f6b0aed7ad231639a11dfcee297c5716bf2c55363fa",
+    "patchedSha256": "c832d86cd5ad6f740b097f6b0aed7ad231639a11dfcee297c5716bf2c55363fa",
+    "formats": [],
+    "languages": [
+      "tr"
+    ]
+  },
+  {
+    "testStatus": "synthetic requests observed",
+    "spec": {
+      "id": "tokyoinsider",
+      "name": "TokyoInsider",
+      "repo": "ray",
+      "types": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "hosts": [
+        "api.themoviedb.org",
+        "graphql.anilist.co",
+        "www.tokyoinsider.com"
+      ],
+      "configPaths": [],
+      "postHosts": [
+        "graphql.anilist.co"
+      ],
+      "deniedHosts": [],
+      "priority": 10,
+      "disabled": false
+    },
+    "source": "upstream/nuvio-plugins-main/providers/tokyoinsider.js",
+    "upstream": "https://github.com/hihihihihiiray/nuvio-plugins",
+    "commit": "94e77bd476a0cb08f6fef38df6561a3f549b7328",
+    "license": "GPL-3.0",
+    "sha256": "d96f8199b6c4e2e7ea6d2f8d8700263ae6482fc252ebceb18111d7060371e059",
+    "patchedSha256": "d96f8199b6c4e2e7ea6d2f8d8700263ae6482fc252ebceb18111d7060371e059",
+    "formats": [
+      "mp4",
+      "mkv"
+    ],
+    "languages": [
+      "en",
+      "ja"
+    ]
+  }
+]

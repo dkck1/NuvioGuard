@@ -1,0 +1,398 @@
+[
+  {
+    "id": "allanime",
+    "name": "AllAnime",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "4khdhub",
+    "name": "4KHDHub",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "1shows",
+    "name": "1Shows",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "allwish",
+    "name": "🌟 All-Wish",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "animekai",
+    "name": "AnimeKai",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "anizone",
+    "name": "AniZone",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "anikototv",
+    "name": "AnikotoTV",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "anidb",
+    "name": "AniDB",
+    "licensedAlternative": "streamline",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "animepahe",
+    "name": "AnimePahe",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "animesalt",
+    "name": "AnimeSalt",
+    "licensedAlternative": "cb",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "animedekho",
+    "name": "AnimeDekho",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "animetsu",
+    "name": "Animetsu",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "animeworld",
+    "name": "🗡️ AnimeWorld",
+    "licensedAlternative": "cb",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "anime-sama",
+    "name": "🐍 Anime-Sama",
+    "licensedAlternative": "gowaru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "allmovieland",
+    "name": "AllMovieLand",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "animezey",
+    "name": "AnimeZeY",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "desiflix",
+    "name": "DesiFlix",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "castle",
+    "name": "🏰 Castle",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "Cineby",
+    "name": "Cineby",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "cinefreak",
+    "name": "CineFreak",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "moonflix",
+    "name": "MoonFlix",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "cinemacity",
+    "name": "CinemaCity",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "ctgmovies",
+    "name": "CTGMovies",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "dahmermovies",
+    "name": "Dahmermovies",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "dahmermovies-tv",
+    "name": "Dahmermovies-TV",
+    "licensedAlternative": "cb",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "dooflix",
+    "name": "DooFlix",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "einthusan",
+    "name": "Einthustan",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "fibwatch",
+    "name": "FibWatch",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "goated",
+    "name": "🐐 Goated",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "gramcinema",
+    "name": "GramCinema",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "hdghartv",
+    "name": "HDGharTV",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "hdhub4u",
+    "name": "HDHub4u",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "hianime",
+    "name": "HiAnime",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "hindmoviez",
+    "name": "HindMoviez",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "kurage",
+    "name": "Kurage",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "moviebox",
+    "name": "MovieBox",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "movieblast",
+    "name": "MovieBlast",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "moviesdrive",
+    "name": "MoviesDrive",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "moviesmod",
+    "name": "MoviesMod",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "movieshunt",
+    "name": "🎬 MoviesHunt",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "movies4u",
+    "name": "Movies4u",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "movix",
+    "name": "Movix VF",
+    "licensedAlternative": "gowaru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "nakios",
+    "name": "Nakios",
+    "licensedAlternative": "gowaru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "netmirror",
+    "name": "NetMirror",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "persianstremio",
+    "name": "🌸 PersianStremio",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "peachify",
+    "name": "🍑 Peachify",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "playimdb",
+    "name": "PlayIMDb",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "purstream",
+    "name": "Purstream",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "showbox",
+    "name": "ShowBox",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "topcartoons",
+    "name": "TopCartoons",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "torrentio",
+    "name": "🧲 Torrentio",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "vidrock",
+    "name": "🪨 VidRock",
+    "licensedAlternative": "streamline",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "uhdmovies",
+    "name": "UHDMovies",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "vegamovies",
+    "name": "VegaMovies",
+    "licensedAlternative": "streamline",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "vidlink",
+    "name": "VidLink",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "videasy",
+    "name": "VidEasy",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "vidsrc",
+    "name": "VidSrc",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "vixsrc",
+    "name": "VixSrc",
+    "licensedAlternative": "yoru",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "vidfast",
+    "name": "VidFast",
+    "licensedAlternative": "streamline",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "vidlove",
+    "name": "❤️ VidLove",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "xpass",
+    "name": "XPass",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "zinkmovies",
+    "name": "ZinkMovies",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "onlykdrama",
+    "name": "🫰 OnlyKDrama",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "kisskh",
+    "name": "💋 Kisskh",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  },
+  {
+    "id": "reanime",
+    "name": "Reanime",
+    "licensedAlternative": "cb",
+    "status": "included licensed alternative"
+  },
+  {
+    "id": "mapple",
+    "name": "Mapple",
+    "licensedAlternative": null,
+    "status": "requires permission and security review"
+  }
+]

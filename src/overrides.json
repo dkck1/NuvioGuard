@@ -1,0 +1,5 @@
+{
+  "yoru:netmirror":{"hosts":["mobiledetects.com","mobiledetect.app","tv.imgcdn.kim"],"postHosts":[]},
+  "yoru:vidnest":{"postHosts":["aesdec.nuvioapp.space"]},
+  "yoru:vidnest-anime":{"postHosts":["aesdec.nuvioapp.space","graphql.anilist.co"]}
+}

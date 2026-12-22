@@ -1,0 +1,134 @@
+[
+  {
+    "file": "public-https-core.js",
+    "requests": 24,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-cb-1.js",
+    "requests": 40,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-cb-2.js",
+    "requests": 18,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-core.js",
+    "requests": 24,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-1.js",
+    "requests": 14,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-2.js",
+    "requests": 40,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-3.js",
+    "requests": 37,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-4.js",
+    "requests": 37,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-5.js",
+    "requests": 43,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-6.js",
+    "requests": 37,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-7.js",
+    "requests": 33,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-gowaru-8.js",
+    "requests": 43,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-onrc-1.js",
+    "requests": 20,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-phisherfork-1.js",
+    "requests": 4,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-ray-1.js",
+    "requests": 18,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-streamline-1.js",
+    "requests": 34,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-streamline-2.js",
+    "requests": 36,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-streamline-3.js",
+    "requests": 14,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-yoru-1.js",
+    "requests": 41,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-yoru-2.js",
+    "requests": 49,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-yoru-3.js",
+    "requests": 20,
+    "errors": [],
+    "fatal": null
+  },
+  {
+    "file": "strict-yoru-4.js",
+    "requests": 22,
+    "errors": [],
+    "fatal": null
+  }
+]
