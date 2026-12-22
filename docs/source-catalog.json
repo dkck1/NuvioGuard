@@ -2156,7 +2156,7 @@
     ]
   },
   {
-    "testStatus": "timeout",
+    "testStatus": "synthetic requests observed",
     "spec": {
       "id": "french-anime",
       "name": "French-Anime",
@@ -4562,7 +4562,7 @@
     ]
   },
   {
-    "testStatus": "no request observed",
+    "testStatus": "synthetic requests observed",
     "spec": {
       "id": "anikoto",
       "name": "Anikoto",
@@ -4802,7 +4802,7 @@
     ]
   },
   {
-    "testStatus": "no request observed",
+    "testStatus": "synthetic requests observed",
     "spec": {
       "id": "flixtrz",
       "name": "Flixtrz",

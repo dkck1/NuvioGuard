@@ -1,3 +1,4 @@
 {
-  "qualityPreference": "1080p"
+  "qualityPreference": "highest",
+  "mixedPack": ["4khdhub", "anizen", "flixtrz", "gokuhd", "flixvision", "webflix"]
 }

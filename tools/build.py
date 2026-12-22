@@ -119,7 +119,7 @@ const hostModule=module;
 guard="const createGuard = (function(){var module={exports:{}};\n"+GUARD+"\nreturn module.exports.createGuard;})();\n"
 factory_start="""function(fetch, require, module, exports, restricted) {
 'use strict';
-restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
+restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.Int8Array=typeof Int8Array!=='undefined'?Int8Array:undefined; restricted.Uint8ClampedArray=typeof Uint8ClampedArray!=='undefined'?Uint8ClampedArray:undefined; restricted.Int16Array=typeof Int16Array!=='undefined'?Int16Array:undefined; restricted.Uint16Array=typeof Uint16Array!=='undefined'?Uint16Array:undefined; restricted.Int32Array=typeof Int32Array!=='undefined'?Int32Array:undefined; restricted.Uint32Array=typeof Uint32Array!=='undefined'?Uint32Array:undefined; restricted.Float32Array=typeof Float32Array!=='undefined'?Float32Array:undefined; restricted.Float64Array=typeof Float64Array!=='undefined'?Float64Array:undefined; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
 const globalThis=restricted, global=restricted, window=restricted, self=restricted;
 const Buffer=restricted.Buffer, TextEncoder=restricted.TextEncoder, TextDecoder=restricted.TextDecoder, setTimeout=restricted.setTimeout, clearTimeout=restricted.clearTimeout, AbortController=restricted.AbortController, Reflect=restricted.Reflect;
 const process=Object.freeze({env:Object.freeze({}),platform:'unknown'});
@@ -137,14 +137,14 @@ return module.exports && typeof module.exports.getStreams==='function' ? module.
   (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
 }).call(undefined);
 }"""
-def emit(name,entries,mode,concurrency=None):
+def emit(name,entries,mode,concurrency=None,max_requests=None):
  packed=[]
  for p in entries:packed.append('{spec:'+json.dumps(p['spec'],ensure_ascii=False)+',factory:'+factory_start+'\n'+p['sourceCode']+'\n'+factory_end+'}')
  # Recreate policy state per invocation: no cross-title tracking or shared
  # credentials. In-run limits/cache/health shared across all sources in pack.
  body=prefix+guard+'const entries=['+',\n'.join(packed)+'];\n'
  if concurrency is None:concurrency=2 if len(entries)>4 else 3
- if mode=='media-https':limits={'outputMode':mode,'concurrency':concurrency,'maxRequests':64,'perSource':24,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
+ if mode=='media-https':limits={'outputMode':mode,'concurrency':concurrency,'maxRequests':max_requests or 64,'perSource':24,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
  else:limits={'outputMode':mode,'concurrency':concurrency,'maxRequests':min(96,max(12,len(entries)*12)),'perSource':12,'budgetMs':45000,'qualityPreference':BUILD_CONFIG.get('qualityPreference','highest')}
  body+='let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:'+json.dumps(limits)+'});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};\n})();\n'
  path=ROOT/'providers'/name;path.write_bytes(body.encode('utf-8'))
@@ -175,6 +175,14 @@ for x in catalog:
  pid=x['spec']['id'];local=x['spec']['repo']=='aio-local';file=emit(('local-only-' if local else 'individual-')+pid+'.js',[x],'media-https')
  target=localOnly if local else (experimental if pid in quarantine else individual)
  target.append(entry('ng-individual-'+pid,'Guarded '+x['spec']['name'],'Least privilege; enable individually; media-https playback output. '+x['spec']['repo']+'; '+x['testStatus'],file,False,[x]))
+# One opt-in script that runs the best-evidenced providers together so their links are sorted by quality
+# across providers. Enable it alone: never together with the same providers' individual entries.
+mixed_ids=BUILD_CONFIG.get('mixedPack',[])
+mixed=[x for x in catalog if x['spec']['id'] in mixed_ids and x['spec']['id'] not in quarantine and x['spec']['repo']!='aio-local']
+if mixed:
+ mixed.sort(key=lambda x:mixed_ids.index(x['spec']['id']))
+ mfile=emit('mixed-best.js',mixed,'media-https',concurrency=3,max_requests=min(160,len(mixed)*28))
+ individual.append(entry('ng-mixed-best','NuvioGuard Mixed Best (sorted by quality)','Runs '+', '.join(x['spec']['name'] for x in mixed)+' together; all links sorted best quality first across providers; media-https output. Enable alone, not together with those providers individual entries.',mfile,False,mixed))
 manifest('NuvioGuard Individual (all off)',individual,'manifest-individual.json')
 manifest('NuvioGuard Experimental (all off)',experimental,'manifest-experimental.json')
 # NuvioTV expects repository URLs ending in /manifest.json. Keep the existing

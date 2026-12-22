@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- Links are now sorted best quality first across all providers inside one script (`qualityPreference: highest`): real resolution parsing (8K/2160/1440/1080/720/576/480, bare HD=720, HDR is not HD), small tie-break for Dolby Vision/HDR/remux, deterministic ties (provider priority, source order, position), then URL dedupe. Network timing no longer affects order. Tests: 18.
+- Added opt-in `NuvioGuard Mixed Best` entry (`providers/mixed-best.js`, in the individual manifest, disabled): 4khdhub, anizen, flixtrz, gokuhd, flixvision, webflix in one script, media-https, so their links are mixed and sorted together. Enable it alone, not together with those providers' individual entries. Nuvio's own cross-plugin ordering is unverified, so mixing is only guaranteed inside one script.
+- Movie requests drop streams that carry an episode marker (S01E01) in the URL path or title (wrong-title matches, e.g. castle for an obscure movie).
+- Promoted flixtrz, anikoto and french-anime from experimental after live results (TMDB 1286656, Google DNS).
 - Playback-focused policy: individual/experimental scripts use `media-https` output (any public HTTPS URL with a media shape, or a per-provider `playbackHosts`/`playbackHostSuffixes` entry); grouped Strict manifests keep exact output host allowlists. Playback hosts never become fetchable. Added per-provider `hostSuffixes` (GET only), guard-owned `crypto`/`axios` facades, safe globals, bounded POST bodies, Origin/Referer fix, one-shot GET retry, and many reviewed per-provider hosts in `src/overrides.json`. Tests: 16.
 - Guarded live check on 39 previously blocked pairs: 29 accepted (was 2 of 139 working pairs). Live results only; no Fire TV playback verified.
 - Imported four GPL-3.0 upstreams (bebokurd, onrcvndev/nuvio-plugin-tr, Chriskey23, mkv9903): 67 new sources. Live check (TMDB 550/1399, 109 pairs): 0 accepted streams, so all 67 are in `src/quarantine.json` (disabled experimental). Regular list stays 89.

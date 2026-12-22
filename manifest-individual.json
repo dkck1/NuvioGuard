@@ -996,6 +996,27 @@
       ]
     },
     {
+      "id": "ng-individual-french-anime",
+      "name": "Guarded French-Anime",
+      "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-french-anime.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "fr"
+      ]
+    },
+    {
       "id": "ng-individual-dulourd",
       "name": "Guarded DuLourd",
       "description": "Least privilege; enable individually; media-https playback output. gowaru; synthetic requests observed",
@@ -1681,6 +1702,28 @@
       ]
     },
     {
+      "id": "ng-individual-anikoto",
+      "name": "Guarded Anikoto",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-anikoto.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ]
+    },
+    {
       "id": "ng-individual-gokuhd",
       "name": "Guarded GokuHD",
       "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
@@ -1727,6 +1770,26 @@
         "ml",
         "ta",
         "te"
+      ]
+    },
+    {
+      "id": "ng-individual-flixtrz",
+      "name": "Guarded Flixtrz",
+      "description": "Least privilege; enable individually; media-https playback output. cb; synthetic requests observed",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/individual-flixtrz.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
       ]
     },
     {
@@ -1920,6 +1983,32 @@
       ],
       "contentLanguage": [
         "en",
+        "ja"
+      ]
+    },
+    {
+      "id": "ng-mixed-best",
+      "name": "NuvioGuard Mixed Best (sorted by quality)",
+      "description": "Runs 4KHDHub, AniZen, Flixtrz, GokuHD, FlixVision, Webflix together; all links sorted best quality first across providers; media-https output. Enable alone, not together with those providers individual entries.",
+      "version": "1.0.0",
+      "author": "NuvioGuard (upstream authors credited)",
+      "supportedTypes": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/mixed-best.js",
+      "enabled": false,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "fr",
+        "hi",
         "ja"
       ]
     }

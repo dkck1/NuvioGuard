@@ -39,7 +39,10 @@ for name in manifests:
         check(p.is_file() and (ROOT / 'providers').resolve() in p.parents, 'missing or unsafe provider path')
         check(x['version'] == m['version'], 'version mismatch')
         files.add(p)
-regular = {x['id'].removeprefix('ng-individual-') for x in read(manifests[2])['scrapers']}
+individual_items = read(manifests[2])['scrapers']
+mixed_items = [x for x in individual_items if x['id'] == 'ng-mixed-best']
+check(len(mixed_items) <= 1 and all(not x['enabled'] for x in mixed_items), 'mixed pack must be unique and disabled')
+regular = {x['id'].removeprefix('ng-individual-') for x in individual_items if x['id'] != 'ng-mixed-best'}
 experimental = {x['id'].removeprefix('ng-individual-') for x in read(manifests[3])['scrapers']}
 public = {x['spec']['id'] for x in catalog if x['spec']['repo'] != 'aio-local'}
 check(regular.isdisjoint(experimental), 'regular and experimental overlap')

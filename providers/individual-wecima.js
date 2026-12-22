@@ -462,7 +462,35 @@ function createGuard(nativeFetch, hostRequire, options) {
     if(Array.isArray(data.subtitles)){const subs=[];for(const item of data.subtitles.slice(0,20)){try{const x=urlInfo(item.url);if(permitted(spec,x,true)&&(limits.outputMode==='public-https'||isSubtitleOutput(x)||isMediaOutput(spec,x)))subs.push({url:x.href,lang:String(item.lang||item.language||'und').slice(0,16),id:String(item.id||subs.length).slice(0,80)});}catch{}}if(subs.length)clean.subtitles=subs;}
     return clean;
   }
-  function quality(x){const s=x.name+' '+x.title+' '+(x.quality||'');return /2160|4k|uhd/i.test(s)?4:/1080|fhd/i.test(s)?3:/720|\bhd\b/i.test(s)?2:/480/i.test(s)?1:0;}
+  // Heuristic only: for a movie request, a stream whose URL path or title carries a
+  // TV-episode marker (S01E01) is a wrong-title match from the source. One regex per stream.
+  const EPISODE_MARK=/(?:^|[^a-z0-9])s\d{1,2}[ ._-]?e\d{1,3}(?:[^a-z0-9]|$)/i;
+  function wrongKind(type,data){
+    if(type!=='movie'||!data||typeof data!=='object')return false;
+    let p='';try{p=decodeURIComponent(String(data.url||'').split(/[?#]/)[0]);}catch{p=String(data.url||'').split(/[?#]/)[0];}
+    return EPISODE_MARK.test(p)||EPISODE_MARK.test(String(data.title||'')+' '+String(data.name||''));
+  }
+  // Vertical resolution from explicit tokens: the quality field wins, then title, then name.
+  // A bare "HD" counts as 720; "HDR" is not "HD". Unknown is 0.
+  function resolutionOf(text){
+    const s=String(text||'').slice(0,400);
+    let m=s.match(/(?:^|[^0-9])(4320|2160|1440|1080|720|576|480|360|240)\s*[pi](?![a-z])/i);
+    if(m)return Number(m[1]);
+    if(/\b8k\b/i.test(s))return 4320;
+    if(/\b(?:4k|uhd)\b/i.test(s))return 2160;
+    if(/\b(?:2k|qhd)\b/i.test(s))return 1440;
+    if(/\bfhd\b|full\s?hd/i.test(s))return 1080;
+    if(/(?:^|[^a-z0-9])hd(?![a-z0-9])/i.test(s))return 720;
+    if(/\bsd\b/i.test(s))return 480;
+    return 0;
+  }
+  function quality(x){
+    const r=resolutionOf(x.quality)||resolutionOf(x.title)||resolutionOf(x.name);
+    const s=String(x.title||'')+' '+String(x.name||'');
+    // Small tie-break inside one resolution: Dolby Vision, HDR, remux/BluRay. Never outranks a higher resolution.
+    const bonus=(/dolby\s?vision|(?:^|[^a-z0-9])dv(?![a-z0-9])/i.test(s)?3:0)+(/hdr/i.test(s)?2:0)+(/remux|blu-?ray/i.test(s)?1:0);
+    return r*10+bonus;
+  }
   async function run(entries,id,type,season,episode){
     id=String(id); if(!/^(?:\d{1,12}|tt\d{5,12})$/.test(id)||!['movie','tv','series','anime'].includes(type))return [];
     const results=[];const chosen=entries.filter(e=>!e.spec.disabled && (!e.spec.types||e.spec.types.includes(type)||type==='series'&&e.spec.types.includes('tv')||type==='anime'&&e.spec.types.includes('tv')));
@@ -470,7 +498,7 @@ function createGuard(nativeFetch, hostRequire, options) {
     let index=0;
     async function worker(){
       while(index<waves.length&&!stop()&&stats.requests<limits.maxRequests){
-        const entry=waves[index++],spec=entry.spec,count={n:0},beg=now();
+        const myIndex=index,entry=waves[index++],spec=entry.spec,count={n:0},beg=now();
         let result=[];let err=false;let stage='factory';
         try{
           const g={SCRAPER_SETTINGS:Object.freeze({})};
@@ -487,16 +515,17 @@ function createGuard(nativeFetch, hostRequire, options) {
           stage='getStreams';const get=api&&api.getStreams;
           if(typeof get==='function')result=await get(id,type==='series'?'tv':type,season,episode);
         }catch(e){err=true;stage=stage+':'+String(e&&e.name||'Error').slice(0,24);}
-        const safe=[]; for(const x of Array.isArray(result)?result.slice(0,limits.maxStreams):[]){const clean=sanitize(spec,x);if(clean)safe.push(clean);}
+        const safe=[]; for(const x of Array.isArray(result)?result.slice(0,limits.maxStreams):[]){if(wrongKind(type,x))continue;const clean=sanitize(spec,x);if(clean)safe.push(clean);}
         stats.providers[spec.id]={attempted:count.n,returned:Array.isArray(result)?result.length:0,accepted:safe.length,elapsedMs:now()-beg,error:err,stage};
-        for(const x of safe)results.push({stream:x,elapsed:now()-beg,priority:spec.priority});
+        safe.forEach((x,i)=>results.push({stream:x,priority:spec.priority,entryIndex:myIndex,streamIndex:i}));
       }
     }
     await Promise.all(Array.from({length:Math.min(limits.concurrency,waves.length)},()=>worker()));
     const seen=new Set();
-    const target=({ '1080p':3,'720p':2,'4k':4 })[limits.qualityPreference];
-    const score=x=>target?-(Math.abs(quality(x)-target)):quality(x);
-    results.sort((a,b)=>score(b.stream)-score(a.stream)||a.elapsed-b.elapsed||a.priority-b.priority);
+    // Highest quality first across every provider in this script. Ties use provider priority,
+    // then source order, then position inside the source: deterministic, independent of network timing.
+    results.forEach(x=>{x.rank=quality(x.stream);});
+    results.sort((a,b)=>b.rank-a.rank||a.priority-b.priority||a.entryIndex-b.entryIndex||a.streamIndex-b.streamIndex);
     return results.map(x=>x.stream).filter(x=>{const key=x.url+'|'+JSON.stringify(x.headers||{});if(seen.has(key))return false;seen.add(key);return true;}).slice(0,limits.maxStreams);
   }
   return {run,request,urlInfo,resolve,sanitize,stats};
@@ -506,7 +535,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports={createGuard};
 return module.exports.createGuard;})();
 const entries=[{spec:{"id": "wecima", "name": "وى سيما | WeCima", "repo": "bebokurd", "types": ["movie", "tv", "anime"], "hosts": ["api.themoviedb.org", "wecima.cc", "wecima.cx", "wecima.live", "wecima.show", "wecima.video"], "configPaths": [], "postHosts": [], "deniedHosts": [], "priority": 10, "disabled": false},factory:function(fetch, require, module, exports, restricted) {
 'use strict';
-restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
+restricted.fetch=fetch; restricted.Object=Object; restricted.Array=Array; restricted.Math=Math; restricted.JSON=JSON; restricted.Promise=Promise; restricted.Date=Date; restricted.String=String; restricted.Number=Number; restricted.Function=function DisabledFunction(){throw Error('dynamic functions denied');}; restricted.Function.prototype=Object.freeze({toString:Object.getPrototypeOf(function(){}).toString}); restricted.RegExp=RegExp; restricted.Error=Error; restricted.TypeError=TypeError; restricted.SyntaxError=SyntaxError; restricted.Map=Map; restricted.Set=Set; restricted.WeakMap=WeakMap; restricted.WeakSet=WeakSet; restricted.Symbol=Symbol; restricted.Uint8Array=Uint8Array; restricted.Int8Array=typeof Int8Array!=='undefined'?Int8Array:undefined; restricted.Uint8ClampedArray=typeof Uint8ClampedArray!=='undefined'?Uint8ClampedArray:undefined; restricted.Int16Array=typeof Int16Array!=='undefined'?Int16Array:undefined; restricted.Uint16Array=typeof Uint16Array!=='undefined'?Uint16Array:undefined; restricted.Int32Array=typeof Int32Array!=='undefined'?Int32Array:undefined; restricted.Uint32Array=typeof Uint32Array!=='undefined'?Uint32Array:undefined; restricted.Float32Array=typeof Float32Array!=='undefined'?Float32Array:undefined; restricted.Float64Array=typeof Float64Array!=='undefined'?Float64Array:undefined; restricted.ArrayBuffer=ArrayBuffer; restricted.DataView=DataView; restricted.parseInt=parseInt; restricted.parseFloat=parseFloat; restricted.isNaN=isNaN; restricted.isFinite=isFinite; restricted.encodeURIComponent=encodeURIComponent; restricted.decodeURIComponent=decodeURIComponent; restricted.URL=typeof URL!=='undefined'?URL:undefined; restricted.URLSearchParams=typeof URLSearchParams!=='undefined'?URLSearchParams:undefined; restricted.atob=typeof atob!=='undefined'?atob:undefined; restricted.btoa=typeof btoa!=='undefined'?btoa:undefined;
 const globalThis=restricted, global=restricted, window=restricted, self=restricted;
 const Buffer=restricted.Buffer, TextEncoder=restricted.TextEncoder, TextDecoder=restricted.TextDecoder, setTimeout=restricted.setTimeout, clearTimeout=restricted.clearTimeout, AbortController=restricted.AbortController, Reflect=restricted.Reflect;
 const process=Object.freeze({env:Object.freeze({}),platform:'unknown'});
@@ -1274,5 +1303,5 @@ return module.exports && typeof module.exports.getStreams==='function' ? module.
   (typeof restricted.getStreams==='function' ? {getStreams:restricted.getStreams} : {}));
 }).call(undefined);
 }}];
-let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:{"outputMode": "media-https", "concurrency": 3, "maxRequests": 64, "perSource": 24, "budgetMs": 45000, "qualityPreference": "1080p"}});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};
+let lastDiagnostics={}; hostModule.exports={getDiagnostics:function(){return lastDiagnostics;},getStreams:function(tmdbId,mediaType,season,episode){const guard=createGuard(nativeFetch,nativeRequire,{limits:{"outputMode": "media-https", "concurrency": 3, "maxRequests": 64, "perSource": 24, "budgetMs": 45000, "qualityPreference": "highest"}});return guard.run(entries,tmdbId,mediaType,season,episode).then(function(streams){lastDiagnostics=guard.stats;return streams;});}};
 })();

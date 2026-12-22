@@ -108,27 +108,6 @@
       ]
     },
     {
-      "id": "ng-individual-french-anime",
-      "name": "Guarded French-Anime",
-      "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/individual-french-anime.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "fr"
-      ]
-    },
-    {
       "id": "ng-individual-french-manga",
       "name": "Guarded French-Manga",
       "description": "Least privilege; enable individually; media-https playback output. gowaru; timeout",
@@ -299,28 +278,6 @@
       ]
     },
     {
-      "id": "ng-individual-anikoto",
-      "name": "Guarded Anikoto",
-      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "anime",
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/individual-anikoto.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "en",
-        "ja"
-      ]
-    },
-    {
       "id": "ng-individual-vegaplay",
       "name": "Guarded VegaPlay",
       "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
@@ -386,26 +343,6 @@
       "contentLanguage": [
         "en",
         "hi"
-      ]
-    },
-    {
-      "id": "ng-individual-flixtrz",
-      "name": "Guarded Flixtrz",
-      "description": "Least privilege; enable individually; media-https playback output. cb; no request observed",
-      "version": "1.0.0",
-      "author": "NuvioGuard (upstream authors credited)",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/individual-flixtrz.js",
-      "enabled": false,
-      "hasSettings": false,
-      "formats": [
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "en"
       ]
     },
     {

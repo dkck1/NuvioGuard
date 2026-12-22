@@ -235,7 +235,7 @@
     {
       "id": "ng-strict-gowaru-2",
       "name": "NuvioGuard Gowaru-2 (4)",
-      "description": "Bounded discovery; AnimeVOSTFR, Coflix, DuLourd, Flemmix",
+      "description": "Bounded discovery; AnimeVOSTFR, Coflix, French-Anime, DuLourd",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -257,7 +257,7 @@
     {
       "id": "ng-strict-gowaru-3",
       "name": "NuvioGuard Gowaru-3 (4)",
-      "description": "Bounded discovery; Fluneo, VoirAnime.homes, Frenchstream, Movix",
+      "description": "Bounded discovery; Flemmix, Fluneo, VoirAnime.homes, Frenchstream",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -279,7 +279,7 @@
     {
       "id": "ng-strict-gowaru-4",
       "name": "NuvioGuard Gowaru-4 (4)",
-      "description": "Bounded discovery; Sekai, VoiranimeBE, Jetanimes, SenAnimes",
+      "description": "Bounded discovery; Movix, Sekai, VoiranimeBE, Jetanimes",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -290,6 +290,7 @@
       "enabled": false,
       "hasSettings": false,
       "formats": [
+        "m3u8",
         "mkv",
         "mp4"
       ],
@@ -301,7 +302,7 @@
     {
       "id": "ng-strict-gowaru-5",
       "name": "NuvioGuard Gowaru-5 (4)",
-      "description": "Bounded discovery; AnimeSite, Vostfree, Nakios, Wookafr",
+      "description": "Bounded discovery; SenAnimes, AnimeSite, Vostfree, Nakios",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -312,7 +313,6 @@
       "enabled": false,
       "hasSettings": false,
       "formats": [
-        "m3u8",
         "mkv",
         "mp4"
       ],
@@ -325,7 +325,7 @@
     {
       "id": "ng-strict-gowaru-6",
       "name": "NuvioGuard Gowaru-6 (4)",
-      "description": "Bounded discovery; StreamZo, WaveAnime, Neko-Sama, Franime",
+      "description": "Bounded discovery; Wookafr, StreamZo, WaveAnime, Neko-Sama",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -347,7 +347,7 @@
     {
       "id": "ng-strict-gowaru-7",
       "name": "NuvioGuard Gowaru-7 (4)",
-      "description": "Bounded discovery; Voirdrama, Aniverse, AnimeVOST.fr, Webflix",
+      "description": "Bounded discovery; Franime, Voirdrama, Aniverse, AnimeVOST.fr",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -368,8 +368,8 @@
     },
     {
       "id": "ng-strict-gowaru-8",
-      "name": "NuvioGuard Gowaru-8 (3)",
-      "description": "Bounded discovery; FlixVision, DessinAnime, ToonAnime",
+      "name": "NuvioGuard Gowaru-8 (4)",
+      "description": "Bounded discovery; Webflix, FlixVision, DessinAnime, ToonAnime",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
@@ -412,11 +412,12 @@
     },
     {
       "id": "ng-strict-cb-2",
-      "name": "NuvioGuard Cb-2 (3)",
-      "description": "Bounded discovery; ToonStream, GokuHD, AnimeSky",
+      "name": "NuvioGuard Cb-2 (5)",
+      "description": "Bounded discovery; ToonStream, Anikoto, GokuHD, AnimeSky, Flixtrz",
       "version": "1.0.0",
       "author": "NuvioGuard (upstream authors credited)",
       "supportedTypes": [
+        "anime",
         "movie",
         "tv"
       ],

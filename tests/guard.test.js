@@ -145,6 +145,41 @@ test('guard-owned crypto and axios facades; raw network modules denied',async()=
  await assert.rejects(axios.get('https://source.example.org/a',{proxy:{host:'x'}}));
  const res=await axios.get('https://source.example.org/a');assert.equal(res.status,200);assert.deepEqual(res.data,{ok:true});
 });
+test('movie requests drop episode-marked streams; tv requests and normal movie streams pass',async()=>{
+  const g=mk(async u=>reply(u));
+  const streams=[
+   {name:'ep',url:'https://cdn.example.org/myhls/Rocky/S01E01/index.m3u8'},
+   {name:'ep2',title:'Rocky s02 e05',url:'https://cdn.example.org/x/y.mp4'},
+   {name:'ok',url:'https://cdn.example.org/movies/I-Play-Rocky-2026.mp4'},
+   {name:'ok2',title:'Passes 1080p',url:'https://cdn.example.org/movies/Class-Of-1984-Se7en.mp4'}];
+  const factory=()=>({getStreams:async()=>streams});
+  const movie=await g.run([{spec,factory}],'962','movie');
+  assert.deepEqual(movie.map(x=>x.name).sort(),['ok','ok2']);
+  const tv=await g.run([{spec,factory}],'962','tv',1,1);
+  assert.equal(tv.length,4);
+});
+test('links from different providers are mixed and sorted best quality first, deterministically',async()=>{
+  const g=mk(async u=>reply(u));
+  const slow=ms=>new Promise(r=>setTimeout(r,ms));
+  const specA={...spec,id:'a',name:'A',priority:5},specB={...spec,id:'b',name:'B',priority:1};
+  const fa=()=>({getStreams:async()=>{await slow(30);return [
+    {name:'A 720p',url:'https://cdn.example.org/a720.m3u8',quality:'720p'},
+    {name:'A',title:'Movie 2160p HDR',url:'https://cdn.example.org/a2160.m3u8'},
+    {name:'A hd',title:'Movie HD',url:'https://cdn.example.org/ahd.m3u8'}];}});
+  const fb=()=>({getStreams:async()=>[
+    {name:'B',title:'Movie 1080p',url:'https://cdn.example.org/b1080.m3u8'},
+    {name:'B',title:'Movie 2160p DV',url:'https://cdn.example.org/b2160.m3u8'},
+    {name:'B unknown',title:'Movie',url:'https://cdn.example.org/bunk.m3u8'},
+    {name:'B dup',title:'Movie 480p',url:'https://cdn.example.org/a720.m3u8'}]});
+  const order=async()=>(await g.run([{spec:specA,factory:fa},{spec:specB,factory:fb}],'962','movie')).map(x=>x.url.split('/').pop());
+  const first=await order();
+  // 2160 DV (b) beats 2160 HDR (a); then 1080, then 720 (a720 deduped to its 720p copy), HD=720 behind explicit 720, unknown last.
+  assert.deepEqual(first,['b2160.m3u8','a2160.m3u8','b1080.m3u8','a720.m3u8','ahd.m3u8','bunk.m3u8']);
+  assert.deepEqual(await order(),first);
+  // HDR is not HD, and the year/size digits do not count as resolution.
+  const r=await g.run([{spec:specA,factory:()=>({getStreams:async()=>[{name:'x',title:'Film 1999 HDR',url:'https://cdn.example.org/x.m3u8'},{name:'y',title:'Film 720p',url:'https://cdn.example.org/y.m3u8'}]})}],'962','movie');
+  assert.equal(r[0].url.endsWith('y.m3u8'),true);
+});
 test('scheduler ranks quality, deduplicates, and exposes no native modules',async()=>{
  const g=mk(async u=>reply(u));
  const factory=(fetch,require,module,exports,global)=>{
